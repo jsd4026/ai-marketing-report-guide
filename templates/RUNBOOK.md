@@ -1,6 +1,6 @@
 # Runbook: [business]
 
-Guide version: 0.15.0
+Guide version: 0.16.0
 
 **AI, if you can run code:** `tools/next.py` keeps this table. Don't edit it yourself. Write only under the headings below it.
 
@@ -17,9 +17,9 @@ Guide version: 0.15.0
 | 7 | Look deeper: brand, website | RESEARCH_2, CHANNELS_1, CHECKS_1, TRAPS, NOT_FOUND | Every channel row there has a status, and F rows or the reason there are none | |
 | 8 | Search, local, AI search, ads | CHANNELS_2, CHECKS_2 | The same. 8 to 12 buyer phrases tried. No search tool? Use what the person found, or mark it Unknown | |
 | 9 | Social, reviews, partners, tracking | CHANNELS_3 | The same | |
-| 10 | Competitors | CHANNELS_3 | Three to six, the same checks for each, with sources | |
+| 10 | Competitors | CHANNELS_3 | At least two real firms for each thing the owner wants more of. The same checks for each, with sources | |
 | 11 | Try to prove every gap wrong. Then the ten facts that matter most | NOT_FOUND, RESEARCH_2 | Each gap looked for again, and nothing in the notes says the opposite. The ten are listed below | |
-| 12 | Start the report | REPORT | `report/start.json` is written | |
+| 12 | Start the report | REPORT | `report/start.json` is written, with everything the owner wants under `goals` | |
 | 13 | Sections: brand, website, seo | SECTIONS, ACTIONS | Each is in its own file in `report`, with a judgment, findings, actions, its channel rows, and a table where SECTIONS asks for one | |
 | 14 | Sections: local, ai, ads, social | SECTIONS | The same | |
 | 15 | Sections: reviews, partners, competitors, tracking | SECTIONS | The same | |

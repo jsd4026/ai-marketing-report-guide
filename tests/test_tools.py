@@ -1,17 +1,20 @@
 import contextlib
 import datetime
+import http.server
 import io
 import json
 import pathlib
 import re
 import sys
 import tempfile
+import threading
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from sample import fresh  # noqa: E402  (also puts tools/ on the path)
 import build_report  # noqa: E402
 import next as guide_next  # noqa: E402
+import scan  # noqa: E402
 import check_report  # noqa: E402
 import stamp  # noqa: E402
 import robots_check  # noqa: E402
@@ -131,6 +134,12 @@ class Checker(unittest.TestCase):
         data["actions"][0].update(title="Have 4321 first talks", steps=["List 4321 people.", "Call each one."])
         self.assertEqual(problems(data), [])
 
+    def test_a_title_may_name_a_planning_year(self):
+        data = fresh()
+        data["actions"][0].update(title="Agree the plan for 2029")
+        self.assertEqual(problems(data), [])
+        self.refuses(lambda d: d["actions"][0].update(title="Agree the plan for 1987"), "1987 isn't in anything")
+
     def test_too_new_is_not_a_gap(self):
         self.refuses(lambda d: d["method"]["too_new"].append("Instagram"), "too new to exist")
 
@@ -206,6 +215,8 @@ class Robots(unittest.TestCase):
 class Next(unittest.TestCase):
     """A whole job, driven through the tool from the first step to FINISHED."""
 
+    scan = "F501 | Google Ads code is on the site | https://example.com | 2026-12-14 | 40 pages | Seen | High\n"
+
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -242,7 +253,8 @@ class Next(unittest.TestCase):
     @staticmethod
     def reply():
         text = re.search(r"```text\n(.*?)```", (ROOT / "docs/FIRST_REPLY.md").read_text(encoding="utf-8"), re.S).group(1)
-        return re.sub(r"\| +(?=\|)", "| yes ", text).replace("[link, ready to click]", "https://example.com/map")
+        return re.sub(r"\| +(?=\|)", "| yes ", text).replace("[link, ready to click]", "https://example.com/map")\
+            .replace("[three to five real firms, each with its web address]", "Acme (acme.com), Bolt (bolt.co.uk), Crane (crane.net)")
 
     def example(self):
         """The example report, taken apart into the small files an AI would write."""
@@ -271,10 +283,15 @@ class Next(unittest.TestCase):
                 c["question"] = asks[c.pop("discovery")]
             parts[section[c["group"]]]["channels"].append(c)
         parts["start"] = {k: d[k] for k in ("business", "prepared", "agreed")}
+        parts["start"]["goals"] = [{"id": "G1", "goal": "More of the best jobs"}]
+        for a in d["actions"][:3]:
+            next(x for x in [*(f for p in parts.values() for y in p.get("findings", []) for f in y["actions"] if isinstance(f, dict)), a] if x["title"] == a["title"])["goal"] = "G1"
+        parts["competitors"]["rivals"] = [{"name": x, "url": f"https://{x.lower()}.example", "goal": "G1"} for x in ("Rivalone", "Rivaltwo")]
         parts["plan"] = {"intro": d["plan_intro"], "actions": [ref(a) for i, a in acts.items() if i not in used]}
         parts["summary"] = dict(ref(d["summary"]), first=[acts[a]["title"] for a in d["summary"]["priorities"]], working=[ref(x) for x in d["working"]],
                                 questions=[q for q in d["discovery"] if not q.get("channel")], method=d["method"])
         rows = [" | ".join(str(x).replace("|", "/") for x in ("F" + s["id"][1:], s["showed"], s.get("url") or s["name"], s["date"], s["counted"], s["kind"], "High")) for s in d["sources"]]
+        rows += [f"F{n} | {x} sells the same work | https://{x.lower()}.example | 2026-12-14 | home page | Seen | High" for n, x in ((901, "Rivalone"), (902, "Rivaltwo"))]
         return parts, rows
 
     def write(self, *names):
@@ -286,6 +303,8 @@ class Next(unittest.TestCase):
         self.passes(1)
         for k, n in enumerate((2, 7, 8, 9, 10)):
             self.save(f"findings/{n:02d}-facts.md", "\n".join(rows[k::5]))
+        self.refuses(2, "scan.py")
+        self.save("findings/02-scan.md", self.scan)
         self.passes(2, 3)
         self.save("findings/04-first-reply.md", self.reply())
         self.passes(4)
@@ -335,7 +354,7 @@ class Next(unittest.TestCase):
         self.assertIn("isn't next. Step 1 is", self.done(8)[1])
         self.passes(1)
         self.assertIn("no code from docs/RESEARCH_1.md", self.run_it("--done", 2, "all done")[1])
-        self.refuses(2, "0 facts saved")
+        self.refuses(2, "0 facts of your own saved")
         self.save("findings/02-first-look.md", "F1 | short row\nF2 | a | https://example.com | 2026-12-14 | b | Seen | High\nF2 | a | https://example.com | 2026-12-14 | b | Seen | High")
         self.refuses(2, "a fact has 7 parts")
         self.refuses(2, "already used")
@@ -352,13 +371,100 @@ class Next(unittest.TestCase):
         for words in ("30 is the most", "10 is the most", "nearly the same thing: 'Job3 alpha3"):
             self.assertIn(words, out)
 
+    def test_shallow_work_is_refused(self):
+        def fresh():
+            self.parts, _ = self.example()
+        self.scan += "FOUND analytics F501\nFOUND ads F501\n"
+        self.research()
+        good = self.parts["start"].pop("goals")
+        self.write("start")
+        self.refuses(12, "one to eight things the owner wants")
+        self.parts["start"]["goals"] = [{"id": "G1", "goal": "more " * 30}]
+        self.write("start")
+        self.refuses(12, "several goals in one")
+        self.parts["start"]["goals"] = good + [{"id": "G2", "goal": "More kitchen jobs"}]
+        self.write("start")
+        self.passes(12)
+        one = self.parts["brand"]["findings"][0]
+        kept = dict(one)
+        one.update(title="There are no customer case studies", text="There are none.")
+        for s in ("brand", "website"):
+            for f in self.parts[s]["findings"]:
+                f["matters"] = "It matters to the owner."
+        self.save("findings/02-scan-pages.md", "- https://example.com/case-studies/\n- https://example.com/showcase-studio/\n")
+        self.write("brand", "website", "seo")
+        out = self.done(13)[1]
+        self.assertIn("look like the thing you say isn't there: https://example.com/case-studies/. Open", out)
+        self.assertIn("write 'you'", out)
+        for s in ("brand", "website"):
+            for f in self.parts[s]["findings"]:
+                f["matters"] = "It matters to you."
+        self.write("website")
+        one.update(how="Seen. Opened https://example.com/case-studies/, which is empty", text=kept["text"])
+        self.write("brand")
+        self.assertNotIn("look like the thing", self.done(13)[1])
+        one.update(kept)
+        self.parts["seo"]["skipped"] = "Not needed"
+        self.write("brand", "seo")
+        self.refuses(13, "'skipped' is filled in")
+        self.parts["seo"]["skipped"] = ""
+        self.write("seo")
+        self.passes(13)
+        self.write("local", "ai", "ads", "social")
+        self.refuses(14, "the scan found ad tracking code")
+        self.parts["ads"]["e"].append("F501")
+        self.write("ads")
+        self.passes(14)
+        for c in self.parts["tracking"]["channels"]:
+            if "nalytics" in c["name"]:
+                c.update(status="Unknown", question={"question": "Is it on?", "who": "You", "how": "Look", "changes": "The plan"})
+                break
+        else:
+            self.fail("the example has no analytics channel")
+        self.parts["competitors"]["rivals"].append({"name": "Nobody Looked", "url": "https://nobody.example", "goal": "G2"})
+        self.write("reviews", "partners", "competitors", "tracking")
+        out = self.done(15)[1]
+        for words in ("is Unknown, but the scan found it", "nothing is saved about the rival 'Nobody Looked'", "fewer than 2 real firms for G2"):
+            self.assertIn(words, out)
+        self.scan = Next.scan
+        self.save("findings/02-scan.md", self.scan)
+        fresh()
+        self.parts["start"]["goals"] = good
+        self.write("start", "competitors", "tracking")
+        self.passes(15)
+        thin = self.parts["plan"]["actions"][0]
+        thin["steps"] = ["Draft new hero", "Update CTAs"]
+        self.write("plan")
+        self.refuses(16, "steps are too short to follow")
+        thin["steps"] = ["Ask you which of the pages you owns should serve G1 first", "Check each one with a test you runs on a phone"]
+        self.parts["brand"]["findings"][0]["matters"] = "It decides which jobs you wants most."
+        for a in self.parts["plan"]["actions"]:
+            a["phase"] = "90" if a["phase"] == "365" else a["phase"]
+        for name in (*guide_next.GROUP, "plan"):
+            for a in [a for f in self.parts[name].get("findings", []) for a in f["actions"]] + self.parts[name].get("actions", []):
+                if isinstance(a, dict):
+                    a["goal"] = ["G1", "G9"]
+                    a["phase"] = "90" if a["phase"] == "365" else a["phase"]
+        self.write(*guide_next.GROUP, "plan")
+        out = self.done(16)[1]
+        for words in ("the pages you owns", "jobs you wants most", "uses the codes G1", "no action is for G1 alone", "0 actions for months 4 to 12"):
+            self.assertIn(words, out)
+        for name in (*guide_next.GROUP, "plan"):
+            for a in [a for f in self.parts[name].get("findings", []) for a in f["actions"]] + self.parts[name].get("actions", []):
+                if isinstance(a, dict):
+                    a.update(copy="", goal="")
+        self.write(*guide_next.GROUP, "plan")
+        out = self.done(16)[1]
+        self.assertIn("have words the owner can paste", out)
+        self.assertIn("fewer than 2 actions are for G1", out)
+
     def test_first_reply(self):
         good = self.reply()
         self.assertEqual(guide_next.first_reply(good), [])
         for old, new, words in (("CHECK THESE THREE FIRST", "Beliefs", "CHECK THESE"), ("\nB. ", "\n", "A, B and C"),
                                 ("PAUSED at step 5 of 23", "PAUSED", "PAUSED at step"), ("Default:", "", "no default"),
                                 ("https://example.com/map", "Google Maps", "no links"), ("| 2 | Who buys it | yes |", "| 2 | Who buys it | |", "belief 2"),
-                                ("[up to five names]", "Other firms. Specific names not yet listed", "real names")):
+                                ("Acme (acme.com), Bolt (bolt.co.uk), Crane (crane.net)", "Other firms (names not fully confirmed)", "three real firms")):
             self.assertIn(old, good)
             self.assertIn(words, " / ".join(guide_next.first_reply(good.replace(old, new, 1))))
 
@@ -392,6 +498,81 @@ class Next(unittest.TestCase):
         self.assertIn("three ways", self.run_it("--short", "channels", "too few")[1])
         self.run_it("--short", "channels", "tried the site, a search and the trade directory: there are no more")
         self.passes(17)
+
+
+class Scan(unittest.TestCase):
+    """The website reader, on a small site served from this computer."""
+
+    PAGES = {"/robots.txt": "User-agent: *\nDisallow: /secret\n\nUser-agent: GPTBot\nDisallow: /\n",
+             "/sitemap.xml": "<urlset><url><loc>http://HOST/kitchens/</loc><lastmod>2026-11-02</lastmod></url><url><loc>http://HOST/secret/</loc></url></urlset>",
+             "/": "<title>Acme | Homes</title><h1>We help</h1><script>gtag('config','G-ABCDE12345');gtag('config','AW-123456789')</script><a href='/about/'>About</a> 650 programs <!-- 999 clients -->",
+             "/about/": "<title>About</title><meta name='description' content='Who we are'><h1>One</h1><h1>Two</h1>560 programs<script type='application/ld+json'>{\"@type\": \"Organization\", \"address\": {\"streetAddress\": \"1 Main St\", \"addressLocality\": \"Salem\"}}</script>",
+             "/kitchens/": "<title>Kitchens</title><h1>Kitchens for homes</h1><img src='a.png'>", "/secret/": "<title>Secret</title>"}
+
+    def setUp(self):
+        pages, opened = self.PAGES, []
+
+        class Site(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                opened.append(self.path)
+                body = pages.get(self.path)
+                self.send_response(200 if body else 404)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.end_headers()
+                self.wfile.write((body or "no").replace("HOST", self.headers["Host"]).encode())
+
+            def log_message(self, *args):
+                pass
+        self.opened, self.server = opened, http.server.ThreadingHTTPServer(("127.0.0.1", 0), Site)
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir, self.site = pathlib.Path(tmp.name), f"http://127.0.0.1:{self.server.server_port}/"
+
+    def run_it(self, *args):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return scan.main(["scan.py", str(self.dir), *args])
+
+    def test_reads_the_site(self):
+        self.assertEqual(self.run_it(self.site), 0)
+        text = (self.dir / "findings/02-scan.md").read_text(encoding="utf-8")
+        for words in ("G-ABCDE12345", "AW-123456789", "FOUND analytics F502", "FOUND ads F503", "FOUND schema F504", "Organization",
+                      "GPTBot", "1 Main St Salem", "650 programs (/)", "560 programs (/about/)", "newest change 2026-11-02"):
+            self.assertIn(words, text)
+        self.assertNotIn("999", text)
+        pages = (self.dir / "findings/02-scan-pages.md").read_text(encoding="utf-8")
+        self.assertIn("Kitchens for homes", pages)
+        self.assertNotIn("/secret/", self.opened)
+        job = guide_next.Job(self.dir)
+        saved, wrong = job.facts()
+        self.assertEqual(wrong, [])
+        self.assertIn("F501", saved)
+        self.assertEqual(job.facts(2)[0], {})
+        self.assertEqual(job.scan()["analytics"], "F502")
+
+    def test_rivals_get_their_own_numbers(self):
+        self.run_it(self.site)
+        self.run_it(self.site, "--rival")
+        self.run_it(self.site.replace("127.0.0.1", "localhost"), "--rival")
+        saved, wrong = guide_next.Job(self.dir).facts()
+        self.assertEqual(wrong, [])
+        self.assertTrue({"F501", "F551", "F601"} <= set(saved))
+
+    def test_a_robots_file_that_is_refused_closes_the_site(self):
+        real, robots_check.fetch = robots_check.fetch, lambda origin: (None, "robots.txt answered 403")
+        self.addCleanup(setattr, robots_check, "fetch", real)
+        self.assertEqual(self.run_it(self.site), 1)
+        self.assertEqual(self.opened, [])
+        self.assertIn("robots.txt answered 403", (self.dir / "findings/02-scan.md").read_text(encoding="utf-8"))
+
+    def test_a_site_that_cannot_be_read(self):
+        self.PAGES = {}
+        self.server.shutdown()
+        self.server.server_close()
+        self.assertEqual(self.run_it(self.site), 1)
+        self.assertIn("COULDN'T SCAN", (self.dir / "findings/02-scan.md").read_text(encoding="utf-8"))
 
 
 class Guide(unittest.TestCase):

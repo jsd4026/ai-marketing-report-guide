@@ -76,8 +76,9 @@ def fetch(origin):
 
 def main(argv):
     agent, urls = "Claude-User", argv[1:]
-    if urls[:1] == ["--agent"] and len(urls) > 1:
-        agent, urls = urls[1], urls[2:]
+    if "--agent" in urls[:-1]:
+        at = urls.index("--agent")
+        agent, urls = urls[at + 1], urls[:at] + urls[at + 2:]
     if not urls:
         print(__doc__)
         return 2
@@ -98,7 +99,7 @@ def main(argv):
             worst = 1
         else:
             refused = [name for name in dict.fromkeys(("*", agent)) if not allowed(text, path, name)]
-            print(f"REFUSED  {url}  (for {' and '.join(refused)})" if refused else f"ALLOWED  {url}")
+            print(f"REFUSED  {url}  (for {' and '.join(refused)})" if refused else f"ALLOWED  {url}  (for any tool, and {agent})")
             worst = 1 if refused else worst
     return worst
 

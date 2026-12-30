@@ -10,6 +10,7 @@ Before going further, confirm that the site, the name and any listing you found 
 
 The goal is a good first reply, not the report. Aim for about 20 useful pages, and stop at about 45 searches and page visits together (robots checks don't count, and neither do public accounts or filings). The full research comes after the person's corrections:
 
+- **First, if you can run code: `tools/scan.py`.** It opens up to 40 pages of the site and saves the page list, headings, tracking code, structured data and claims as facts F501 and up. Then spend your own visits on what it can't see: how the site looks, and what others say.
 - **The home page as a customer sees it:** if you can view pages, look at it at phone size before anything else, and read the words inside its pictures. Our own test missed four old phone numbers painted on a van until it did this.
 - **The site:** home, main product or service pages, about, contact, pricing or shipping, a few recent posts, the footer, and robots.txt.
 - **Outside it:** a search for the name, the maps listing, the main review sites, one or two directories or registries that fit the trade, and what comes up when a buyer searches for what they sell.
@@ -40,4 +41,4 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 - **Before you call a message weak or missing, quote the page's own words on it.** If a summary may have dropped them, say that.
 - **No screenshots and no way to look?** Put "Text-only version: nobody has looked at the website for this report" in the cover's description and in the summary. Give website design, phone view, speed and page code one honest Unknown each, not findings.
 
-<!-- END OF FILE: docs/RESEARCH_1.md. Code: 8cb6 -->
+<!-- END OF FILE: docs/RESEARCH_1.md. Code: 2db3 -->

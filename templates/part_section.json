@@ -8,6 +8,7 @@
  "tables": [
   {"title": "", "columns": ["Phrase", "Who shows up", "This business"], "rows": [["", "", ""]], "us_row": null, "note": "", "e": ["F33"]}
  ],
+ "rivals": [{"name": "Only in competitors.json: a real firm", "url": "https://", "goal": "G1"}],
  "charts": [],
  "images": [],
  "findings": [
@@ -23,7 +24,7 @@
    "no_action": "",
    "actions": [
     {
-     "title": "", "phase": "30", "why": "", "owner": "", "effort": "Low", "cost": "Free", "impact": "High",
+     "title": "", "goal": "G1", "phase": "30", "why": "", "owner": "", "effort": "Low", "cost": "Free", "impact": "High",
      "steps": ["", ""], "copy": "", "measure": "", "caution": "", "e": []
     },
     "Or only the exact title of an action you've already written"

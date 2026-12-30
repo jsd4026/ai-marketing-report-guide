@@ -10,7 +10,7 @@
    - `seo`: each phrase, and who shows up
    - `ai`: each question asked and who was named. If nobody could ask, show the readiness checks instead
    - `ads`: each business, what it runs, and what the ads say
-   - `competitors`: the same checks for everyone, this business included. Where it helps, add a second table: rivals down the side, services or customer groups across, and mark the groups nobody serves well
+   - `competitors`: **at least two real firms for each of the owner's goals,** also listed in `rivals`. "Specimen brokers" isn't a firm. Then the same checks for everyone, this business included. Where it helps, add a second table: rivals down the side, services or customer groups across, and mark the groups nobody serves well
    - `tracking`: **the numbers to watch.** Three to six, each with where to find it, today's figure or "Not known yet", how often to look, and what to do if it's going the wrong way. If the business has announced a goal, progress toward it comes first. Then **the year on one page:** each stage's main job, hours, money, busy dates and when it's done
 
    **The checker reads tables too:** every number needs a source row. For planned hours and money, add one source of the kind *Inferred* that says they're your own estimates, and list the figures in it. Don't take the figures out to get past the checker.
@@ -27,4 +27,4 @@
 
 A chart needs a note saying what the bars show and what they don't. Don't chart fewer than three things.
 
-<!-- END OF FILE: docs/SECTIONS.md. Code: 3e07 -->
+<!-- END OF FILE: docs/SECTIONS.md. Code: fa50 -->

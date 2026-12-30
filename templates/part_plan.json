@@ -2,7 +2,7 @@
  "intro": "One or two sentences on why the plan is in this order",
  "actions": [
   {
-   "section": "partners", "title": "", "phase": "365", "why": "", "owner": "", "effort": "Low", "cost": "Free", "impact": "High",
+   "section": "partners", "goal": "G1", "title": "", "phase": "365", "why": "", "owner": "", "effort": "Low", "cost": "Free", "impact": "High",
    "steps": ["", ""], "copy": "", "measure": "", "caution": "", "e": []
   }
  ]

@@ -6,6 +6,7 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 |---|---|---|
 | `robots_check.py <address> ...` | Says whether a site lets automated tools open a page | Only for robots.txt |
 | **`next.py FOLDER`** | **The one you need.** Says what to do next, checks each step, keeps the runbook, joins the parts and builds the page | Never |
+| **`scan.py FOLDER <website>`** | Reads up to 40 public pages, and saves the page list, headings, tracking code, structured data and claims as facts. `--rival` for a competitor, 6 pages | Yes. Obeys robots.txt, never fills in a form |
 | `check_report.py report.json` | Refuses a report that can't be traced or acted on | Never |
 | `build_report.py report.json report.html` | Checks the report, then builds the designed web page. `--draft` builds it anyway, marked DRAFT | Never |
 
@@ -19,7 +20,9 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 - An action without steps, an owner, a cost or a measure; a finding that leads nowhere; an empty stage in the plan.
 - A promised result.
 
-**The floor:** 40 channels, 25 sources, 15 actions, 3 competitors, findings in every section, and no more than 60% of channels Unknown. It's a floor, not a target: never pad a report to reach it. If there really is less to find, `next.py FOLDER --short channels "the three ways you looked"` lets it through, and the count says so.
+**It also looks inside:** steps too short to follow, too few words to paste, a goal of the owner's with no actions or no named rivals, a rival nobody looked at, tracking called Unknown when the scan found it, and two questions that are the same.
+
+**The floor:** 40 channels, 25 sources, 15 actions, 18 findings, 3 competitors, findings in every section, and no more than 60% of channels Unknown. It's a floor, not a target: never pad a report to reach it. If there really is less to find, `next.py FOLDER --short channels "the three ways you looked"` lets it through, and the count says so.
 
 **What it can't do.** It can't tell whether a number means what the sentence says, or whether the advice is any good. It skips the word "one" and vague words such as "hundreds". It finds "isn't there" claims by their wording, so an unusual wording can slip past.
 

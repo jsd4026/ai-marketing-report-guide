@@ -31,6 +31,8 @@ SAVED = {2: 8, 7: 8, 8: 8, 9: 6, 10: 6}  # step: fewest facts that show the work
 CHANNELS, SOURCES, ACTIONS, RIVALS, SKIPPED = 40, 25, 15, 3, 3
 # More than this isn't a plan: an owner can't tell what matters. Merge, move later or cut.
 MOST_ACTIONS, MOST_FIRST = 30, 10
+# A shallow report passes a count. These look at what's inside: good reports had 10 to 18 words in a step, a thin one had 2.
+FINDINGS, STEP_WORDS, COPY_WORDS, COPIES, PER_GOAL, LATER = 18, 7, 20, 5, 2, 3
 CAN_BLOCK = {3, 20, 21}
 STAGE = {5: "1 of 5, the first reply", 11: "2 of 5, the research", 15: "3 of 5, the sections", 18: "4 of 5, the plan and summary"}
 REPLY = ("CHECK THESE THREE FIRST", "WHAT I BELIEVE", "WHERE SOURCES DISAGREE", "WHAT I COULDN'T FIND OUT", "QUESTIONS",
@@ -106,6 +108,8 @@ class Job:
         """Every saved fact as a source: {"F12": {...}}, and what's wrong with any row."""
         found, bad = {}, []
         for path in sorted((self.dir / "findings").glob("*.md" if n is None else f"{n:02d}-*.md")):
+            if n is not None and "-scan" in path.name:
+                continue  # the scan's facts don't count as the step's own
             for line in read(path).splitlines():
                 if not re.match(r"[\s*|-]*F\d+\b[\s*]*\|", line):
                     continue
@@ -122,6 +126,10 @@ class Job:
                 name = re.sub(r"^https?://(www\.)?", "", url).rstrip("/") or ("The owner" if kind == "Told" else cells[-5] or "Our own working")
                 found[one] = {"id": "E" + one[1:], "kind": kind, "name": name, "url": url, "date": cells[-4], "counted": cells[-3], "showed": " / ".join(cells[1:-5])}
         return found, bad
+
+    def scan(self):
+        """What tools/scan.py found in the site's code: {"analytics": "F502"}."""
+        return dict(re.findall(r"^FOUND (\w+) (F\d+)$", read(self.dir / "findings" / "02-scan.md"), re.M))
 
     # The report ------------------------------------------------------------------
     def part(self, name):
@@ -254,20 +262,22 @@ class Job:
             text = re.sub(r"\b([FAD]\d+|E\d+)\b", lambda m: self.label.get(m.group(1), "F" + m.group(1)[1:] if m.group(1)[0] == "E" else m.group(1)), text)
             text = re.sub(r"^section (\w+)", r"report/\1.json", text)
             if "isn't in the source it points to" in text or "isn't in anything the report has shown" in text:
-                text += ". Add the F number of the fact that has it to 'e', or correct the number"
+                text += ". Add the F number of the fact that has it to 'e', or correct the number (a number in words counts too)"
             out.append(text)
         return self.lost + out
 
     # The checks for each step ----------------------------------------------------
     def check(self, n, said=""):
         need = codes(re.findall(r"\w+", self.plan[n][2]))
-        bad = [f"no code from docs/{name}.md. Open the whole file, do the step the way it says, then give the code in its last line"
+        bad = [f"no code from docs/{name}.md. Open the whole file, do the step the way it says, then put the code from its last line in the words after --done"
                for name, code in need.items() if not re.search(rf"\b{code}\b", said)]
         if n in SAVED:
             facts, wrong = self.facts(n)
             bad += wrong
             if len(facts) < SAVED[n] and "facts" not in self.excused():
-                bad.append(f"{len(facts)} facts saved in findings/{n:02d}-*.md. {SAVED[n]} is the least that shows the work was done")
+                bad.append(f"{len(facts)} facts of your own saved in findings/{n:02d}-*.md (the scan's facts don't count). {SAVED[n]} is the least that shows the work was done")
+        if n == 2 and not (self.dir / "findings" / "02-scan.md").exists() and "scan" not in self.excused():
+            bad.append(f'run python3 {GUIDE / "tools/scan.py"} "{self.dir}" [their website]. It reads the site for you and saves what it finds')
         if n == 4:
             bad += first_reply(read(self.dir / "findings" / "04-first-reply.md"))
         if n == 5 and not re.search(r"^\W*T1\b.{3,}", self.notes("What the person told me"), re.M):
@@ -298,9 +308,10 @@ class Job:
                 bad.append(f"report/{s['id']}.json: no findings")
             if s["id"] == "competitors" and "competitors" not in free and max([len(t.get("rows", [])) for t in s["tables"]] or [0]) < RIVALS:
                 bad.append(f"report/competitors.json: fewer than {RIVALS} rows in the table")
+        bad += self.depth(n, data)
         if n == 16 or n >= 19:
             if len(data["actions"]) > MOST_ACTIONS:
-                bad.append(f"{len(data['actions'])} actions. {MOST_ACTIONS} is the most. Merge the ones that belong together and cut the ones that matter least")
+                bad.append(f"{len(data['actions'])} actions in the whole report, counting the ones under findings. {MOST_ACTIONS} is the most. Merge the ones that belong together and cut the ones that matter least")
             first = sum(a["phase"] == "30" for a in data["actions"])
             if first > MOST_FIRST:
                 bad.append(f"{first} actions in the first 30 days. {MOST_FIRST} is the most. Keep the ones the owner has time for, and move the rest to 60, 90 or 365")
@@ -324,6 +335,74 @@ class Job:
             (self.dir / "report.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
         return bad
 
+    def depth(self, n, data):
+        """Is it deep enough to be worth paying for? Counts can't show that, so look inside."""
+        bad, found = [], self.scan()
+        goals = {str(g.get("id")): g.get("goal") for g in (self.part("start") or {}).get("goals") or [] if isinstance(g, dict) and str(g.get("goal") or "").strip()}
+        for one, goal in goals.items():
+            if len(str(goal).split()) > 25:
+                bad.append(f"report/start.json: goal {one} is several goals in one. Split it, so each gets its own actions: 25 words at most")
+        if not 1 <= len(goals) <= 8:
+            bad.append('report/start.json: "goals" needs one to eight things the owner wants, in their order, like {"id": "G1", "goal": "More kitchen jobs"}. Take them from T1, T2 and so on')
+        for c in data["channels"]:
+            for kind, name in (("analytics", r"analytics"), ("schema", r"structured data")):
+                if kind in found and re.search(name, str(c.get("name")), re.I) and str(c.get("status")).lower() in ("unknown", "gap", "open lane"):
+                    bad.append(f"channel '{c.get('name')}' is {c.get('status')}, but the scan found it on the site ({found[kind]}). Say what's there, and what only the owner can see")
+        paths = re.findall(r"https?://[^\s|)]+", read(self.dir / "findings" / "02-scan-pages.md"))
+        for s in data["sections"]:
+            if s.get("skipped") and s["findings"]:
+                bad.append(f"report/{s['id']}.json: 'skipped' is filled in, so its findings would be left out of the page. Empty 'skipped', or move the findings")
+            for f in s["findings"]:
+                there = same_name(f.get("title"), paths) if f.get("absence") or re.search(r"\b(?:no|not|none|without|missing|lacks?)\b", str(f.get("title")), re.I) else []
+                looked = str((f.get("absence") or {}).get("searched")) + str(f.get("how"))
+                if there and not any(p in looked for p in there):
+                    bad.append(f"{self.label[f['id']]}: the site has pages that look like the thing you say isn't there: {', '.join(there[:3])}. Open them. Then correct the finding, or name the page you opened in 'how'")
+        voice = [self.label[x["id"]] for x in [*(f for s in data["sections"] for f in s["findings"]), *data["actions"]]
+                 if re.search(r"\bthe owner\b", json.dumps([x.get(k) for k in ("title", "text", "matters", "why", "steps", "measure")]), re.I)]
+        if len(voice) > 3:  # a few can be right: "the owner of the house"
+            bad.append(f"these say 'the owner', but the report speaks to them: write 'you', and change the verb with it. {'; '.join(voice[:6])}")
+        slips = re.findall(r"(?:\S+ ){0,3}\byou (?:runs|knows|controls|owns|sells|wants|needs|offers|names|chooses|spends|has|does)\b(?: \S+)?|\bAsk you\b(?: \S+){0,2}", said([data["sections"], data["actions"]]))
+        if len(slips) > 1:  # one can be right: "a firm that calls you wants an answer"
+            bad.append("these read as if a word was swapped without reading the sentence: '" + "'; '".join(dict.fromkeys(slips[:8])) + "'. Rewrite each sentence")
+        coded = sorted({c for c in goals if c != "G2" and re.search(rf"\b{re.escape(c)}\b", said([data["sections"], data["actions"]]))})  # G2 is also a review site
+        if coded:
+            bad.append(f"the report's text uses the codes {', '.join(coded)}, which mean nothing to the reader. Name the goal in words. The codes belong only in \"goal\"")
+        ads = next((s for s in data["sections"] if s["id"] == "ads"), None)
+        if ads and "ads" in found and "E" + found["ads"][1:] not in [e for x in [ads, *ads["findings"], *ads["tables"]] for e in x.get("e") or []]:
+            bad.append(f"report/ads.json: the scan found ad tracking code on the site ({found['ads']}). Say so, use that fact, and say what it does and doesn't show")
+        if (n == 15 or n >= 19) and "competitors" not in self.excused():
+            facts = " ".join(f"{s['showed']} {s['name']} {s['url']}" for s in self.facts()[0].values() if s["kind"] != "Told").lower()
+            rivals = [r for r in (self.part("competitors") or {}).get("rivals") or [] if isinstance(r, dict)]
+            for r in rivals:
+                site = re.sub(r"^https?://(?:www\.)?|/.*$", "", str(r.get("url") or "").lower())
+                if not r.get("name") or str(r["name"]).lower() not in facts and (not site or site not in facts):
+                    bad.append(f"report/competitors.json: nothing is saved about the rival '{r.get('name')}'. Look at it (tools/scan.py with --rival), and save what you see")
+            for one, goal in goals.items():
+                if sum(serves(r, one) for r in rivals) < PER_GOAL:
+                    bad.append(f'report/competitors.json: "rivals" names fewer than {PER_GOAL} real firms for {one}, "{goal}". A kind of firm isn\'t a name. Search for who else a buyer of that would ask')
+        for a in data["actions"]:
+            steps = [len(str(s).split()) for s in a.get("steps") or []]
+            if steps and sum(steps) < STEP_WORDS * len(steps):
+                bad.append(f"{self.label[a['id']]}: the steps are too short to follow. Name the page, the setting, the person or the words, so someone else could do it on Monday")
+        if n == 16 or n >= 19:
+            if sum(len(str(a.get("copy") or "").split()) >= COPY_WORDS for a in data["actions"]) < COPIES:
+                bad.append(f"fewer than {COPIES} actions have words the owner can paste ({COPY_WORDS} words or more in 'copy'): a headline with its first lines, a post, an email, an ad")
+            for one, goal in goals.items():
+                if sum(serves(a, one) for a in data["actions"]) < PER_GOAL:
+                    bad.append(f'fewer than {PER_GOAL} actions are for {one}, "{goal}". Give each action that serves it "goal": "{one}"')
+                elif not any(a.get("goal") in (one, [one]) for a in data["actions"]):
+                    bad.append(f'no action is for {one} alone, "{goal}". What would someone do this month if that were the only goal? Add it')
+            later = sum(str(a.get("phase")) == "365" for a in data["actions"])
+            if later < LATER:
+                bad.append(f"{later} actions for months 4 to 12. {LATER} is the least: this is a plan for a year. What do the first 90 days make possible?")
+            total = sum(len(s["findings"]) for s in data["sections"])
+            if total < FINDINGS:
+                bad.append(f"{total} findings. {FINDINGS} is the least. Go back to the saved facts you haven't used")
+        if n >= 18:
+            for a, b in alike([str(q.get("question")) for q in data["discovery"]]):
+                bad.append(f"two open questions ask nearly the same thing: '{a}' and '{b}'. Keep one")
+        return bad
+
     def page(self, data):
         try:
             page = build_report.Page(json.loads(json.dumps(data)), self.dir).build()
@@ -334,6 +413,10 @@ class Job:
             raise Bad("; ".join(dead))
         return page
 
+    def line(self):
+        d = self.join()
+        return f"{sum(len(s['findings']) for s in d['sections'])} findings, {len(d['actions'])} actions, {len(d['channels'])} channels, {len(d['sources'])} sources."
+
     def count(self):
         d = self.join()
         return "\n".join(("| Part | In the report |", "|---|---|", f"| Channels | {len(d['channels'])} |",
@@ -342,6 +425,24 @@ class Job:
                           f"| Open questions | {len(d['discovery'])} |", f"| Facts saved, facts used | {len(self.facts()[0])}, {len(d['sources'])} |",
                           *(f"| Less than usual | {x} |" for x in re.findall(r"^SHORT .*$", read(self.book), re.M)),
                           *(f"| Not done | {self.plan[n][1]}: {self.status(n)} |" for n in self.plan if self.status(n).startswith("BLOCKED"))))
+
+
+def said(x):
+    """Everything the reader sees in it."""
+    if isinstance(x, dict):
+        return " ".join(said(v) for k, v in x.items() if k != "goal")
+    return " ".join(map(said, x)) if isinstance(x, list) else str(x)
+
+
+def serves(item, goal):
+    return goal in (item["goal"] if isinstance(item.get("goal"), list) else [item.get("goal")])
+
+
+def same_name(title, urls):
+    """Pages whose address has two neighboring words of the title: "customer case studies" and /case-studies/."""
+    words = re.findall(r"[a-z]{4,}", str(title).lower())
+    pairs = [f"{a[:4]}[a-z]*-{b[:4]}" for a, b in zip(words, words[1:])]
+    return [u for u in urls if any(re.search(rf"[/-]{p}", u.lower()) for p in pairs)]
 
 
 def alike(titles):
@@ -366,8 +467,8 @@ def first_reply(text):
         cells = [c.strip() for c in row.strip(" |").split("|")]
         if len(cells) < 5 or not all(cells):
             bad.append(f"belief {cells[0]} needs what you think, where you saw it and how sure you are")
-        elif "compete" in cells[1].lower() and re.search(r"\bnot (?:yet )?(?:listed|named|known)\b|\bspecific names\b", cells[2], re.I):
-            bad.append("competitors: give real names. Search for who else sells this")
+        elif "compete" in cells[1].lower() and len(set(re.findall(r"\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}\b", " ".join(cells[2:4]).lower()))) < 3:
+            bad.append("competitors: give at least three real firms, each with its web address, like 'Acme Tiles (acmetiles.com)'. Search for who else sells this")
     asked = re.search(r"^\W*QUESTIONS.*?$(.*?)^\W*A FEW THINGS", text, re.M | re.S)
     for one in re.findall(r"^\s*\d+\..*(?:\n(?!\s*\d+\.).+)*", asked.group(1) if asked else "", re.M):
         if "Default:" not in one:
@@ -384,7 +485,7 @@ def tell(job):
         page = read(job.dir / "report.html")
         code = hashlib.sha256(page.encode()).hexdigest()[:4]
         print(f"FINISHED. Check code {code}. Read docs/HANDOVER.md, give the person report.html and this count, and end your message with:\n\n"
-              f"FINISHED: step 23 of 23. Check code {code}.\n\n{job.count()}")
+              f"FINISHED: step 23 of 23. Check code {code}. {job.line()}\n\n{job.count()}")
         return 0
     _, do, files, done = job.plan[n][:4]
     print(f"NOT FINISHED. NOW: step {n} of 23. {do}")
@@ -392,10 +493,16 @@ def tell(job):
     if names:
         print("Open and read whole: " + ", ".join(str(GUIDE / "docs" / f"{x}.md") for x in names))
     print(f"Done means: {done}")
+    if n == 2:
+        print(f'First run: python3 {GUIDE / "tools/scan.py"} "{job.dir}" [their website]\nThen read what it saved. It saves you 40 page visits: spend them on what it can\'t see.')
+    if n == 10:
+        print(f'For each one, run: python3 {GUIDE / "tools/scan.py"} "{job.dir}" [their website] --rival')
     if n in WRITE:
         left = [s for s in WRITE[n] if job.part(s) is None]
         if left:
             print(f"Write one at a time: {', '.join(f'report/{s}.json' for s in left)}. Copy {GUIDE / 'templates/part_section.json'}. Run this again after each one.")
+    if n in CAN_BLOCK:
+        print(f'Really can\'t do it in this app? Then don\'t stop: use --blocked {n} "why, in a sentence" in place of --done. The report will say so.')
     if n == 5:
         print("Send the first reply now, then STOP. This is the one planned stop.")
     else:
@@ -412,8 +519,8 @@ def main(argv):
     job = Job(argv[1])
     try:
         if len(argv) == 5 and argv[2] == "--short":
-            if argv[3] not in ("channels", "sources", "actions", "competitors", "facts") or len(argv[4]) < 40:
-                print("Say what there's less of (channels, sources, actions, competitors or facts), and the three ways you looked for more.")
+            if argv[3] not in ("channels", "sources", "actions", "competitors", "facts", "scan") or len(argv[4]) < 40:
+                print("Say what there's less of (channels, sources, actions, competitors, facts or scan), and the three ways you looked for more.")
                 return 1
             job.book.write_text(read(job.book).rstrip("\n") + f"\n\nSHORT {argv[3]}: " + argv[4].replace("\n", " ") + "\n", encoding="utf-8")
         elif len(argv) == 5:

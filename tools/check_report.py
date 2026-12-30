@@ -332,7 +332,7 @@ class Checker:
             # Steps, wording and targets are advice, so their numbers need no source.
             # A title may repeat a target its own steps set ("Have 30 first conversations"). The reason may not.
             goals = numbers(" . ".join(a.get("steps", [])))
-            for number in sorted(numbers(a.get("title", "")) - goals - self.known - self.cited(a)):
+            for number in sorted(numbers(re.sub(r"\b20[2-4]\d\b", " ", a.get("title", ""))) - goals - self.known - self.cited(a)):
                 self.say(f"{a['id']}: {number} isn't in anything the report has shown")
             self.trace(a["id"], a.get("why", ""), a.get("e", []), loose=True, required=False)
             self.promises(a["id"], words(a, "title", "why", "measure") + " . " + " . ".join(a.get("steps", [])))

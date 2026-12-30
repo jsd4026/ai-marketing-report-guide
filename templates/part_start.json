@@ -1,6 +1,10 @@
 {
  "business": {"name": "", "url": "https://", "what": "One plain sentence: what it sells, to whom, where", "started": null},
  "prepared": {"title": "Marketing audit and growth plan", "for": "", "by": "", "date": "2026-01-31", "lang": "en", "hide_credit": false},
+ "goals": [
+  {"id": "G1", "goal": "What they want most, in their words"},
+  {"id": "G2", "goal": "What they want next. One to eight, each one thing"}
+ ],
  "agreed": [
   {"what": "What you want more of", "answer": "", "confirmed": "Yes"}
  ]

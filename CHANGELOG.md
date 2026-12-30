@@ -1,5 +1,14 @@
 # Changes
 
+## 0.16.0 (December 30, 2026)
+
+- **The guide now reads the website itself.** `tools/scan.py` opens up to 40 pages and saves the page list, headings, tracking code, structured data and claims as facts. In a test, an AI finished every step, but called the tracking "unknown" when it was in the page code, and suggested pages without noticing a similar one was already there.
+- **Counts aren't enough, so the tool looks inside.** That report passed every count with steps such as "Draft new hero". Steps too short to follow, and plans with too few words to paste, are now refused.
+- **Everything the owner wants gets a plan.** Their goals go in `start.json`. Each needs at least two actions, one of them for that goal alone, and two named rivals that were looked at.
+- **Before saying something isn't on the site, look at its page list.** The tool refuses "no case studies" when the site has a page with that name, until the page has been opened.
+- **The first reply needs real competitors,** each with its web address.
+- The last line shows how many findings, actions, channels and sources there are.
+
 ## 0.15.0 (December 30, 2026)
 
 - **One tool now leads the work.** `tools/next.py` says what to do, checks it, keeps the runbook and says what's next. It replaces the finish check and the hand-kept table.

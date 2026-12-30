@@ -23,7 +23,7 @@ The method is the same, so there's no separate version to keep up to date. Only 
 | AI | What to know |
 |---|---|
 | **ChatGPT** | Use a mode that can browse and create files. If it can't run the tools, ask for the report as one HTML file, as [REPORT.md](REPORT.md) describes |
-| **Grok** | In our one test, on 0.10.2, it stopped for corrections as it should. Then it gave a short summary in the chat, although it could make files and run code. Its page reader had also cut four guide files short. Version 0.11.0 is built to prevent both: short files, and a runbook. Later, in a small test of the runbook with findings files, it opened five pages, saved 15 facts and built a page from them in one reply. With 0.13.0 it skipped the file that sets the first reply, and admitted it when asked. With 0.14.0 the first reply was good, but it gave up at the report file and wrote a tiny page by hand. 0.15.0 builds the report in small checked parts. Not tried there yet |
+| **Grok** | In our one test, on 0.10.2, it stopped for corrections as it should. Then it gave a short summary in the chat, although it could make files and run code. Its page reader had also cut four guide files short. Version 0.11.0 is built to prevent both: short files, and a runbook. Later, in a small test of the runbook with findings files, it opened five pages, saved 15 facts and built a page from them in one reply. With 0.13.0 it skipped the file that sets the first reply, and admitted it when asked. With 0.14.0 the first reply was good, but it gave up at the report file and wrote a tiny page by hand. With 0.15.0 it finished every step in one run, but the report was shallow. 0.16.0 checks the depth too. Not tried there yet |
 | **Codex, Cursor, Grok's command-line tool** | They can run code, so follow the Claude Code row. Pictures and browsing depend on your setup |
 | **Any other** | It has to be able to open web pages. If it can't, don't use it for this |
 
@@ -37,4 +37,4 @@ The method is the same, so there's no separate version to keep up to date. Only 
 
 Tried it with another AI? [Tell us what happened](../CONTRIBUTING.md).
 
-<!-- END OF FILE: docs/TOOLS.md. Code: ded6 -->
+<!-- END OF FILE: docs/TOOLS.md. Code: 1fda -->

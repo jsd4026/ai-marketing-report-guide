@@ -11,6 +11,8 @@ You write it in small files, in the `report` folder, one at a time. `tools/next.
 | `plan.json` | [part_plan.json](../templates/part_plan.json) |
 | `summary.json` | [part_summary.json](../templates/part_summary.json) |
 
+**`goals` in `start.json`:** one for each thing the owner would count separately, in their order. "More kitchens, more bathrooms and a second van" is three goals.
+
 **`e` is where a claim comes from:** the F numbers of the saved facts. You never type a source again: the tool makes the source list from the findings files.
 
 **What the checker refuses most often:**
@@ -52,4 +54,4 @@ You write it in small files, in the `report` folder, one at a time. `tools/next.
 
 There's no length limit. There is a rule: **every paragraph earns its place.** Say a thing once, in the part where it belongs, and link to it. Detail goes behind the evidence click.
 
-<!-- END OF FILE: docs/REPORT.md. Code: 74b3 -->
+<!-- END OF FILE: docs/REPORT.md. Code: 832f -->
