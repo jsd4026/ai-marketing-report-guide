@@ -5,9 +5,8 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 | Tool | What it does | Goes online? |
 |---|---|---|
 | `robots_check.py <address> ...` | Says whether a site lets automated tools open a page | Only for robots.txt |
+| **`next.py FOLDER`** | **The one you need.** Says what to do next, checks each step, keeps the runbook, joins the parts and builds the page | Never |
 | `check_report.py report.json` | Refuses a report that can't be traced or acted on | Never |
-| `finish_check.py RUNBOOK.md report.json report.html` | Says FINISHED, or KEEP GOING and the step to go back to: skipped, swapped or unproven steps, unsaved facts, a thin report | Never |
-| `finish_check.py RUNBOOK.md findings/04-first-reply.md` | Says SEND IT, or what the first reply is missing | Never |
 | `build_report.py report.json report.html` | Checks the report, then builds the designed web page. `--draft` builds it anyway, marked DRAFT | Never |
 
 ## What the checker refuses
@@ -20,7 +19,7 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 - An action without steps, an owner, a cost or a measure; a finding that leads nowhere; an empty stage in the plan.
 - A promised result.
 
-**The finish check's floor:** 40 channels, 25 sources, 15 actions, 3 competitors, findings in every section, and no more than 60% of channels Unknown. It's a floor, not a target: never pad a report to reach it. If there really is less to find, a `SHORT` line in the runbook says what was tried, and the check lets it through.
+**The floor:** 40 channels, 25 sources, 15 actions, 3 competitors, findings in every section, and no more than 60% of channels Unknown. It's a floor, not a target: never pad a report to reach it. If there really is less to find, `next.py FOLDER --short channels "the three ways you looked"` lets it through, and the count says so.
 
 **What it can't do.** It can't tell whether a number means what the sentence says, or whether the advice is any good. It skips the word "one" and vague words such as "hundreds". It finds "isn't there" claims by their wording, so an unusual wording can slip past.
 

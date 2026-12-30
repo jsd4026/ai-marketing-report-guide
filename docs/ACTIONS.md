@@ -5,7 +5,7 @@ This is what the owner is paying for. Make each one good enough to hand to someo
 | Field | Good looks like |
 |---|---|
 | `title` | A thing to do: "Build a page for each service, starting with roofing" |
-| `phase` | When: "30", "60" or "90" days, or "365" for months 4 to 12. `section` says which of the eleven it belongs to |
+| `phase` | When: "30", "60" or "90" days, or "365" for months 4 to 12. In `plan.json`, `section` says which of the eleven it belongs to |
 | `why` | The benefit to this business, in one or two sentences |
 | `owner` | You, whoever runs the website, a photographer, a lawyer |
 | `effort`, `cost`, `impact` | Low, Medium or High (`cost` can be Free). Your judgment. A few words may follow: "Low, about two hours" |
@@ -22,13 +22,15 @@ This is what the owner is paying for. Make each one good enough to hand to someo
 
 **Already behind on work?** Then the first actions are the ones that shorten the wait or set the right date, such as pausing slow items. Bring in more buyers only after that.
 
+**Keep it to 15 to 30 actions, with ten at most in the first 30 days.** Never say the same thing twice: if two findings need the same action, give its exact title in both.
+
 **Fit the plan to the owner's hours.** Each stage has to fit the time they said they have. If they have a few hours a month, put the rest under months 4 to 12, and say which three actions matter if they do nothing else.
 
 **Say what an action could be worth, but only with the owner's own numbers.** If they told you an average sale and how many inquiries become customers, show the sum: "An average job is $8,000 (you told us), so one extra job a year would cover this." That's arithmetic, not a promise. Never fill in a number they didn't give. Without theirs, keep Low, Medium or High, and say which number would settle it.
 
 **Then test each action:** "Would I say this to every business?" If so, make it specific or cut it. "Post more on social media" fails. "Post the three jobs you photographed in Warren, one a week, with the street's age of house and what went wrong" passes.
 
-An action usually answers a finding. If it answers no problem, such as following up estimates, give it a `section` instead: it's an opportunity, and it needs no made-up finding.
+An action usually answers a finding. If it answers no problem, such as following up estimates, put it in `plan.json` with a `section`: it's an opportunity, and it needs no made-up finding.
 
 ## The order of the plan
 
@@ -47,4 +49,4 @@ Respect "before you start" conditions. Don't put an ad campaign before the regis
 - Leave out anything the consultant told you in private. Tell the consultant about sensitive things in the chat instead: a home address on show, a job the founder hasn't left yet, a dispute.
 - Never use one client's facts in another's report.
 
-<!-- END OF FILE: docs/ACTIONS.md. Code: b4fe -->
+<!-- END OF FILE: docs/ACTIONS.md. Code: cad6 -->

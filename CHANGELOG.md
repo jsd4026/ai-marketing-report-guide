@@ -1,5 +1,14 @@
 # Changes
 
+## 0.15.0 (December 30, 2026)
+
+- **One tool now leads the work.** `tools/next.py` says what to do, checks it, keeps the runbook and says what's next. It replaces the finish check and the hand-kept table.
+- **The report is written in small files,** one for each section, and each is checked as it's written. In a test, an AI did the research, then gave up when one big file was refused, and wrote a tiny page by hand.
+- **Facts are typed once.** The tool makes the source list from the saved findings, and numbers the findings, actions and questions itself.
+- **The checker no longer trips on names with digits,** such as B2B, GA4 and ISO 13485, and reads 9k as 9,000. That was our mistake.
+- **A plan has 30 actions at most, ten in the first month, and no repeats.** A test run by a small AI wrote 47, too many for an owner with a few hours a month.
+- Only the tool can print FINISHED, with a check code the AI has to show you.
+
 ## 0.14.0 (December 30, 2026)
 
 - **Proof that each file was opened.** In a test, an AI skipped the file that sets the first reply and worked from the prompt instead. Now every file in `docs/` ends with a code that goes in the runbook, and the finish check compares them.

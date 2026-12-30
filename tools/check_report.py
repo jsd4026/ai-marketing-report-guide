@@ -63,6 +63,12 @@ def numbers(text):
     text = re.sub(r"\[?\b[EF]\d+\b\]?", " ", text)
     text = re.sub(r"(?:\+?1[ .-]?)?\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b", " ", text)  # phone
     text = DATES.sub(" ", text)
+    # Digits in a name aren't a count: B2B, GA4, H2, BSL-2, ISO 13485, 510(k).
+    text = re.sub(r"\b(?:ISO|IEC|EN|IVDR|CFR|RFC)[ -]?\d[\d:.-]*\b|\b\d+\([a-z]\)|\b[A-Z]{2,}[-\u2010-\u2013]\d+\b", " ", text)
+    text = re.sub(r"\b[A-Za-z]+\d+[A-Za-z]*\b", " ", text)
+    text = re.sub(r"\b(\d[\d,]*(?:\.\d+)?)\s?([KkM])\b(?!\w)", lambda m: format(
+        (Decimal(m.group(1).replace(",", "")) * (1000000 if m.group(2) == "M" else 1000)).normalize(), "f"), text)
+    text = re.sub(r"\b\d+[A-Z][A-Za-z]*\b", " ", text)  # 3D
     text = re.sub(r"\bdays 31 to 60\b|\bdays 61 to 90\b|\bmonths 4 to 12\b|\bfirst 30 days\b", " ", text, flags=re.I)
     # "Your two pages" points at something already counted.
     text = re.sub(r"\b(your|his|her|its|their|our|both|these|those) (?:two|three|four)\b", " ", text, flags=re.I)

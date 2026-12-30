@@ -1,0 +1,45 @@
+{
+ "title": "Search engines (SEO)",
+ "intro": "One or two sentences with your judgment",
+ "verdict": "Strong, Solid, Gap, Not yet built or Unknown",
+ "verdict_why": "One sentence",
+ "e": ["F12"],
+ "skipped": "",
+ "tables": [
+  {"title": "", "columns": ["Phrase", "Who shows up", "This business"], "rows": [["", "", ""]], "us_row": null, "note": "", "e": ["F33"]}
+ ],
+ "charts": [],
+ "images": [],
+ "findings": [
+  {
+   "title": "",
+   "text": "What you saw",
+   "matters": "Why it matters to this business",
+   "how": "Seen. What was looked at, and what was left out",
+   "sure": "High",
+   "wrong_if": "",
+   "e": ["F34", "F35"],
+   "absence": null,
+   "no_action": "",
+   "actions": [
+    {
+     "title": "", "phase": "30", "why": "", "owner": "", "effort": "Low", "cost": "Free", "impact": "High",
+     "steps": ["", ""], "copy": "", "measure": "", "caution": "", "e": []
+    },
+    "Or only the exact title of an action you've already written"
+   ]
+  },
+  {
+   "title": "Something that isn't there",
+   "text": "", "matters": "", "how": "", "sure": "Medium", "wrong_if": "", "e": ["F36"],
+   "absence": {"searched": "The exact words, place and tool", "confidence": "Medium", "normal": "Only for a business under a year old. Starts 'Normal at this age' or 'Not explained by age'"},
+   "no_action": "Why nothing needs doing", "actions": []
+  }
+ ],
+ "channels": [
+  {"name": "Technical SEO", "status": "Working", "what": "", "e": ["F12"]},
+  {"name": "Helpful content", "status": "Open lane", "what": "", "e": ["F36"], "absence": {"searched": "", "confidence": "High"}},
+  {"name": "Search Console", "status": "Unknown", "what": "Only you can see this", "question": {"question": "", "who": "", "how": "", "changes": ""}}
+ ],
+ "actions": []
+}

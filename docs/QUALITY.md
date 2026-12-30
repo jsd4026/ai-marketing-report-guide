@@ -4,7 +4,7 @@ A source next to a number proves the number exists. It doesn't prove the number 
 
 ## 1. What software can check
 
-Run `tools/check_report.py` ([how](../tools/README.md)). If you can't run code, go through these by hand:
+`tools/next.py` checks these for you ([what it refuses](../tools/README.md)). If you can't run code, go through them by hand:
 
 - Every finding points to a source, and every number in it is in that source.
 - Everything that "isn't there" says how you looked and how sure you are. For a business under a year old, it also says whether that's normal.
@@ -66,4 +66,4 @@ Keep a short list while you work: a count you doubt, two sources that disagree, 
 
 A section where the hand checks were skipped isn't "thin" if it says what wasn't checked and how to find out.
 
-<!-- END OF FILE: docs/QUALITY.md. Code: 8445 -->
+<!-- END OF FILE: docs/QUALITY.md. Code: 264d -->

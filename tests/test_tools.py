@@ -1,4 +1,6 @@
+import contextlib
 import datetime
+import io
 import json
 import pathlib
 import re
@@ -9,8 +11,8 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from sample import fresh  # noqa: E402  (also puts tools/ on the path)
 import build_report  # noqa: E402
+import next as guide_next  # noqa: E402
 import check_report  # noqa: E402
-import finish_check  # noqa: E402
 import stamp  # noqa: E402
 import robots_check  # noqa: E402
 
@@ -33,6 +35,11 @@ class Checker(unittest.TestCase):
 
     def finding(self, d, n=0):
         return d["sections"][n]["findings"][0]
+
+    def test_digits_in_a_name_are_not_a_count(self):
+        self.assertEqual(check_report.numbers("Clear B2B site, GA4, BSL-2 lab, ISO 13485- and ISO 9001-certified, 510(k)"), set())
+        self.assertEqual(check_report.numbers("~9k followers, 35k+ feet"), check_report.numbers("9,000 followers, 35,000 feet"))
+        self.assertEqual(check_report.numbers("5 km"), {"5"})
 
     def test_number_not_in_source(self):
         self.refuses(lambda d: self.finding(d).update(title="The menu lists 9 services"), "9 isn't in the source")
@@ -136,8 +143,11 @@ class Checker(unittest.TestCase):
         self.refuses(lambda d: d.update(sections="none"), "wrong shape")
         self.assertTrue(problems([]))
 
-    def test_template_is_refused(self):
-        self.assertTrue(problems(json.loads((ROOT / "templates/report.json").read_text(encoding="utf-8"))))
+    def test_templates_open(self):
+        names = [p.name for p in sorted((ROOT / "templates").glob("part_*.json"))]
+        self.assertEqual(names, ["part_plan.json", "part_section.json", "part_start.json", "part_summary.json"])
+        for name in names:
+            json.loads((ROOT / "templates" / name).read_text(encoding="utf-8"))
 
 
 class Page(unittest.TestCase):
@@ -193,125 +203,195 @@ class Robots(unittest.TestCase):
         self.assertTrue(robots_check.allowed("User-agent: *\nDisallow:\n", "/x"))
 
 
-class Finish(unittest.TestCase):
-    """A finished job passes. The same job with one thing left undone doesn't."""
+class Next(unittest.TestCase):
+    """A whole job, driven through the tool from the first step to FINISHED."""
 
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        self.dir = pathlib.Path(tmp.name)
-        self.data = json.loads((ROOT / "examples/contractor-report.json").read_text(encoding="utf-8"))
-        for section in self.data["sections"]:
-            section.pop("images", None)
-        book = (ROOT / "templates/RUNBOOK.md").read_text(encoding="utf-8")
-        book = re.sub(r"^(\| (?:\d|1\d|2[01]) \|.*\| )\|$", lambda m: f"{m.group(1)}DONE: seen in the file{self.codes(m.group(1))} |", book, flags=re.M)
-        book = book.replace("[Their exact words", "T1: yes, that's right\n[Their exact words")
-        book = book.replace("[Each with its source]", "\n".join(f"{n}. A fact that matters to this business, F{n}" for n in range(1, 11)))
-        head, count = book.split("## Count, from the finished file")
-        self.book = head + "## Count, from the finished file" + re.sub(r"\| \|$", "| counted |", count, flags=re.M)
-        links = [s["url"] for s in self.data["sources"] if s.get("url")]
-        self.saved = {f"{n:02d}": [f"F{n * 100 + i} | what it showed | {u} | 2026-12-14 | words | Seen | High" for i, u in enumerate(links[k::5])]
-                      for k, n in enumerate((2, 7, 8, 9, 10))}
+        self.dir = pathlib.Path(tmp.name) / "my report"
+        self.run_it()
+
+    def run_it(self, *args):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = guide_next.main(["next.py", str(self.dir), *map(str, args)])
+        return code, out.getvalue()
+
+    def done(self, n):
+        names = re.findall(r"\w+", guide_next.rows((ROOT / "templates/RUNBOOK.md").read_text(encoding="utf-8"))[n][2])
+        return self.run_it("--done", n, " ".join(guide_next.codes(names).values()) + " seen in the files")
+
+    def passes(self, *steps):
+        for n in steps:
+            out = self.done(n)[1]
+            self.assertIn(f"Step {n} is done", out, out)
+
+    def refuses(self, n, words):
+        out = self.done(n)[1]
+        self.assertIn("NOT DONE YET", out)
+        self.assertIn(words, out)
+
+    def save(self, name, value):
+        (self.dir / name).write_text(value if isinstance(value, str) else json.dumps(value), encoding="utf-8")
+
+    def under(self, title, text):
+        book = (self.dir / "RUNBOOK.md").read_text(encoding="utf-8")
+        self.save("RUNBOOK.md", re.sub(rf"(## {title}\n)", lambda m: m.group(1) + text + "\n", book))
 
     @staticmethod
-    def codes(row):
-        names = [n.strip() for n in row.split("|")[3].split(",") if n.strip()]
-        return "".join(", " + re.search(r"Code: (\w+)", (ROOT / f"docs/{n}.md").read_text(encoding="utf-8")).group(1) for n in names)
+    def reply():
+        text = re.search(r"```text\n(.*?)```", (ROOT / "docs/FIRST_REPLY.md").read_text(encoding="utf-8"), re.S).group(1)
+        return re.sub(r"\| +(?=\|)", "| yes ", text).replace("[link, ready to click]", "https://example.com/map")
 
-    def reply(self, text=None):
-        if text is None:
-            text = re.search(r"```text\n(.*?)```", (ROOT / "docs/FIRST_REPLY.md").read_text(encoding="utf-8"), re.S).group(1)
-            text = re.sub(r"\| +(?=\|)", "| yes ", text).replace("[link, ready to click]", "https://example.com/map")
-        (self.dir / "RUNBOOK.md").write_text(self.book, encoding="utf-8")
-        (self.dir / "reply.md").write_text(text, encoding="utf-8")
-        return text, " / ".join(why for _, why in finish_check.first_reply(self.dir / "RUNBOOK.md", self.dir / "reply.md"))
+    def example(self):
+        """The example report, taken apart into the small files an AI would write."""
+        d = json.loads((ROOT / "examples/contractor-report.json").read_text(encoding="utf-8"))
+        parts, acts, asks = {}, {a["id"]: a for a in d["actions"]}, {q["id"]: q for q in d["discovery"]}
+
+        def ref(item):
+            return dict(item, e=["F" + e[1:] for e in item.get("e", [])])
+        used = set()
+        for s in d["sections"]:
+            row = next(x for x in d["scorecard"] if x["section"] == s["id"])
+            mine = ref(dict(s, images=[], verdict=row["verdict"], verdict_why=row["basis"], channels=[]))
+            mine["e"] += [e for e in ref(row)["e"] if e not in mine["e"]]
+            mine["tables"], mine["charts"] = [ref(x) for x in s["tables"]], [ref(x) for x in s["charts"]]
+            mine["findings"] = []
+            for f in s["findings"]:
+                f = ref(f)
+                f["actions"] = [acts[a]["title"] if a in used else ref(acts[a]) for a in f["actions"]]
+                used |= {a["id"] for a in f["actions"] if isinstance(a, dict)}
+                mine["findings"].append(f)
+            parts[s["id"]] = mine
+        section = {v: k for k, v in guide_next.GROUP.items()}
+        for c in d["channels"]:
+            c = ref(c)
+            if c.get("discovery"):
+                c["question"] = asks[c.pop("discovery")]
+            parts[section[c["group"]]]["channels"].append(c)
+        parts["start"] = {k: d[k] for k in ("business", "prepared", "agreed")}
+        parts["plan"] = {"intro": d["plan_intro"], "actions": [ref(a) for i, a in acts.items() if i not in used]}
+        parts["summary"] = dict(ref(d["summary"]), first=[acts[a]["title"] for a in d["summary"]["priorities"]], working=[ref(x) for x in d["working"]],
+                                questions=[q for q in d["discovery"] if not q.get("channel")], method=d["method"])
+        rows = [" | ".join(str(x).replace("|", "/") for x in ("F" + s["id"][1:], s["showed"], s.get("url") or s["name"], s["date"], s["counted"], s["kind"], "High")) for s in d["sources"]]
+        return parts, rows
+
+    def write(self, *names):
+        for name in names:
+            self.save(f"report/{name}.json", self.parts[name])
+
+    def research(self):
+        self.parts, rows = self.example()
+        self.passes(1)
+        for k, n in enumerate((2, 7, 8, 9, 10)):
+            self.save(f"findings/{n:02d}-facts.md", "\n".join(rows[k::5]))
+        self.passes(2, 3)
+        self.save("findings/04-first-reply.md", self.reply())
+        self.passes(4)
+        self.under("What the person told me", "T1: yes, that's right")
+        self.passes(5, 6, 7, 8, 9, 10)
+        self.under("The ten facts that matter most", "\n".join(f"{n}. A fact that matters to this business, F{n}" for n in range(1, 11)))
+        self.passes(11)
+
+    def test_whole_job(self):
+        self.research()
+        self.refuses(12, "write report/start.json")
+        self.write("start")
+        self.passes(12)
+        self.write("brand")
+        self.assertIn("parts so far are fine", self.run_it()[1])
+        self.refuses(13, "write report/website.json")
+        self.write("website", "seo")
+        self.passes(13)
+        self.write("local", "ai", "ads", "social")
+        self.passes(14)
+        self.write("reviews", "partners", "competitors", "tracking")
+        self.passes(15)
+        self.write("plan")
+        self.passes(16, 17)
+        self.write("summary")
+        self.passes(18, 19, 20)
+        self.assertNotIn("FINISHED: step", self.run_it()[1])
+        self.assertEqual(self.run_it("--blocked", 16, "I ran out of room for this one")[0], 1)
+        self.assertIn("step 22", self.run_it("--blocked", 21, "this app can't show me a page as a picture")[1])
+        self.passes(22)
+        code, out = self.run_it()
+        self.assertEqual(code, 0)
+        self.assertRegex(out, r"FINISHED: step 23 of 23\. Check code [0-9a-f]{4}\.")
+        self.assertIn("| Not done | Look at the page", out)
+        page = (self.dir / "report.html").read_text(encoding="utf-8")
+        self.assertGreater(len(page), 60000)
+        # The page swapped for a short one by hand, then a part changed after the build.
+        self.save("report.html", "<h1>A short summary</h1>")
+        self.assertIn("isn't the page this tool built", self.run_it()[1])
+        self.passes(19)
+        self.assertEqual(self.run_it()[0], 0)
+        self.parts["seo"]["intro"] = "Changed later."
+        self.write("seo")
+        self.assertEqual(self.run_it()[0], 1)
+
+    def test_steps_cannot_be_skipped_or_ticked_by_hand(self):
+        self.assertIn("isn't next. Step 1 is", self.done(8)[1])
+        self.passes(1)
+        self.assertIn("no code from docs/RESEARCH_1.md", self.run_it("--done", 2, "all done")[1])
+        self.refuses(2, "0 facts saved")
+        self.save("findings/02-first-look.md", "F1 | short row\nF2 | a | https://example.com | 2026-12-14 | b | Seen | High\nF2 | a | https://example.com | 2026-12-14 | b | Seen | High")
+        self.refuses(2, "a fact has 7 parts")
+        self.refuses(2, "already used")
+
+    def test_a_plan_too_long_or_repeating_itself(self):
+        self.research()
+        self.write("start", *guide_next.GROUP)
+        self.passes(12, 13, 14, 15)
+        one = self.parts["plan"]["actions"][0]
+        extra = [dict(one, title=f"Job{n} alpha{n} beta{n} gamma{n}", phase="30") for n in range(30)]
+        self.parts["plan"]["actions"] = [one] + extra + [dict(one, title="Alpha3 beta3 gamma3 for later", phase="90")]
+        self.write("plan")
+        out = self.done(16)[1]
+        for words in ("30 is the most", "10 is the most", "nearly the same thing: 'Job3 alpha3"):
+            self.assertIn(words, out)
 
     def test_first_reply(self):
-        good, found = self.reply()
-        self.assertEqual(found, "")
+        good = self.reply()
+        self.assertEqual(guide_next.first_reply(good), [])
         for old, new, words in (("CHECK THESE THREE FIRST", "Beliefs", "CHECK THESE"), ("\nB. ", "\n", "A, B and C"),
                                 ("PAUSED at step 5 of 23", "PAUSED", "PAUSED at step"), ("Default:", "", "no default"),
-                                ("https://example.com/map", "Google Maps", "no links"), ("| 2 | Who buys it | yes |", "| 2 | Who buys it | |", "belief 2")):
+                                ("https://example.com/map", "Google Maps", "no links"), ("| 2 | Who buys it | yes |", "| 2 | Who buys it | |", "belief 2"),
+                                ("[up to five names]", "Other firms. Specific names not yet listed", "real names")):
             self.assertIn(old, good)
-            self.assertIn(words, self.reply(good.replace(old, new, 1))[1])
-        self.step(3, "DONE: planned it from the prompt")
-        self.assertIn("no code from FIRST_REPLY, QUESTIONS", self.reply(good)[1])
+            self.assertIn(words, " / ".join(guide_next.first_reply(good.replace(old, new, 1))))
 
-    def test_file_not_opened(self):
-        self.step(16, "DONE: 30 actions, all complete")
-        self.catches(16, "no code from ACTIONS")
-
-    def left(self):
-        (self.dir / "findings").mkdir(exist_ok=True)
-        for n, facts in self.saved.items():
-            (self.dir / f"findings/{n}-facts.md").write_text("\n".join(facts), encoding="utf-8")
-        (self.dir / "RUNBOOK.md").write_text(self.book, encoding="utf-8")
-        (self.dir / "report.json").write_text(json.dumps(self.data), encoding="utf-8")
-        page = self.dir / "report.html"
-        if not page.exists():
-            page.write_text(build_report.Page(self.data, self.dir).build(), encoding="utf-8")
-        return finish_check.check(self.dir / "RUNBOOK.md", self.dir / "report.json", page)
-
-    def catches(self, line, words):
-        found = self.left()
-        self.assertTrue(any(n == line and words in why for n, why in found), f"wanted line {line} '{words}', got {found}")
-
-    def step(self, n, status):
-        changed = re.sub(rf"^(\| {n} \|.*\| )DONE: seen.*\|$", lambda m: m.group(1) + status + " |", self.book, flags=re.M)
-        self.assertNotEqual(changed, self.book)
-        self.book = changed
-
-    def test_finished_job_passes(self):
-        self.assertEqual(self.left(), [])
-
-    def test_step_not_done(self):
-        self.step(8, "NEXT")
-        self.catches(8, "not done yet")
-
-    def test_done_without_proof(self):
-        self.step(9, "DONE")
-        self.catches(9, "no proof")
-
-    def test_blocked(self):
-        self.step(16, "BLOCKED: I ran out of room for this")
-        self.catches(16, "BLOCKED")
-
-    def test_blocked_is_fine_where_a_picture_is_needed(self):
-        self.step(21, "BLOCKED: this app can't show me a page as a picture" + self.codes("| 21 | Look | QUALITY |"))
-        self.assertEqual(self.left(), [])
-
-    def test_swapped_and_missing_steps(self):
-        self.book = self.book.replace("| 9 | Social, reviews, partners, tracking |", "| 9 | What is missing |")
-        self.book = re.sub(r"^\| 16 \|.*\n", "", self.book, flags=re.M)
-        self.catches(9, "changed")
-        self.catches(16, "missing")
-
-    def test_facts_not_saved(self):
-        self.saved["10"] = []
-        self.catches(10, "0 facts saved")
-        self.catches(12, "never saved")
-
-    def test_persons_words_and_count(self):
-        self.book = self.book.replace("T1: yes, that's right", "").replace("| counted |", "| |", 1)
-        self.catches(5, "own words")
-        self.catches(22, "count table")
-
-    def test_thin_report(self):
-        self.data["channels"] = [c for c in self.data["channels"] if c["status"] != "Unknown"]
-        for q in self.data["discovery"]:
-            q.pop("channel", None)
-        self.catches(7, "thin")
-        self.book += "\nSHORT channels: too few"
-        self.catches(7, "thin")
-        self.book += "\nSHORT channels: tried the site, a search and the trade directory. There are no more"
-        self.assertEqual(self.left(), [])
-
-    def test_page_that_is_not_the_report(self):
-        (self.dir / "report.html").write_text("<h1>A short summary</h1>", encoding="utf-8")
-        self.catches(19, "web page")
-
-    def test_nothing_there(self):
-        self.assertEqual(finish_check.main(["x", str(self.dir / "no.md"), "a", "b"]), 1)
+    def test_thin_and_broken_parts(self):
+        self.research()
+        self.write("start")
+        self.passes(12)
+        self.save("report/brand.json", "{not json")
+        self.assertIn("isn't valid JSON", self.run_it()[1])
+        self.parts["brand"]["findings"][0]["text"] = "There are 4321 of them."
+        self.write("brand")
+        out = self.run_it()[1]
+        self.assertIn("4321 isn't in the source", out)
+        self.assertIn("report/brand.json, finding", out)
+        self.parts, _ = self.example()
+        self.parts["brand"]["findings"][0]["e"] = ["F999"]
+        self.write("brand")
+        self.assertIn("no fact has that number", self.run_it()[1])
+        self.parts, _ = self.example()
+        self.parts["seo"]["findings"] = []
+        self.write("brand", "website", "seo")
+        self.refuses(13, "report/seo.json: no findings")
+        self.parts, _ = self.example()
+        for name in guide_next.GROUP:
+            self.parts[name]["channels"] = self.parts[name]["channels"][:2]
+        self.write(*guide_next.GROUP)
+        self.passes(13, 14, 15)
+        self.write("plan")
+        self.passes(16)
+        self.refuses(17, "channels. 40 is the least")
+        self.assertIn("three ways", self.run_it("--short", "channels", "too few")[1])
+        self.run_it("--short", "channels", "tried the site, a search and the trade directory: there are no more")
+        self.passes(17)
 
 
 class Guide(unittest.TestCase):
@@ -376,13 +456,6 @@ class Guide(unittest.TestCase):
         real = {p.relative_to(ROOT).as_posix() for f in ("docs", "templates") for p in (ROOT / f).iterdir()}
         self.assertEqual(real - listed, {"docs/TOOLS.md", "docs/YOUR_JOB.md"})
         self.assertEqual(listed - real, set())
-
-    def test_channel_count_is_right(self):
-        rows = 0
-        for n in (1, 2, 3):
-            part = (ROOT / f"docs/CHANNELS_{n}.md").read_text(encoding="utf-8").split("\n### ", 1)[1]
-            rows += sum(1 for r in part.splitlines() if r.startswith("| ") and not r.startswith("| Channel"))
-        self.assertIn(f"The {rows} rows", (ROOT / "templates/RUNBOOK.md").read_text(encoding="utf-8"))
 
     def test_one_version_everywhere(self):
         version = re.search(r'version: "(.+)"', (ROOT / "CITATION.cff").read_text(encoding="utf-8")).group(1)

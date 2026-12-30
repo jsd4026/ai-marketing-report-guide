@@ -49,7 +49,7 @@ Run the whole report again in three to six months.
 | It promises results | Remove every promised result. Tell me what to watch instead. |
 | A section is thin | You skipped detail in [SEO]. What would a specialist in it tell me to do? |
 | It says PAUSED, or just stops | continue |
-| It says it's finished, but the report looks thin | Don't trust your own ticks. Open the runbook, check every line against its "Done means" and the real file, run the finish check if you can, and show me what falls short. Then go back and fix it. |
+| It says it's finished, but the report looks thin | Don't trust your own ticks. Open the runbook, check every line against its "Done means" and the real file, run the guide's tool again, and show me what falls short. Then go back and fix it. |
 
 ## Only you should
 
@@ -58,4 +58,4 @@ Run the whole report again in three to six months.
 - Ask a lawyer when the report says a claim needs one.
 - Send or publish the report.
 
-<!-- END OF FILE: docs/YOUR_JOB.md. Code: 52c7 -->
+<!-- END OF FILE: docs/YOUR_JOB.md. Code: b1b2 -->

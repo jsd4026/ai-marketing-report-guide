@@ -1,0 +1,14 @@
+{
+ "headline": "One sentence that sums up the situation",
+ "paragraphs": ["", ""],
+ "facts": [{"value": "", "label": ""}],
+ "first": ["The exact titles of the three to five actions to do first"],
+ "e": [],
+ "working": [{"title": "", "text": "", "e": ["F3"]}],
+ "questions": [{"question": "", "who": "", "how": "", "changes": ""}],
+ "method": {
+  "paragraphs": ["How it was done, when, and the guide's version", ""],
+  "refused": [{"source": "", "what": "", "settle": ""}],
+  "too_new": []
+ }
+}

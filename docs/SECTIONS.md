@@ -2,6 +2,8 @@
 
 **First open the findings files for this section.** Use only what's in them. Need something that isn't there? Go and look, add the row, then write.
 
+**One file for each section,** such as `report/seo.json`, copied from [part_section.json](../templates/part_section.json). It holds everything for that section: the judgment, tables, findings, the actions that answer them, and its rows of the channel map.
+
 1. **`intro`:** one or two sentences with your judgment. "You can be found by name, but not by anyone who needs a roof and hasn't heard of you."
 2. **Something to look at**, where it helps: a chart of a real comparison, a table, or a screenshot. These sections must have a table:
    - `brand`: **who to win.** Two to four customer groups, the best first: what sets them looking, what worries them, and what to say to them. Take it from reviews, the owner and rivals' messages, and mark your own reasoning Inferred. Include past customers or donors if there are any: they're often the easiest to win again. Then give one sentence the business could own: for whom, what, and why them
@@ -25,4 +27,4 @@
 
 A chart needs a note saying what the bars show and what they don't. Don't chart fewer than three things.
 
-<!-- END OF FILE: docs/SECTIONS.md. Code: 1a41 -->
+<!-- END OF FILE: docs/SECTIONS.md. Code: 3e07 -->

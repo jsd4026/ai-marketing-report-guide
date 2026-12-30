@@ -17,7 +17,11 @@ The goal is a good first reply, not the report. Aim for about 20 useful pages, a
 
 Many review, social and search sites refuse automated visits. **Collect everything a person has to look at, and ask for it all at once in the first reply,** so you only trouble them once. You may quote what a search result says about a page you couldn't open, marked *Search*, and never above Low.
 
-Write down each fact before you open the next page: a number (F1, F2), what it showed, link, date, how you know. Use `findings/02-first-look.md`, or the chat if you can't make files. 
+Write down each fact before you open the next page, in `findings/02-first-look.md` (or the chat, if you can't make files), one to a line:
+
+`F12 | what it showed, in the page's own words | link | 2026-12-14 | what was counted | Seen, Search, Told, Estimate or Inferred | High`
+
+ 
 
 **Go straight to the first reply and put it at the top** if any of these is true, because it changes the whole report:
 
@@ -36,4 +40,4 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 - **Before you call a message weak or missing, quote the page's own words on it.** If a summary may have dropped them, say that.
 - **No screenshots and no way to look?** Put "Text-only version: nobody has looked at the website for this report" in the cover's description and in the summary. Give website design, phone view, speed and page code one honest Unknown each, not findings.
 
-<!-- END OF FILE: docs/RESEARCH_1.md. Code: 87f0 -->
+<!-- END OF FILE: docs/RESEARCH_1.md. Code: 8cb6 -->
