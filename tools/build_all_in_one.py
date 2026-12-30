@@ -12,8 +12,10 @@ FILES = ["AGENTS.md", "docs/FIRST_REPLY.md", "docs/CHANNELS.md", "docs/CHECKS.md
          "examples/local-plumber.md", "docs/SOURCES.md"]
 HEAD = """# AI Marketing Report Guide: all in one file
 
-For chat tools that can't open links. AI: you have the whole guide here, so skip
-step 0. Start at AGENTS.md below. Links between files point to parts of this file.
+For chat tools that can't open links. AI: the whole guide is here, so there's nothing
+to fetch in step 0, but do try your tools as it says. Check that you can read this
+file's last line, END OF FILE: ALL_IN_ONE.md. If you can't, read it in parts.
+Start at AGENTS.md below. Links between files point to parts of this file.
 """
 
 

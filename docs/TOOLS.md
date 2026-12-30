@@ -16,18 +16,22 @@
 
 **If Claude stops partway:** say "carry on from the last finished part". The corrected list is saved, so nothing has to be agreed again.
 
-## Other AIs (not tested with this version)
+## Other AIs
 
-The method is the same, so there's no separate version to keep up to date. Expect these differences:
+The method is the same, so there's no separate version to keep up to date. Only Grok has been tried, once, with version 0.10.2. Expect these differences:
 
 | AI | What to know |
 |---|---|
 | **ChatGPT** | Use a mode that can browse and create files. If it can't run the tools, ask for the report as one HTML file, as [REPORT.md](REPORT.md) describes |
-| **Grok** | Grok Build can make the web page. Ask it to research first and build second, and check that it really stops for your corrections |
+| **Grok** | In our one test it stopped for corrections, as it should. Then it gave a short summary in the chat instead of the web page, although it could make files. It had also read shortened copies of the guide. Version 0.10.3 is written to prevent both, and hasn't been tried again yet. Attach [ALL_IN_ONE.md](../ALL_IN_ONE.md) to be safe |
 | **Codex, Cursor, Grok's command-line tool** | They can run code, so follow the Claude Code row. Pictures and browsing depend on your setup |
 | **Any other** | Attach ALL_IN_ONE.md. If it can't open websites at all, don't use it for this |
 
-**Two signs it isn't following the guide:** it writes the report without stopping for your corrections, or it gives you a number with no source. Stop it and paste the matching line from [YOUR_JOB.md](YOUR_JOB.md).
+**Three signs it isn't following the guide:**
+
+- It writes the report without stopping for your corrections. Paste: *"Stop. Show me what you believe first, and wait for my corrections."*
+- It gives you a number with no source. Paste the matching line from [YOUR_JOB.md](YOUR_JOB.md).
+- It gives you a short report in the chat, or offers the web page "on request". Paste: *"This isn't the finished report. Open AGENTS.md again, fill in the table in step 6 by counting, finish every line that falls short, and give me the web page file. Work in parts if you need to."*
 
 Tried it with another AI? [Tell us what happened](../CONTRIBUTING.md).
 

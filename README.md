@@ -2,7 +2,7 @@
 
 **Give your AI a website address. Check what it learned. Get a professional marketing report and a 12-month growth plan, with facts you can trust.**
 
-**Built and tested with Claude.** Best in Claude Code. It should also work in ChatGPT, Grok and other AIs that can read web pages, but we haven't tested those. [What to expect from each](docs/TOOLS.md). Version **0.10.2**: a draft.
+**Built and tested with Claude.** Best in Claude Code. It's meant to work in ChatGPT, Grok and other AIs that can read web pages too. Our one Grok test came out too short; this version is written to fix that, and hasn't been tried there again yet. [What to expect from each](docs/TOOLS.md). Version **0.10.3**: a draft.
 
 ---
 
@@ -32,11 +32,15 @@ You know your business. You'd catch mistakes like these quickly, **if the AI had
 
 ```text
 Create a marketing report for my business using the AI Marketing Report Guide:
-https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.10.2
+https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.10.3
 Use only that official address, or the ALL_IN_ONE.md file if I've attached it. Start with
-AGENTS.md and follow it. Get the exact text, not a web summary. If you can't, tell me.
+AGENTS.md and follow it. Get the exact text, not a web summary: every guide file ends with
+an END OF FILE line. If that line is missing, get the rest or ask me for ALL_IN_ONE.md.
 First research my business. Then show me what you believe and what you couldn't find out,
 and stop. Don't write the report until I've corrected it.
+After that, give me the finished report as one web page file (HTML), with all eleven
+sections, the full channel map and the growth plan. Don't shorten it to fit one reply:
+work in parts, and tell me when to say "continue".
 My website:
 ```
 

@@ -9,7 +9,7 @@ python3 tools/check_report.py report.json
 python3 tools/build_report.py report.json report.html
 ```
 
-**Can't run code?** Copy [templates/page_shell.html](../templates/page_shell.html) and fill it in. It has the same design, menu, labels, tables and fold-up actions. Repeat its blocks, and keep its styles and the order of the parts. If you can't make files either, use the same headings in the chat.
+**Can't run code?** Copy [templates/page_shell.html](../templates/page_shell.html) and fill it in. It has the same design, menu, labels, tables and fold-up actions. Repeat its blocks, and keep its styles and the order of the parts. **If you've tried and can't make files,** give the filled-in page as HTML in a code block, split over as many replies as it needs, and tell the person to paste the parts in order into one file ending in `.html`. Plain text in the chat is the last resort. Even then it has every section, finding, table, action and source, and says at the top why there's no page.
 
 ## The parts, in order
 
@@ -101,6 +101,8 @@ An action usually answers a finding. If it answers no problem, such as following
 2. What brings in the kind of work the owner said they want, soonest.
 3. What makes later steps work: tracking before ads, photos before a gallery, a profile before reviews.
 4. What builds slowly: content, links, lists.
+
+**The owner's goal decides the first action,** unless something is causing trouble now. An easy fix in a channel you call secondary can't be first: put it lower, however quick it is.
 
 Respect "before you start" conditions. Don't put an ad campaign before the registration it needs.
 

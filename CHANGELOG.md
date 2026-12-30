@@ -1,5 +1,16 @@
 # Changes
 
+## 0.10.3 (draft)
+
+From a test in Grok, which could make files and run code but handed over a short summary in the chat.
+
+- The prompt itself now asks for the finished web page, all eleven sections, and no shortening to fit one reply.
+- "Use the same headings in the chat" was an easy way out. It's now the last resort, and the full content is still needed.
+- The AI has to try its tools before saying it can't do something, and can't go on with a guide file that was cut short.
+- A completion table, filled in by counting, comes before the report may be called ready.
+- The first action has to serve what the owner said they want, unless something is causing trouble now.
+- What to paste when an AI gives you a short report.
+
 ## 0.10.2 (draft)
 
 Compared with what high-end marketing firms deliver.

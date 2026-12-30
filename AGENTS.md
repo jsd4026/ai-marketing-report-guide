@@ -17,6 +17,7 @@ The person may not be technical. Use plain words. Don't explain this method to t
 5. **Say what you couldn't do.** If you couldn't open a page, see an image or run a search, say so. Never fill the gap from memory.
 6. **Private stays private.** Anything the person tells you or uploads is for this report only. Don't put it in a search, and don't present it as public evidence.
 7. **No legal, medical or financial advice.** Name the question and who should answer it.
+8. **Never shorten the report to fit one reply.** The finished report is a web page file with all eleven sections, not a summary in the chat. If it won't fit, work in parts: save each one, say which is next, and ask the person to say "continue". Don't offer the web page, a table or a section as an extra. They're the job.
 
 ## If you can't see web pages
 
@@ -30,17 +31,21 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 
 ## Step 0. Get the exact text
 
+**Try before you decide you can't.** See whether you can run a command, make a file and look at a page as a picture. One small try of each is enough. In one test an AI could do all three, and still handed over a short chat summary.
+
 You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REGULATED.md` (only if question 5 there sends you to it), `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
 
 - **Can run commands:** clone the tag into a temporary folder outside the project.
-- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.2/<path>`.
+- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.3/<path>`.
 - **Can do neither, or only get summaries:** ask the person to attach `ALL_IN_ONE.md`. It holds everything.
 
 **Is this the newest version?** Look at the top of [CHANGELOG.md on the main page](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/main/CHANGELOG.md). If it names a newer one, tell the person once and ask which to use. If you can't open it, carry on.
 
 **Three things here go out of date:** which sites refuse tools (CHANNELS), what each AI app can do (TOOLS), and the AI search research (SOURCES). Each has a date. If it's more than three months old, check it yourself before you rely on it.
 
-Each `.md` file ends with `<!-- END OF FILE: path -->`. If that line is missing, your copy is incomplete.
+Each `.md` file ends with `<!-- END OF FILE: path -->`. **If that line is missing, your copy is cut short.** Many page readers shorten long files without saying so. Get the rest another way (a command, the raw address, or in parts), or ask for `ALL_IN_ONE.md`. Don't go on with a cut file.
+
+Open `docs/CHECKS.md` and `docs/CHANNELS.md` again when you start step 4, and `docs/REPORT.md` when you start step 5. Don't rely on what you remember of them.
 
 ## Step 1. Make sure you have the right business
 
@@ -100,13 +105,28 @@ Work through **every row** of [docs/CHANNELS.md](docs/CHANNELS.md) that fits. Us
 
 ## Step 5. Write the report
 
-Follow [docs/REPORT.md](docs/REPORT.md). Fill in `report.json`, then build the page. Findings say what you saw. Actions say what to do.
+Follow [docs/REPORT.md](docs/REPORT.md). Fill in `report.json`, then build the page. Findings say what you saw. Actions say what to do. Write one section at a time and save it before you start the next: `brand` first, the plan after all eleven, the summary last.
 
 **Spend at least as much care on the growth plan as on the findings.** It's the part the owner pays for.
 
 ## Step 6. Check it before anyone sees it
 
-Follow [docs/QUALITY.md](docs/QUALITY.md). Run `tools/check_report.py` and fix what it refuses. **Have somebody who didn't write it check the facts and the plan** (the brief is there, ready to use), and fix what they find. Then **open the finished page and look at it**, at phone and computer width, and click every link in the menu.
+Follow [docs/QUALITY.md](docs/QUALITY.md). **If you can run code, run `tools/check_report.py` and fix what it refuses. Until it passes, the report isn't finished.** **Have somebody who didn't write it check the facts and the plan** (the brief is there, ready to use), and fix what they find. Then **open the finished page and look at it**, at phone and computer width, and click every link in the menu.
+
+**Then fill in this table from the finished file, by counting, and show it in the chat.** If a line falls short, go back and finish it, or say why it can't be done. Don't call the report ready before that.
+
+| Part | Needed | What's there |
+|---|---|---|
+| Report | One web page file | [its name] |
+| Channel map | Every row of CHANNELS that fits (it has 52) | [rows shown, and rows left out with the reason] |
+| Sections | Eleven, each with findings or a reason | [count] |
+| Tables | Who to win, search phrases, AI questions, ads, competitors, numbers to watch, the year on one page | [which are missing] |
+| Competitors | Three to six, with the same checks for each | [count] |
+| Actions | Each with why, owner, effort, cost, steps and a measure, and words to use where they're needed | [complete, out of how many] |
+| First action | Fixes real trouble, or brings what the owner said they want most | [which] |
+| Unknown channels | One open question each | [Unknowns, and questions] |
+| Sources | One row for each fact, with a link, a date and what was counted | [count] |
+| Checked by | Someone who didn't write it | [who, or "only the writer"] |
 
 ## Step 7. Hand it over
 
