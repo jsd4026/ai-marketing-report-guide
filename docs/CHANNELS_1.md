@@ -39,4 +39,4 @@ Every way a customer could find, judge or hear from a business. **Cover every ro
 | Price and offer | Is there a price, a range or a "from" figure? A guarantee, financing, a free first step, a reason to act now? How does it compare with rivals on at least three like-for-like items? A missing price is a question for the owner, not always a fault | The site, rivals' sites |
 | Trust pages | Insurance, warranty, returns, privacy, terms, who's behind it | The site |
 
-<!-- END OF FILE: docs/CHANNELS_1.md -->
+<!-- END OF FILE: docs/CHANNELS_1.md. Code: 95c5 -->

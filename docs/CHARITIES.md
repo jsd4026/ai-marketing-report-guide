@@ -11,4 +11,4 @@ A charity has several audiences, and each needs its own path: people who give mo
 - **Free help:** ask whether it uses [Google Ad Grants](https://www.google.com/grants/faq/), up to $10,000 a month of search ads for groups that qualify. Hospitals, schools and government bodies usually don't. It isn't effortless: the account needs conversion tracking, and 5% of the people who see its ads have to click ([Google's rules](https://support.google.com/nonprofits/answer/117827)).
 - **Rules:** read [REGULATED.md](REGULATED.md).
 
-<!-- END OF FILE: docs/CHARITIES.md -->
+<!-- END OF FILE: docs/CHARITIES.md. Code: 2b46 -->

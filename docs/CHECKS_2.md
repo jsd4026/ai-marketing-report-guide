@@ -27,4 +27,4 @@ Sources: [SOURCES.md](SOURCES.md).
 
 Never multiply two estimates together.
 
-<!-- END OF FILE: docs/CHECKS_2.md -->
+<!-- END OF FILE: docs/CHECKS_2.md. Code: 596f -->

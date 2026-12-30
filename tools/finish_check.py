@@ -2,6 +2,7 @@
 """Say whether the job is really finished, and if not, where to go back to.
 
     python3 finish_check.py RUNBOOK.md report.json report.html
+    python3 finish_check.py RUNBOOK.md findings/04-first-reply.md    (before you send it)
 
 It looks for the ways an AI stops early: a step skipped, swapped or ticked without
 proof, facts that were never saved, a thin report, or a page that isn't the checked
@@ -19,7 +20,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_report  # noqa: E402
 import check_report  # noqa: E402
 
-TEMPLATE = pathlib.Path(__file__).resolve().parent.parent / "templates" / "RUNBOOK.md"
+GUIDE = pathlib.Path(__file__).resolve().parent.parent
+TEMPLATE = GUIDE / "templates" / "RUNBOOK.md"
 LAST = 21                               # 22 is this check, and 23 is handing over
 MUST = {1, 2, 4, 5, *range(7, 20)}      # these can't be BLOCKED in a finished report
 SAVED = {2: 5, 7: 5, 8: 5, 9: 3, 10: 3}  # line: fewest facts saved
@@ -28,12 +30,12 @@ CHANNELS, SOURCES, ACTIONS, RIVALS, SKIPPED = 40, 25, 15, 3, 3
 
 
 def rows(text):
-    """The runbook's steps: {number: (what to do, status and proof)}."""
+    """The runbook's steps: {number: (what to do, status and proof, files to open)}."""
     found = {}
     for line in text.splitlines():
         cells = [c.strip() for c in re.split(r"(?<!\\)\|", line)[1:-1]]
         if len(cells) >= 5 and cells[0].isdigit():
-            found[int(cells[0])] = (cells[1], " | ".join(cells[4:]).strip(" |"))
+            found[int(cells[0])] = (cells[1], " | ".join(cells[4:]).strip(" |"), re.findall(r"\w+", cells[2]))
     return found
 
 
@@ -42,13 +44,19 @@ def part(text, title):
     return match.group(1) if match else ""
 
 
-def steps(text, template):
+def unopened(names, status):
+    """The files whose code isn't beside the step."""
+    codes = {n: re.search(r"Code: (\w+) -->\s*\Z", (GUIDE / "docs" / f"{n}.md").read_text(encoding="utf-8")).group(1) for n in names}
+    return [n for n, code in codes.items() if not re.search(rf"\b{code}\b", status)]
+
+
+def steps(text, template, last=LAST):
     want, have, bad = rows(template), rows(text), []
-    for n in range(1, LAST + 1):
+    for n in range(1, last + 1):
         if n not in have:
             bad.append((n, "the line is missing from the runbook"))
             continue
-        do, status = have[n]
+        do, status = have[n][:2]
         if do != want[n][0]:
             bad.append((n, f"the line was changed. It should be: {want[n][0]}"))
         word = re.match(r"\W*(DONE|BLOCKED)\b\W*(.*)", status, re.S)
@@ -58,6 +66,12 @@ def steps(text, template):
             bad.append((n, f"marked {word.group(1)} with no " + ("proof" if word.group(1) == "DONE" else "reason")))
         elif word.group(1) == "BLOCKED" and n in MUST:
             bad.append((n, "BLOCKED, and the report can't be finished without it"))
+        else:
+            shut = unopened(want[n][2], status)
+            if shut:
+                bad.append((n, f"no code from {', '.join(shut)}. Open the whole file, then do this line again the way it says"))
+    if last < LAST:
+        return bad
     if not re.search(r"^\W*T1\b.{3,}", part(text, "What the person told me"), re.M):
         bad.append((5, "the person's own words aren't saved (T1, T2)"))
     facts = [x for x in part(text, "The ten facts that matter most").splitlines() if len(x.strip()) > 20 and "[Each with its source]" not in x]
@@ -68,6 +82,37 @@ def steps(text, template):
     if len(count) < 5 or empty:
         bad.append((22, "the count table isn't filled in" + (f": {', '.join(empty)}" if empty else "")))
     return bad
+
+
+REPLY = ("CHECK THESE THREE FIRST", "WHAT I BELIEVE", "WHERE SOURCES DISAGREE", "WHAT I COULDN'T FIND OUT", "QUESTIONS",
+         "A FEW THINGS ONLY YOU CAN LOOK AT", "Reply with corrections", "PAUSED at step 5 of 23")
+
+
+def first_reply(book, reply):
+    """What's wrong with the first reply, before the person sees it."""
+    if not book.exists():
+        return [(1, f"no runbook at {book}")]
+    bad = steps(book.read_text(encoding="utf-8"), TEMPLATE.read_text(encoding="utf-8"), last=3)
+    if not reply.exists():
+        return bad + [(4, f"no first reply saved at {reply}")]
+    text = reply.read_text(encoding="utf-8").replace("\u2019", "'")
+    bad += [(4, f"the first reply has no '{p}'. Use the format in FIRST_REPLY word for word") for p in REPLY if p not in text]
+    if not all(re.search(rf"^\W*{x}\. ", text, re.M) for x in "ABC"):
+        bad.append((4, "the three to check first must be A, B and C"))
+    beliefs = re.findall(r"^\|\s*\d+\s*\|.*$", text, re.M)
+    if len(beliefs) < 5:
+        bad.append((4, f"{len(beliefs)} beliefs in the table. Five is the least"))
+    for row in beliefs:
+        cells = [c.strip() for c in row.strip(" |").split("|")]
+        if len(cells) < 5 or not all(cells):
+            bad.append((4, f"belief {cells[0]} needs what you think, where you saw it and how sure you are"))
+    asked = re.search(r"^\W*QUESTIONS.*?$(.*?)^\W*A FEW THINGS", text, re.M | re.S)
+    for one in re.findall(r"^\s*\d+\..*(?:\n(?!\s*\d+\.).+)*", asked.group(1) if asked else "", re.M):
+        if "Default:" not in one:
+            bad.append((4, f"a question has no default: {one.strip()[:50]}"))
+    if not re.search(r"https?://", text):
+        bad.append((4, "no links for the person to open"))
+    return sorted(bad)
 
 
 def tidy(url):
@@ -142,6 +187,15 @@ def check(book, report, page):
 
 
 def main(argv):
+    if len(argv) == 3:
+        bad = first_reply(pathlib.Path(argv[1]), pathlib.Path(argv[2]))
+        if not bad:
+            print("SEND IT. Then stop and wait for the person's corrections.")
+            return 0
+        print(f"DON'T SEND IT YET: {len(bad)} thing(s) to fix.")
+        for line, why in bad:
+            print(f" - line {line}: {why}")
+        return 1
     if len(argv) != 4:
         print(__doc__)
         return 2

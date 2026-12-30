@@ -11,6 +11,7 @@ from sample import fresh  # noqa: E402  (also puts tools/ on the path)
 import build_report  # noqa: E402
 import check_report  # noqa: E402
 import finish_check  # noqa: E402
+import stamp  # noqa: E402
 import robots_check  # noqa: E402
 
 TODAY = datetime.date(2026, 12, 29)
@@ -203,7 +204,7 @@ class Finish(unittest.TestCase):
         for section in self.data["sections"]:
             section.pop("images", None)
         book = (ROOT / "templates/RUNBOOK.md").read_text(encoding="utf-8")
-        book = re.sub(r"^(\| (?:\d|1\d|2[01]) \|.*\| )\|$", r"\1DONE: seen in the file, F1 to F9 |", book, flags=re.M)
+        book = re.sub(r"^(\| (?:\d|1\d|2[01]) \|.*\| )\|$", lambda m: f"{m.group(1)}DONE: seen in the file{self.codes(m.group(1))} |", book, flags=re.M)
         book = book.replace("[Their exact words", "T1: yes, that's right\n[Their exact words")
         book = book.replace("[Each with its source]", "\n".join(f"{n}. A fact that matters to this business, F{n}" for n in range(1, 11)))
         head, count = book.split("## Count, from the finished file")
@@ -211,6 +212,34 @@ class Finish(unittest.TestCase):
         links = [s["url"] for s in self.data["sources"] if s.get("url")]
         self.saved = {f"{n:02d}": [f"F{n * 100 + i} | what it showed | {u} | 2026-12-14 | words | Seen | High" for i, u in enumerate(links[k::5])]
                       for k, n in enumerate((2, 7, 8, 9, 10))}
+
+    @staticmethod
+    def codes(row):
+        names = [n.strip() for n in row.split("|")[3].split(",") if n.strip()]
+        return "".join(", " + re.search(r"Code: (\w+)", (ROOT / f"docs/{n}.md").read_text(encoding="utf-8")).group(1) for n in names)
+
+    def reply(self, text=None):
+        if text is None:
+            text = re.search(r"```text\n(.*?)```", (ROOT / "docs/FIRST_REPLY.md").read_text(encoding="utf-8"), re.S).group(1)
+            text = re.sub(r"\| +(?=\|)", "| yes ", text).replace("[link, ready to click]", "https://example.com/map")
+        (self.dir / "RUNBOOK.md").write_text(self.book, encoding="utf-8")
+        (self.dir / "reply.md").write_text(text, encoding="utf-8")
+        return text, " / ".join(why for _, why in finish_check.first_reply(self.dir / "RUNBOOK.md", self.dir / "reply.md"))
+
+    def test_first_reply(self):
+        good, found = self.reply()
+        self.assertEqual(found, "")
+        for old, new, words in (("CHECK THESE THREE FIRST", "Beliefs", "CHECK THESE"), ("\nB. ", "\n", "A, B and C"),
+                                ("PAUSED at step 5 of 23", "PAUSED", "PAUSED at step"), ("Default:", "", "no default"),
+                                ("https://example.com/map", "Google Maps", "no links"), ("| 2 | Who buys it | yes |", "| 2 | Who buys it | |", "belief 2")):
+            self.assertIn(old, good)
+            self.assertIn(words, self.reply(good.replace(old, new, 1))[1])
+        self.step(3, "DONE: planned it from the prompt")
+        self.assertIn("no code from FIRST_REPLY, QUESTIONS", self.reply(good)[1])
+
+    def test_file_not_opened(self):
+        self.step(16, "DONE: 30 actions, all complete")
+        self.catches(16, "no code from ACTIONS")
 
     def left(self):
         (self.dir / "findings").mkdir(exist_ok=True)
@@ -248,7 +277,7 @@ class Finish(unittest.TestCase):
         self.catches(16, "BLOCKED")
 
     def test_blocked_is_fine_where_a_picture_is_needed(self):
-        self.step(21, "BLOCKED: this app can't show me a page as a picture")
+        self.step(21, "BLOCKED: this app can't show me a page as a picture" + self.codes("| 21 | Look | QUALITY |"))
         self.assertEqual(self.left(), [])
 
     def test_swapped_and_missing_steps(self):
@@ -323,7 +352,9 @@ class Guide(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             name = path.relative_to(ROOT).as_posix()
             self.assertLessEqual(len(text.encode("utf-8")), 6000, name)
-            if path.suffix != ".json":
+            if path.parent.name == "docs":
+                self.assertEqual(text, stamp.stamped(text), f"{name}: run python3 tests/stamp.py")
+            elif path.suffix != ".json":
                 self.assertTrue(text.rstrip().endswith(f"<!-- END OF FILE: {name} -->"), name)
 
     def test_links_between_files_work(self):

@@ -17,4 +17,4 @@
 - **One price isn't a comparison.** Compare at least three like-for-like items before you say a business is cheap or expensive.
 - **A menu link that jumps down the page** isn't a broken link. Open it before you say so.
 
-<!-- END OF FILE: docs/TRAPS.md -->
+<!-- END OF FILE: docs/TRAPS.md. Code: 6cc8 -->

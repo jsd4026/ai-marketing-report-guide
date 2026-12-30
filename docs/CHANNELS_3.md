@@ -43,4 +43,4 @@ How to use this list, and what each status means: [part 1](CHANNELS_1.md).
 | Search Console, Bing Webmaster | Only the owner can see | Ask |
 | Calls and forms counted | Does the owner know which inquiries came from where? | Page source, ask |
 
-<!-- END OF FILE: docs/CHANNELS_3.md -->
+<!-- END OF FILE: docs/CHANNELS_3.md. Code: 3878 -->

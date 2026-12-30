@@ -19,4 +19,4 @@ Work through **every row** of the channel map that fits, one part at a time. Do 
 
 **Then check your coverage.** Is there a real answer, an honest Unknown or a reason for every channel? Search, AI search and ads are the ones most often skipped.
 
-<!-- END OF FILE: docs/RESEARCH_2.md -->
+<!-- END OF FILE: docs/RESEARCH_2.md. Code: c120 -->

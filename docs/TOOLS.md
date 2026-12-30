@@ -23,13 +23,13 @@ The method is the same, so there's no separate version to keep up to date. Only 
 | AI | What to know |
 |---|---|
 | **ChatGPT** | Use a mode that can browse and create files. If it can't run the tools, ask for the report as one HTML file, as [REPORT.md](REPORT.md) describes |
-| **Grok** | In our one test, on 0.10.2, it stopped for corrections as it should. Then it gave a short summary in the chat, although it could make files and run code. Its page reader had also cut four guide files short. Version 0.11.0 is built to prevent both: short files, and a runbook. Later, in a small test of the runbook with findings files, it opened five pages, saved 15 facts and built a page from them in one reply. A full report hasn't been tried |
+| **Grok** | In our one test, on 0.10.2, it stopped for corrections as it should. Then it gave a short summary in the chat, although it could make files and run code. Its page reader had also cut four guide files short. Version 0.11.0 is built to prevent both: short files, and a runbook. Later, in a small test of the runbook with findings files, it opened five pages, saved 15 facts and built a page from them in one reply. With 0.13.0 it skipped the file that sets the first reply, and admitted it when asked. 0.14.0 makes it prove it opened each file. A full report hasn't been tried |
 | **Codex, Cursor, Grok's command-line tool** | They can run code, so follow the Claude Code row. Pictures and browsing depend on your setup |
 | **Any other** | It has to be able to open web pages. If it can't, don't use it for this |
 
 **Five signs it isn't following the guide:**
 
-- Its first reply doesn't end with the guide's name and version. Then it probably never opened it. Start a new chat and paste the whole prompt from the [README](../README.md) again.
+- Its first reply has no "CHECK THESE THREE FIRST", or doesn't end with PAUSED and the guide's version. Then it skipped the guide, or part of it. Start a new chat and paste the whole prompt from the [README](../README.md) again.
 - It writes the report without stopping for your corrections. Paste: *"Stop. Show me what you believe first, and wait for my corrections."*
 - A message after your corrections doesn't end with a line saying FINISHED or PAUSED. Say "continue".
 - It gives you a number with no source. Paste the matching line from [YOUR_JOB.md](YOUR_JOB.md).
@@ -37,4 +37,4 @@ The method is the same, so there's no separate version to keep up to date. Only 
 
 Tried it with another AI? [Tell us what happened](../CONTRIBUTING.md).
 
-<!-- END OF FILE: docs/TOOLS.md -->
+<!-- END OF FILE: docs/TOOLS.md. Code: 54f0 -->

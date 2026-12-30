@@ -1,8 +1,8 @@
 # Runbook: [business]
 
-Guide version: 0.13.0
+Guide version: 0.14.0
 
-**AI:** copy this, and keep it up to date. Read it at the start of every turn. End every message after line 5 with the status line from AGENTS.md. Take the first line that isn't DONE, open the files it names, and work until its test passes. Then start the next line in the same reply. Mark it `DONE: ` and the proof ("DONE: 14 facts, F9 to F22"). Can't do it even another way (such as pictures, in an app that can't show them)? `BLOCKED: ` and why, then carry on. Never leave a line out, reword it or swap it.
+**AI:** copy this, and keep it up to date. Read it at the start of every turn. End every message with the status line from AGENTS.md. Take the first line that isn't DONE, open the files it names, and work until its test passes. Then start the next line in the same reply. Mark it `DONE: `, the code from the last line of each file it names, and the proof ("DONE: codes 3f9a, 81bc. 14 facts, F9 to F22"). No code means you didn't open the file. Can't do it even another way (such as pictures, in an app that can't show them)? `BLOCKED: ` and why, then carry on. Never leave a line out, reword it or swap it.
 
 Facts go in `findings/`, one file for each line, saved before you open the next page.
 
@@ -15,7 +15,7 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | 1 | Try the tools, start this file | | The line above is filled in | |
 | 2 | Right business, first research | RESEARCH_1, ROBOTS, BUSINESS_MIXES | Site, name and listing match. About 20 pages noted, each with date and source | |
 | 3 | Plan the first reply | FIRST_REPLY, QUESTIONS | Up to ten beliefs, the unknowns, five questions at most, hand checks with links. No search tool? The hand checks ask the person to try three buyer phrases | |
-| 4 | Send the first reply | | It has no findings and no advice, and ends with the version line | |
+| 4 | Send the first reply | FIRST_REPLY | In exactly that format, with no findings or advice. Save it as `findings/04-first-reply.md` first. If you can run code, `tools/finish_check.py RUNBOOK.md findings/04-first-reply.md` says SEND IT | |
 | 5 | **STOP. Wait for corrections** | | The person has answered. Their words are saved below | |
 | 6 | Rules and business type | BUSINESS_TYPES_1, BUSINESS_TYPES_2 | Seven answers written. Rules opened at the official page | |
 | 7 | Look deeper: brand, website | RESEARCH_2, CHANNELS_1, CHECKS_1, TRAPS, NOT_FOUND | Every channel row there has a status, and F rows or the reason there are none | |

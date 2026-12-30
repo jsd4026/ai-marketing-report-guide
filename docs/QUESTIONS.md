@@ -49,4 +49,4 @@ This is the only time you ask, so make it count, and make it easy. **Ten at most
 
 Anything they skip becomes Unknown in the report, with its own open question. Don't chase them.
 
-<!-- END OF FILE: docs/QUESTIONS.md -->
+<!-- END OF FILE: docs/QUESTIONS.md. Code: a988 -->

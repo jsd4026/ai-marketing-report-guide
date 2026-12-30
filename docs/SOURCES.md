@@ -33,4 +33,4 @@ Open projects that do related things well. We copied no text or code from them.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills): a wide set of marketing skills for coding agents.
 - [AI Marketing Suite for Claude Code](https://github.com/zubair-trabzada/ai-marketing-claude): full website audits with client-ready reports.
 
-<!-- END OF FILE: docs/SOURCES.md -->
+<!-- END OF FILE: docs/SOURCES.md. Code: 1fc6 -->

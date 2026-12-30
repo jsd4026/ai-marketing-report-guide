@@ -18,4 +18,4 @@ Use the platforms as a reminder, not a limit, and check the ones used in that co
 
 If the business fits none of these, answer the seven questions and say in the report that you did.
 
-<!-- END OF FILE: docs/BUSINESS_MIXES.md -->
+<!-- END OF FILE: docs/BUSINESS_MIXES.md. Code: 8283 -->

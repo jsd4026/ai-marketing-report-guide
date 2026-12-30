@@ -36,4 +36,4 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 - **Before you call a message weak or missing, quote the page's own words on it.** If a summary may have dropped them, say that.
 - **No screenshots and no way to look?** Put "Text-only version: nobody has looked at the website for this report" in the cover's description and in the summary. Give website design, phone view, speed and page code one honest Unknown each, not findings.
 
-<!-- END OF FILE: docs/RESEARCH_1.md -->
+<!-- END OF FILE: docs/RESEARCH_1.md. Code: 87f0 -->

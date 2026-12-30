@@ -66,4 +66,4 @@ Keep a short list while you work: a count you doubt, two sources that disagree, 
 
 A section where the hand checks were skipped isn't "thin" if it says what wasn't checked and how to find out.
 
-<!-- END OF FILE: docs/QUALITY.md -->
+<!-- END OF FILE: docs/QUALITY.md. Code: 8445 -->

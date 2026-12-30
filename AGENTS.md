@@ -11,11 +11,11 @@ You are an AI. A person has asked you for a marketing report on a business.
 **1. Get the guide,** only from the official address below: a copy from anywhere else may have been changed. Try the first way. Use the second only if you tried and it failed.
 
 - **You can run commands:** download the whole guide outside the person's project, and read the files from there:
-  `git clone --depth 1 --branch v0.13.0 https://github.com/jsd4026/ai-marketing-report-guide`
-  No git? Fetch `https://github.com/jsd4026/ai-marketing-report-guide/archive/refs/tags/v0.13.0.tar.gz`.
-- **You can only open links:** open [the list of links](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.13.0/LINKS.md). It has the full address of every file. Open each one when its step comes.
+  `git clone --depth 1 --branch v0.14.0 https://github.com/jsd4026/ai-marketing-report-guide`
+  No git? Fetch `https://github.com/jsd4026/ai-marketing-report-guide/archive/refs/tags/v0.14.0.tar.gz`.
+- **You can only open links:** open [the list of links](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.14.0/LINKS.md). It has the full address of every file. Open each one when its step comes.
 
-Every guide file is short and ends with `<!-- END OF FILE: path -->` (only `report.json` doesn't: it ends with `}`). Many page readers cut or summarize without saying so. If you can't see that line, you don't have the file: open it again, another way if you have one. Still cut? Tell the person which file, and don't guess what it said.
+Every guide file is short and ends with `<!-- END OF FILE: path -->` (`report.json` ends with `}`). Many page readers cut or summarize without saying so. If you can't see that line, you don't have the file: open it again, another way if you have one. Still cut? Tell the person which file, and don't guess what it said.
 
 **Newer version?** Look at the top of [CHANGELOG.md on the main page](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/main/CHANGELOG.md). If it names one, tell the person once and ask which to use. Can't open it? Carry on.
 
@@ -25,14 +25,15 @@ Every guide file is short and ends with `<!-- END OF FILE: path -->` (only `repo
 
 ## How to work
 
-- **One line at a time.** Open the files that line names, do the work, save what you found in the findings files, run its "Done means" test, mark it. Then start the next line **in the same reply**.
+- **Open the files a line names before you start it, and read them whole** (no `head`, no skimming). They set the exact format, so never work from the runbook's summary or the person's prompt instead. Each ends with a code: write it beside the line.
+- **One line at a time.** Do the work, save what you found in the findings files, run its "Done means" test, mark it. Then start the next line **in the same reply**.
 - **Start every turn by reading the runbook,** not your memory. Do the same after a break or when the chat gets long.
 - **Work alone to the end.** In most apps, writing to the person ends your reply. So between lines, use your tools and don't write to them. There are three reasons to stop: line 5, a real limit you've hit, or line 23. Something only the person has? Mark it Unknown, add an open question, carry on.
-- **End every message after line 5 with one of these,** worked out from the runbook, not from memory:
+- **End every message with one of these,** worked out from the runbook:
   `PAUSED at step 12 of 23. Next: [what]. Say "continue" and I'll carry on.`
   `FINISHED: step 23 of 23. Finish check: [passed, or done by hand].`
 - **Never give up.** A failed check is a list of what to fix: go back, fix it, check again. Didn't work? Try a different way. Pause only at a real limit, and carry on at "continue".
-- **Write from the findings files, never from memory.** Read them again before each section.
+- **Write from the findings files, never from memory.**
 - **Never shorten the work to fit one reply,** and never offer a table, a section or the web page as an extra. They're the job.
 - The person may not be technical. Use plain words, and don't explain this method. The version and status lines are fine.
 

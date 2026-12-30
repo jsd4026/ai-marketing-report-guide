@@ -34,4 +34,4 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 - Privacy, cookie and review rules differ. Name the question, and don't answer it from US practice.
 - If you're weak in the language, say so and ask for a native reader.
 
-<!-- END OF FILE: docs/BUSINESS_TYPES_2.md -->
+<!-- END OF FILE: docs/BUSINESS_TYPES_2.md. Code: d24e -->

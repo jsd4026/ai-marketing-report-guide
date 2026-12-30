@@ -41,4 +41,4 @@ python3 tools/build_report.py report.json report.html
 
 There's no length limit. There is a rule: **every paragraph earns its place.** Say a thing once, in the part where it belongs, and link to it. Detail goes behind the evidence click.
 
-<!-- END OF FILE: docs/REPORT.md -->
+<!-- END OF FILE: docs/REPORT.md. Code: 6bf4 -->

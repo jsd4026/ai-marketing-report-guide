@@ -1,5 +1,11 @@
 # Changes
 
+## 0.14.0 (December 30, 2026)
+
+- **Proof that each file was opened.** In a test, an AI skipped the file that sets the first reply and worked from the prompt instead. Now every file in `docs/` ends with a code that goes in the runbook, and the finish check compares them.
+- **The first reply is checked before it's sent,** and it always says how to answer.
+- The prompt no longer describes the first reply in its own words, which is what misled the AI.
+
 ## 0.13.0 (December 30, 2026)
 
 - **A finish check.** Where the AI can run code, a new tool compares the work with the runbook. It refuses skipped, reworded or unproven steps, facts that were never saved, a thin report, and a page that isn't the checked one. It names the step to go back to.

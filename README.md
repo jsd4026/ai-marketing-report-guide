@@ -2,7 +2,7 @@
 
 **Give your AI a website address. Check what it learned. Get a professional marketing report and a 12-month growth plan, with facts you can trust.**
 
-**Built and tested with Claude.** Best in Claude Code. It's meant to work in ChatGPT, Grok and other AIs that can read web pages too. Our one Grok test came out too short; this version is written to fix that, and hasn't been tried there again yet. [What to expect from each](docs/TOOLS.md). Version **0.13.0**: a draft.
+**Built and tested with Claude.** Best in Claude Code. It's meant to work in ChatGPT, Grok and other AIs that can read web pages too. Our one Grok test came out too short; this version is written to fix that, and hasn't been tried there again yet. [What to expect from each](docs/TOOLS.md). Version **0.14.0**: a draft.
 
 ---
 
@@ -32,16 +32,15 @@ You know your business. You'd catch mistakes like these quickly, **if the AI had
 
 ```text
 Create a marketing report for my business using this guide, only from this address:
-https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.13.0
-Start here: https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.13.0/AGENTS.md
-If you can run commands, download the whole guide. If not, open each
-file when its step comes, and check that you can see its END OF FILE line.
-Set up the runbook and findings files it describes. First show me what you believe about my
-business, then stop once so I can correct it. After that, work by yourself through every line
-to the end. Save what you find as you go, and write from those files, not from memory. Don't
-stop to report progress or ask if you should go on. If a check fails, fix it and carry on.
-Only at a real limit, pause, tell me where you are, and I'll say "continue". End each message
-with PAUSED or FINISHED. The finished report is a web page file (HTML), not a summary.
+https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.14.0
+Start here: https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.14.0/AGENTS.md
+If you can run commands, download the whole guide. Set up the runbook and findings files it
+describes. Before each step, open every file the step names and read it to its END OF FILE
+line. Those files set the exact format, so don't work from this message instead. Step 4 is a
+first reply to me: stop there once, for my corrections. After that, work by yourself through
+every step to the end. Write from your saved files, not from memory. Don't stop to report
+progress. If a check fails, fix it and carry on. Only at a real limit, pause and tell me
+where you are, and I'll say "continue". The finished report is a web page file (HTML).
 My website:
 ```
 

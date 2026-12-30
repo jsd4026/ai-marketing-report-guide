@@ -36,4 +36,4 @@ For the business and each competitor: is it advertising, since when, how many di
 
 The count in a public ad library covers ads it has ever shown, or shows now, depending on the filter. Say which. If the business runs no ads, say what must be true before it should: registration, tracking, a page that fits the ad, someone to answer. Then give a starter campaign in the plan.
 
-<!-- END OF FILE: docs/CHECKS_1.md -->
+<!-- END OF FILE: docs/CHECKS_1.md. Code: 5ffb -->

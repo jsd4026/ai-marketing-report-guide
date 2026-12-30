@@ -35,4 +35,4 @@ If two add-ons disagree, the stricter one wins. Every report covers all eleven s
 - **Established:** protect what works. Look for old facts, old pages and reviews nobody answered.
 - **Changing** (new owner, name, product or website): check that old links, listings and reviews came along.
 
-<!-- END OF FILE: docs/BUSINESS_TYPES_1.md -->
+<!-- END OF FILE: docs/BUSINESS_TYPES_1.md. Code: 2b9d -->

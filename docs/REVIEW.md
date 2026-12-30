@@ -26,4 +26,4 @@ List the errors, most serious first, and at most five small ones.
 
 **Then check the checker.** Look up each quote. If it cites words that aren't there, throw that review away and get a new one. One round of checking and one look at the fixes is enough.
 
-<!-- END OF FILE: docs/REVIEW.md -->
+<!-- END OF FILE: docs/REVIEW.md. Code: 0993 -->

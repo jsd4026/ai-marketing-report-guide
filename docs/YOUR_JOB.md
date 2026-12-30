@@ -58,4 +58,4 @@ Run the whole report again in three to six months.
 - Ask a lawyer when the report says a claim needs one.
 - Send or publish the report.
 
-<!-- END OF FILE: docs/YOUR_JOB.md -->
+<!-- END OF FILE: docs/YOUR_JOB.md. Code: 52c7 -->

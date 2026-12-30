@@ -47,4 +47,4 @@ Respect "before you start" conditions. Don't put an ad campaign before the regis
 - Leave out anything the consultant told you in private. Tell the consultant about sensitive things in the chat instead: a home address on show, a job the founder hasn't left yet, a dispute.
 - Never use one client's facts in another's report.
 
-<!-- END OF FILE: docs/ACTIONS.md -->
+<!-- END OF FILE: docs/ACTIONS.md. Code: b4fe -->

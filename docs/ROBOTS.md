@@ -16,4 +16,4 @@ On December 29, 2026 these refused automated visits: Google and Bing results pag
 
 **Free tools only.** No paid tool, trial or account, even if the person has one. That keeps every report repeatable. The owner's own data is welcome.
 
-<!-- END OF FILE: docs/ROBOTS.md -->
+<!-- END OF FILE: docs/ROBOTS.md. Code: c276 -->

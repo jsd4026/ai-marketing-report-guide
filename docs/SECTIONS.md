@@ -25,4 +25,4 @@
 
 A chart needs a note saying what the bars show and what they don't. Don't chart fewer than three things.
 
-<!-- END OF FILE: docs/SECTIONS.md -->
+<!-- END OF FILE: docs/SECTIONS.md. Code: 1a41 -->

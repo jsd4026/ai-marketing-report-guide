@@ -12,4 +12,4 @@
 
 **Not on this list?** That doesn't mean there are no rules. Go back to question 5 in [BUSINESS_TYPES_2.md](BUSINESS_TYPES_2.md).
 
-<!-- END OF FILE: docs/REGULATED.md -->
+<!-- END OF FILE: docs/REGULATED.md. Code: d405 -->

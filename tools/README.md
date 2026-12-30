@@ -7,6 +7,7 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 | `robots_check.py <address> ...` | Says whether a site lets automated tools open a page | Only for robots.txt |
 | `check_report.py report.json` | Refuses a report that can't be traced or acted on | Never |
 | `finish_check.py RUNBOOK.md report.json report.html` | Says FINISHED, or KEEP GOING and the step to go back to: skipped, swapped or unproven steps, unsaved facts, a thin report | Never |
+| `finish_check.py RUNBOOK.md findings/04-first-reply.md` | Says SEND IT, or what the first reply is missing | Never |
 | `build_report.py report.json report.html` | Checks the report, then builds the designed web page. `--draft` builds it anyway, marked DRAFT | Never |
 
 ## What the checker refuses
@@ -25,6 +26,6 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 
 If it refuses something that's right, fix the source row so that it shows the number. Don't reword the report to get past it, and don't edit the tool. If you're sure the tool itself is wrong, don't go round in circles: finish everything else, build with `--draft`, and tell the person exactly what it refused and why it's mistaken.
 
-Test the tools with `python3 -m unittest discover -s tests`.
+Changed a file in `docs/`? Run `python3 tests/stamp.py` to give it a new code. Test the tools with `python3 -m unittest discover -s tests`.
 
 <!-- END OF FILE: tools/README.md -->
