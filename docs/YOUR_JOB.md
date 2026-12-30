@@ -48,7 +48,8 @@ Run the whole report again in three to six months.
 | It says something is missing, and it isn't | It's here: [link]. What else did you miss the same way? |
 | It promises results | Remove every promised result. Tell me what to watch instead. |
 | A section is thin | You skipped detail in [SEO]. What would a specialist in it tell me to do? |
-| It stopped halfway | Carry on from the last finished part. Our agreed list is still right. |
+| It says PAUSED, or just stops | continue |
+| It says it's finished, but the report looks thin | Don't trust your own ticks. Open the runbook, check every line against its "Done means" and the real file, run the finish check if you can, and show me what falls short. Then go back and fix it. |
 
 ## Only you should
 

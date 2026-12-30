@@ -3,7 +3,7 @@ message: "If you use this guide, please cite it as below."
 title: "AI Marketing Report Guide"
 authors:
   - name: "jsd4026"
-version: "0.12.0"
+version: "0.13.0"
 date-released: "2026-12-30"
 license: CC-BY-4.0
 repository-code: "https://github.com/jsd4026/ai-marketing-report-guide"

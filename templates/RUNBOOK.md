@@ -1,8 +1,8 @@
 # Runbook: [business]
 
-Guide version: 0.12.0
+Guide version: 0.13.0
 
-**AI:** copy this, and keep it up to date. Read it at the start of every turn. When you do write to the person, say where things stand: "Step 7 of 23". Take the first line that isn't DONE, open the files it names, and work until its test passes. Then start the next line in the same reply. Mark it DONE only with the proof beside it. If a line can't be done, write BLOCKED and why: never leave it out, swap it for something else, or mark it DONE.
+**AI:** copy this, and keep it up to date. Read it at the start of every turn. End every message after line 5 with the status line from AGENTS.md. Take the first line that isn't DONE, open the files it names, and work until its test passes. Then start the next line in the same reply. Mark it `DONE: ` and the proof ("DONE: 14 facts, F9 to F22"). Can't do it even another way (such as pictures, in an app that can't show them)? `BLOCKED: ` and why, then carry on. Never leave a line out, reword it or swap it.
 
 Facts go in `findings/`, one file for each line, saved before you open the next page.
 
@@ -33,7 +33,7 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | 19 | Build the web page | REPORT | The file opens. If you can run code, the checker passes | |
 | 20 | Check it | QUALITY, REVIEW | Someone who didn't write it checked it. No helper? Don't stop: check it yourself, say so in the report, and hand over the brief at the end. Mistakes fixed, page built again, checker passes again | |
 | 21 | Look at the page | QUALITY | Seen at phone and computer width, every menu link clicked | |
-| 22 | Count what's there | | The table below is filled in from the finished file | |
+| 22 | Prove it's finished | | The table below is filled in from the finished file. If you can run code, `tools/finish_check.py` says FINISHED. If it says KEEP GOING, fix the line it names and run it again | |
 | 23 | Hand it over | HANDOVER | The person has the file | |
 
 ## What the person told me
@@ -60,6 +60,8 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | Sources | Each with link, date and what was counted | |
 | Findings | F rows saved, F rows used, and why the rest weren't. Count with code if you can | |
 
-If a line falls short, go back to its step (channels 7 to 10, sections and tables 12 to 15, actions 16, questions 17, summary 18). If it can't be fixed, say why. Show this table to the person when you hand over.
+If a line falls short, go back to its step (channels 7 to 10, sections and tables 12 to 15, actions 16, questions 17, summary 18). Didn't work? Try a different way. Out of room? Pause, and carry on at "continue".
+
+**Really not there to find?** After three different ways, add a line here, such as `SHORT sources: ` and the three ways you tried. It works for channels, sources, actions and competitors. Say so in the report. Show this table to the person when you hand over.
 
 <!-- END OF FILE: templates/RUNBOOK.md -->

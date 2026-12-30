@@ -1,5 +1,11 @@
 # Changes
 
+## 0.13.0 (December 30, 2026)
+
+- **A finish check.** Where the AI can run code, a new tool compares the work with the runbook. It refuses skipped, reworded or unproven steps, facts that were never saved, a thin report, and a page that isn't the checked one. It names the step to go back to.
+- **Every message after your corrections ends with FINISHED, or PAUSED** with the step it's on and what to say next.
+- **A failed check means fix it and carry on,** not stop. The AI pauses only at a real limit, and "continue" picks up from the same step.
+
 ## 0.12.0 (December 30, 2026)
 
 - **One stop, then it works alone.** After your corrections the AI goes through the rest of the runbook without asking for "continue". It stops early only at a real limit.

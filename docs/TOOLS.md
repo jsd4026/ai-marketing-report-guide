@@ -27,10 +27,11 @@ The method is the same, so there's no separate version to keep up to date. Only 
 | **Codex, Cursor, Grok's command-line tool** | They can run code, so follow the Claude Code row. Pictures and browsing depend on your setup |
 | **Any other** | It has to be able to open web pages. If it can't, don't use it for this |
 
-**Four signs it isn't following the guide:**
+**Five signs it isn't following the guide:**
 
 - Its first reply doesn't end with the guide's name and version. Then it probably never opened it. Start a new chat and paste the whole prompt from the [README](../README.md) again.
 - It writes the report without stopping for your corrections. Paste: *"Stop. Show me what you believe first, and wait for my corrections."*
+- A message after your corrections doesn't end with a line saying FINISHED or PAUSED. Say "continue".
 - It gives you a number with no source. Paste the matching line from [YOUR_JOB.md](YOUR_JOB.md).
 - It gives you a short report in the chat, or offers the web page "on request". Paste: *"This isn't the finished report. Open your runbook, find the first line that isn't really done, and work through the rest. Then give me the web page file."*
 

@@ -48,7 +48,7 @@ details, and health or payment information first. Never send a password.]
 Reply with corrections, such as "A right, B right, C wrong: we also do commercial work".
 Then I'll write the report.
 
-(AI Marketing Report Guide 0.12.0, step 5 of 23)
+(AI Marketing Report Guide 0.13.0, step 5 of 23)
 ```
 
 ## How to fill it in
