@@ -264,6 +264,9 @@ class Guide(unittest.TestCase):
         for name in ("README.md", "AGENTS.md", "LINKS.md"):
             found = set(re.findall(r"v(\d+\.\d+\.\d+)", (ROOT / name).read_text(encoding="utf-8")))
             self.assertEqual(found, {version}, name)
+        for name in ("templates/RUNBOOK.md", "docs/FIRST_REPLY.md", "docs/HANDOVER.md"):
+            found = set(re.findall(r"\b(\d+\.\d+\.\d+)", (ROOT / name).read_text(encoding="utf-8")))
+            self.assertEqual(found, {version}, name)
 
 
 if __name__ == "__main__":

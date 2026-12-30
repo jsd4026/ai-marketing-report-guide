@@ -1,6 +1,8 @@
 # Runbook: [business]
 
-**AI:** copy this, and keep it up to date. Read it at the start of every turn. Take the first line that isn't DONE, open the files it names, and work until its test passes. Mark it DONE only with the proof beside it. If a line can't be done, write BLOCKED and why: never leave it out, and never mark it DONE.
+Guide version: 0.11.1
+
+**AI:** copy this, and keep it up to date. Read it at the start of every turn, and start your reply with where things stand: "Step 7 of 23". Take the first line that isn't DONE, open the files it names, and work until its test passes. Mark it DONE only with the proof beside it. If a line can't be done, write BLOCKED and why: never leave it out, swap it for something else, or mark it DONE.
 
 **No files?** Keep it in the chat. End each turn with the lines you changed, the facts you saved, and the next line.
 
@@ -11,14 +13,14 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | 1 | Try the tools, start this file | | The line above is filled in | |
 | 2 | Right business, first research | RESEARCH_1, ROBOTS, BUSINESS_MIXES | Site, name and listing match. About 20 pages noted, each with date and source | |
 | 3 | Plan the first reply | FIRST_REPLY, QUESTIONS | Up to ten beliefs, the unknowns, five questions at most, hand checks with links. No search tool? The hand checks ask the person to try three buyer phrases | |
-| 4 | Send the first reply | | It has no findings and no advice | |
+| 4 | Send the first reply | | It has no findings and no advice, and ends with the version line | |
 | 5 | **STOP. Wait for corrections** | | The person has answered. Their words are saved below | |
 | 6 | Rules and business type | BUSINESS_TYPES_1, BUSINESS_TYPES_2 | Seven answers written. Rules opened at the official page | |
 | 7 | Look deeper: brand, website | RESEARCH_2, CHANNELS_1, CHECKS_1, TRAPS, NOT_FOUND | Every channel row there has a status, and a source or the reason there's none | |
 | 8 | Search, local, AI search, ads | CHANNELS_2, CHECKS_2 | The same. 8 to 12 buyer phrases tried. No search tool? Use what the person found, or mark it Unknown | |
 | 9 | Social, reviews, partners, tracking | CHANNELS_3 | The same | |
 | 10 | Competitors | CHANNELS_3 | Three to six, the same checks for each, with sources | |
-| 11 | The ten facts that matter most | RESEARCH_2 | Listed below, from all the notes | |
+| 11 | Try to prove every gap wrong. Then the ten facts that matter most | NOT_FOUND, RESEARCH_2 | Each gap looked for again, and nothing in the notes says the opposite. The ten are listed below | |
 | 12 | Start the report | REPORT, SECTIONS | The report file exists, with its sources | |
 | 13 | Sections: brand, website, seo | SECTIONS | Each has a judgment, findings with sources, and a table where SECTIONS asks for one | |
 | 14 | Sections: local, ai, ads, social | SECTIONS | The same | |
@@ -27,16 +29,19 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | 17 | Scorecard, channel map, what works, open questions | REPORT | One open question for each Unknown | |
 | 18 | Summary, last | REPORT | The first action fixes real trouble, or brings what the owner wants most | |
 | 19 | Build the web page | REPORT | The file opens. If you can run code, the checker passes | |
-| 20 | Check it | QUALITY | Someone who didn't write it checked it, or the report says nobody did. Mistakes fixed, page built again, checker passes again | |
+| 20 | Check it | QUALITY, REVIEW | Someone who didn't write it checked it, or the report says nobody did. Mistakes fixed, page built again, checker passes again | |
 | 21 | Look at the page | QUALITY | Seen at phone and computer width, every menu link clicked | |
 | 22 | Count what's there | | The table below is filled in from the finished file | |
 | 23 | Hand it over | HANDOVER | The person has the file | |
 
 ## What the person told me
-[Their corrections, answers and goals, in their words]
+[Their exact words, numbered T1, T2 and so on. These beat anything you read. Never reopen one]
 
 ## The ten facts that matter most
 [Each with its source]
+
+## Mistakes found on the way
+[One line each: what was wrong, and where else you looked for the same mistake]
 
 ## Count, from the finished file
 | Part | Needed | Found |
@@ -47,6 +52,7 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | Competitors | 3 to 6 | |
 | Actions | All complete, out of | |
 | First action | Fixes real trouble, or brings what the owner wants most | |
+| What the person told me | Every T line used in the report, or the reason it isn't | |
 | Checked by | Someone who didn't write it, or the report says nobody did | |
 | Unknown channels, open questions | One each | |
 | Sources | Each with link, date and what was counted | |

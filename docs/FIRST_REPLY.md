@@ -47,10 +47,13 @@ details, and health or payment information first. Never send a password.]
 
 Reply with corrections, such as "A right, B right, C wrong: we also do commercial work".
 Then I'll write the report.
+
+(AI Marketing Report Guide 0.11.1, step 5 of 23)
 ```
 
 ## How to fill it in
 
+- **Keep the last line.** It's how the person can tell that you're really using this guide.
 - **If a consultant is asking, write "they" and "the firm"** here, not "you". The finished report still speaks to the owner.
 - **Eight to ten beliefs at most.** Drop a row you know nothing about, and put it under "couldn't find out".
 - **The three to check first** are the ones that would change the actions if wrong. Usually they're what the business most wants to sell, where it really works, and who it really competes with.

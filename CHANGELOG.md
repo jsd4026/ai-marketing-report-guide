@@ -1,5 +1,12 @@
 # Changes
 
+## 0.11.1 (December 30, 2026)
+
+- **Try to prove every gap wrong** before it goes in the report: a new runbook step, with how to do it in [NOT_FOUND.md](docs/NOT_FOUND.md). A test report made without this guide called three things missing that were there.
+- We compared this guide with our [AI Agents Continuity Guide](https://github.com/jsd4026/ai-agents-continuity-guide) and brought over what fits one report: prove a check can find things before trusting "nothing found", number what the owner said and account for every line, look for a mistake everywhere once it turns up, and make the second checker quote what each claim rests on.
+- **The first reply now ends with the guide's name and version,** so you can see at once whether the AI is using it.
+- The AI may not swap a runbook line for something else. In the same test, one part was quietly replaced.
+
 ## 0.11.0 (December 30, 2026)
 
 Everything is now in the prompt and on GitHub. Nobody has to attach a file.

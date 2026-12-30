@@ -17,27 +17,9 @@ The tool never goes online, so open the links yourself. **Passing doesn't mean t
 
 ## 2. What needs judgment
 
-**Somebody who didn't write it has to check it.** Use a separate helper if you have one. If not, give the person this to paste into a new chat or another AI, with the report attached. In our own full test the writer checked everything and passed it. A fresh reader then found that a legal rule had been half read, that a form "problem" wasn't one while a worse one was missed, and that the plan's hours didn't add up.
+**Somebody who didn't write it has to check it.** Use a separate helper if you have one. If not, give the person that brief to paste into a new chat or another AI, with the report attached. In our own full test the writer checked everything and passed it. A fresh reader then found that a legal rule had been half read, that a form "problem" wasn't one while a worse one was missed, and that the plan's hours didn't add up.
 
-```text
-Check this marketing report. You didn't write it, so don't trust it.
-1. Pick the 15 facts that matter most to the summary, the first 30 days,
-   the ads and the competitors. Open each source again. Is the fact there,
-   and does it mean what the sentence says?
-2. For every law or rule: read the whole section, not the one line quoted.
-   What else in it applies to this business? Does any action break it?
-3. Look at the website as a visitor would, on a computer and a phone. Is
-   everything the report says a visitor sees really there? Did it miss
-   something obvious? Does the site already say what the report calls missing?
-   For how forms behave, read the page's code. Never send anything.
-4. Read the plan as a skeptical marketing director. What is generic, wrong,
-   in the wrong order, risky or missing? Do the hours add up?
-5. Does the ready-to-use wording claim anything the owner hasn't confirmed?
-6. Does anything hint at what was meant to stay private?
-7. Has something big about the business been left out? Read its news,
-   notices and older pages.
-List the errors, most serious first. Say plainly what is fine.
-```
+The paste-ready brief is in [REVIEW.md](REVIEW.md).
 
 If nobody else can check it, say so at the top of the report's "Method and limits", and do the steps below yourself.
 
@@ -64,7 +46,7 @@ If nobody else can check it, say so at the top of the report's "Method and limit
 
 Change the fourth to fit: the web designer, a regulator, the founder of a three-month-old company.
 
-Fix what comes up. Stop when a pass finds nothing important, or after three. List what you corrected, in a line or two each, in "Method and limits".
+**When you find a mistake, look for the same mistake everywhere else** before you fix the one. Fix what comes up. Stop when a pass finds nothing important, or after three. List what you corrected, in a line or two each, in "Method and limits".
 
 ## 3. Look at the page
 

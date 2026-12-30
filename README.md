@@ -2,7 +2,7 @@
 
 **Give your AI a website address. Check what it learned. Get a professional marketing report and a 12-month growth plan, with facts you can trust.**
 
-**Built and tested with Claude.** Best in Claude Code. It's meant to work in ChatGPT, Grok and other AIs that can read web pages too. Our one Grok test came out too short; this version is written to fix that, and hasn't been tried there again yet. [What to expect from each](docs/TOOLS.md). Version **0.11.0**: a draft.
+**Built and tested with Claude.** Best in Claude Code. It's meant to work in ChatGPT, Grok and other AIs that can read web pages too. Our one Grok test came out too short; this version is written to fix that, and hasn't been tried there again yet. [What to expect from each](docs/TOOLS.md). Version **0.11.1**: a draft.
 
 ---
 
@@ -31,9 +31,9 @@ You know your business. You'd catch mistakes like these quickly, **if the AI had
 **2. Paste this, with your website on the last line:**
 
 ```text
-Create a marketing report for my business using this guide:
-https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.11.0
-Start here: https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/AGENTS.md
+Create a marketing report for my business using this guide, only from this address:
+https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.11.1
+Start here: https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.1/AGENTS.md
 If you can run commands, download the whole guide. If not, open each
 file when its step comes, and check that you can see its END OF FILE line.
 Set up the runbook it describes and work through it, one line at a time, until every line
