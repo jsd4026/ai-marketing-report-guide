@@ -20,7 +20,7 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 - An action without steps, an owner, a cost or a measure; a finding that leads nowhere; an empty stage in the plan.
 - A promised result.
 
-**It also looks inside:** steps too short to follow, too few words to paste, a goal of the owner's with no actions or no named rivals, a rival nobody looked at, tracking called Unknown when the scan found it, and two questions that are the same.
+**It also looks inside:** steps too short to follow, too few words to paste, a goal of the owner's with no actions or no named rivals, a rival nobody looked at, tracking called Unknown when the scan found it, the same filler in several actions, words said to be the owner's that they never wrote, and two questions that are the same.
 
 **The floor:** 40 channels, 25 sources, 15 actions, 18 findings, 3 competitors, findings in every section, and no more than 60% of channels Unknown. It's a floor, not a target: never pad a report to reach it. If there really is less to find, `next.py FOLDER --short channels "the three ways you looked"` lets it through, and the count says so.
 

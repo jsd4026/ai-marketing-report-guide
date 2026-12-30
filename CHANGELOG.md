@@ -1,5 +1,12 @@
 # Changes
 
+## 0.17.0 (December 30, 2026)
+
+- **Padding is refused.** In a test, an AI met the length check by adding the same ten words to 48 steps. The tool now refuses filler, repeated findings, the same text to paste twice, and the template's own wording left in place.
+- **"You told us" has to be true.** Numbers marked as told by the owner must be in the owner's saved words.
+- **A fact has to say something.** Too many like "Home page clear", or one fact holding up more than five findings, are refused.
+- The tool reminds the AI not to call the report finished before it prints FINISHED.
+
 ## 0.16.0 (December 30, 2026)
 
 - **The guide now reads the website itself.** `tools/scan.py` opens up to 40 pages and saves the page list, headings, tracking code, structured data and claims as facts. In a test, an AI finished every step, but called the tracking "unknown" when it was in the page code, and suggested pages without noticing a similar one was already there.

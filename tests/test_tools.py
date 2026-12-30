@@ -23,6 +23,10 @@ TODAY = datetime.date(2026, 12, 29)
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
+def contractor():
+    return json.loads((ROOT / "examples/contractor-report.json").read_text(encoding="utf-8"))
+
+
 def problems(data):
     return check_report.check(data, TODAY)
 
@@ -308,7 +312,7 @@ class Next(unittest.TestCase):
         self.passes(2, 3)
         self.save("findings/04-first-reply.md", self.reply())
         self.passes(4)
-        self.under("What the person told me", "T1: yes, that's right")
+        self.under("What the person told me", "T1: yes, that's right\n" + "\n".join(f"T{n}: {s['showed']}" for n, s in enumerate((s for s in contractor()["sources"] if s["kind"] == "Told"), 2)))
         self.passes(5, 6, 7, 8, 9, 10)
         self.under("The ten facts that matter most", "\n".join(f"{n}. A fact that matters to this business, F{n}" for n in range(1, 11)))
         self.passes(11)
@@ -457,6 +461,29 @@ class Next(unittest.TestCase):
         out = self.done(16)[1]
         self.assertIn("have words the owner can paste", out)
         self.assertIn("fewer than 2 actions are for G1", out)
+
+    def test_padding_is_refused(self):
+        """What a real AI did to get past the counts: the same filler in every step, and a rating nobody gave it."""
+        job = guide_next.Job(self.dir)
+        self.under("What the person told me", "\n".join(f"T{n}: {s['showed']}" for n, s in enumerate(contractor()["sources"], 1) if s["kind"] == "Told"))
+        self.assertEqual(guide_next.Job(self.dir).padded(contractor()), [])
+
+        def refused(change, words):
+            data = contractor()
+            change(data)
+            out = " ".join(guide_next.Job(self.dir).padded(data))
+            self.assertIn(words, out)
+
+        def filler(d):
+            for a in d["actions"]:
+                a["steps"] = [s.rstrip(".") + " on the relevant service page or in the CRM." for s in a["steps"]]
+        refused(filler, "'on the relevant service page or'")
+        refused(lambda d: [a.update(copy="Contact us to talk about your next project.") for a in d["actions"][:2]], "2 actions have the same words to paste")
+        refused(lambda d: [s["findings"][0].update(title="Profile confirmed") for s in d["sections"][:3]], "3 findings have the same title")
+        refused(lambda d: d["plan"].update(intro="One or two sentences on why the plan is in this order") if "plan" in d else d["sections"][0].update(intro="One or two sentences on why the plan is in this order"), "the template's own text")
+        refused(lambda d: [s.update(showed="Home page clear.") for s in d["sources"][:12]], "say almost nothing")
+        refused(lambda d: [f.update(e=["E1"]) for s in d["sections"] for f in s["findings"]], "rest on the one fact F1")
+        refused(lambda d: d["sources"][0].update(kind="Told", showed="The profile has 4.7 stars from 4321 reviews."), "the person told you 4.7, 4321")
 
     def test_first_reply(self):
         good = self.reply()

@@ -22,6 +22,8 @@ Write down each fact before you open the next page, in `findings/02-first-look.m
 
 `F12 | what it showed, in the page's own words | link | 2026-12-14 | what was counted | Seen, Search, Told, Estimate or Inferred | High`
 
+"Home page clear" isn't a fact. What does its first heading say? *Told* is only for what the person really wrote or sent: the tool looks for it in RUNBOOK.md.
+
  
 
 **Go straight to the first reply and put it at the top** if any of these is true, because it changes the whole report:
@@ -41,4 +43,4 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 - **Before you call a message weak or missing, quote the page's own words on it.** If a summary may have dropped them, say that.
 - **No screenshots and no way to look?** Put "Text-only version: nobody has looked at the website for this report" in the cover's description and in the summary. Give website design, phone view, speed and page code one honest Unknown each, not findings.
 
-<!-- END OF FILE: docs/RESEARCH_1.md. Code: 2db3 -->
+<!-- END OF FILE: docs/RESEARCH_1.md. Code: 25a2 -->

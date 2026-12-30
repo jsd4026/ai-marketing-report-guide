@@ -29,6 +29,8 @@ This is what the owner is paying for. Make each one good enough to hand to someo
 
 **Say what an action could be worth, but only with the owner's own numbers.** If they told you an average sale and how many inquiries become customers, show the sum: "An average job is $8,000 (you told us), so one extra job a year would cover this." That's arithmetic, not a promise. Never fill in a number they didn't give. Without theirs, keep Low, Medium or High, and say which number would settle it.
 
+**Don't pad.** The tool refuses the same words in step after step, and the same text to paste twice. If a step is too short, say what to do. Don't add an ending that would fit any step.
+
 **Before you say "build a page",** look for it in `findings/02-scan-pages.md`. If it's there, name it, and say what to add or change.
 
 **Then test each action:** "Would I say this to every business?" If so, make it specific or cut it. "Post more on social media" fails. "Post the three jobs you photographed in Warren, one a week, with the street's age of house and what went wrong" passes.
@@ -52,4 +54,4 @@ Respect "before you start" conditions. Don't put an ad campaign before the regis
 - Leave out anything the consultant told you in private. Tell the consultant about sensitive things in the chat instead: a home address on show, a job the founder hasn't left yet, a dispute.
 - Never use one client's facts in another's report.
 
-<!-- END OF FILE: docs/ACTIONS.md. Code: 21cb -->
+<!-- END OF FILE: docs/ACTIONS.md. Code: 5b2c -->

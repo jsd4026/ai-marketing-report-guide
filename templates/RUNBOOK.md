@@ -1,6 +1,6 @@
 # Runbook: [business]
 
-Guide version: 0.16.0
+Guide version: 0.17.0
 
 **AI, if you can run code:** `tools/next.py` keeps this table. Don't edit it yourself. Write only under the headings below it.
 
@@ -33,7 +33,7 @@ Guide version: 0.16.0
 | 23 | Hand it over | HANDOVER | The person has the file | |
 
 ## What the person told me
-[Their exact words, numbered T1, T2 and so on. These beat anything you read. Never reopen one]
+[Their exact words, numbered T1, T2 and so on. For a screenshot, what it shows: "T4, their screenshot: ...". These beat anything you read. Never reopen one]
 
 ## The ten facts that matter most
 [Each with its source]

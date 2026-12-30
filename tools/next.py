@@ -398,9 +398,41 @@ class Job:
             total = sum(len(s["findings"]) for s in data["sections"])
             if total < FINDINGS:
                 bad.append(f"{total} findings. {FINDINGS} is the least. Go back to the saved facts you haven't used")
+        bad += self.padded(data)
         if n >= 18:
             for a, b in alike([str(q.get("question")) for q in data["discovery"]]):
                 bad.append(f"two open questions ask nearly the same thing: '{a}' and '{b}'. Keep one")
+        return bad
+
+    def padded(self, data):
+        """Text that fills a space instead of saying something. Good reports have almost none of it."""
+        bad, where, facts = [], {}, {s["id"]: s for s in data["sources"]}
+        for i, a in enumerate(data["actions"]):
+            for step in a.get("steps") or []:
+                w = str(step).split()
+                for k in range(len(w) - 5):
+                    where.setdefault(" ".join(w[k:k + 6]).lower().strip(".,"), set()).add(i)
+        most = max(where, key=lambda x: len(where[x]), default=None)
+        if most and len(where[most]) > 3:
+            bad.append(f"{len(where[most])} actions have the same words in their steps: '{most}'. That's filler, and the owner will see it. Take it out, and say what to do in each one: which page, which list, who, what words")
+        for what, texts in (("actions have the same words to paste", [a.get("copy") for a in data["actions"]]),
+                            ("findings have the same title", [f.get("title") for s in data["sections"] for f in s["findings"]])):
+            for text in sorted({str(t) for t in texts if t and texts.count(t) > 1}):
+                bad.append(f"{texts.count(text)} {what}: '{text[:80]}'. Write each one for its own place, or leave it out")
+        left = {x for p in (GUIDE / "templates").glob("part_*.json") for x in strings(json.loads(read(p))) if len(x.split()) > 5} & set(strings(data))
+        for x in sorted(left):
+            bad.append(f"this is still the template's own text: '{x}'. Write yours")
+        thin = [e for e, s in facts.items() if len(str(s["showed"]).split()) < 5]
+        if len(thin) > 3 and len(thin) * 10 > len(facts):
+            bad.append(f"{len(thin)} of the facts used say almost nothing, such as " + "; ".join(f"F{e[1:]} '{facts[e]['showed']}'" for e in thin[:4]) + ". Open the page again, and save what it says, in its own words, with the numbers and names")
+        uses = [e for s in data["sections"] for f in s["findings"] for e in set(f.get("e") or [])]
+        for e in sorted({e for e in uses if uses.count(e) > 5}):
+            bad.append(f"{uses.count(e)} findings rest on the one fact F{e[1:]}. Give each finding the fact that shows it")
+        said_so = check_report.numbers(self.notes("What the person told me"))
+        for e, s in facts.items():
+            made_up = check_report.numbers(str(s["showed"])) - said_so
+            if s["kind"] == "Told" and made_up:
+                bad.append(f"F{e[1:]} says the person told you {', '.join(sorted(made_up))}, but that isn't in their words in RUNBOOK.md. If they sent it, add it there, and say how (T4, from their screenshot). If they didn't, it isn't Told: say where you saw it, or take it out")
         return bad
 
     def page(self, data):
@@ -425,6 +457,13 @@ class Job:
                           f"| Open questions | {len(d['discovery'])} |", f"| Facts saved, facts used | {len(self.facts()[0])}, {len(d['sources'])} |",
                           *(f"| Less than usual | {x} |" for x in re.findall(r"^SHORT .*$", read(self.book), re.M)),
                           *(f"| Not done | {self.plan[n][1]}: {self.status(n)} |" for n in self.plan if self.status(n).startswith("BLOCKED"))))
+
+
+def strings(x):
+    """Every piece of text in it."""
+    if isinstance(x, (dict, list)):
+        return [s for v in (x.values() if isinstance(x, dict) else x) for s in strings(v)]
+    return [x] if isinstance(x, str) else []
 
 
 def said(x):
@@ -508,6 +547,8 @@ def tell(job):
     else:
         print(f'Then run: python3 {pathlib.Path(__file__).resolve()} "{job.dir}" --done {n} "the code of each file, and your proof"')
         if n > 5:
+            if n >= 20:
+                print("The report isn't finished yet. Don't say it is, and don't send it, until this tool prints FINISHED.")
             print(f'Keep going in this same reply. Only at a real limit, save and end with:\nPAUSED at step {n} of 23. Next: {do[0].lower() + do[1:]}. Say "continue" and I\'ll carry on.')
     return 1
 
