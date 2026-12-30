@@ -1,0 +1,225 @@
+{
+ "business": {
+  "name": "",
+  "url": "https://",
+  "what": "One plain sentence: what it sells, to whom, where",
+  "started": null
+ },
+ "prepared": {
+  "title": "Marketing audit and growth plan",
+  "for": "",
+  "by": "",
+  "date": "2026-01-31",
+  "lang": "en",
+  "hide_credit": false
+ },
+ "summary": {
+  "headline": "",
+  "paragraphs": [
+   "",
+   ""
+  ],
+  "facts": [
+   {
+    "value": "",
+    "label": ""
+   }
+  ],
+  "priorities": [
+   "A1",
+   "A2",
+   "A3"
+  ],
+  "e": []
+ },
+ "working": [
+  {
+   "title": "",
+   "text": "",
+   "e": [
+    "E1"
+   ]
+  }
+ ],
+ "scorecard": [
+  {
+   "theme": "Search engines",
+   "section": "seo",
+   "verdict": "Not yet built",
+   "basis": "",
+   "e": []
+  }
+ ],
+ "channels": [
+  {
+   "group": "Search engines",
+   "name": "Technical SEO",
+   "status": "Working",
+   "what": "",
+   "e": [
+    "E1"
+   ]
+  },
+  {
+   "group": "Social and video",
+   "name": "Instagram",
+   "status": "Open lane",
+   "what": "",
+   "e": [
+    "E1"
+   ],
+   "absence": {
+    "searched": "The exact words, place and tool",
+    "confidence": "Low",
+    "normal": "Only for a business under a year old. Starts 'Normal at this age' or 'Not explained by age'"
+   }
+  },
+  {
+   "group": "Tracking",
+   "name": "Search Console",
+   "status": "Unknown",
+   "what": "Only the owner can see this.",
+   "discovery": "D1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "seo",
+   "title": "Search engines (SEO)",
+   "intro": "",
+   "skipped": "",
+   "e": [],
+   "images": [
+    {
+     "file": "home-phone.png",
+     "alt": "",
+     "caption": ""
+    }
+   ],
+   "charts": [
+    {
+     "title": "",
+     "unit": "reviews",
+     "items": [
+      {
+       "label": "",
+       "value": 0,
+       "us": true
+      }
+     ],
+     "note": "",
+     "e": [
+      "E1"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "",
+     "columns": [
+      "Phrase",
+      "Who shows up",
+      "This business"
+     ],
+     "rows": [
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "us_row": null,
+     "note": "",
+     "e": [
+      "E1"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "title": "",
+     "text": "",
+     "matters": "",
+     "how": "Seen. What was looked at, and what was left out",
+     "sure": "High",
+     "wrong_if": "",
+     "actions": [
+      "A1"
+     ],
+     "no_action": "",
+     "e": [
+      "E1"
+     ],
+     "absence": null
+    }
+   ]
+  }
+ ],
+ "plan_intro": "One or two sentences on why it's in this order.",
+ "actions": [
+  {
+   "id": "A1",
+   "phase": "30",
+   "title": "",
+   "why": "",
+   "owner": "",
+   "effort": "Low",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "",
+    ""
+   ],
+   "copy": "",
+   "measure": "",
+   "caution": "",
+   "findings": [
+    "F1"
+   ],
+   "e": []
+  }
+ ],
+ "discovery": [
+  {
+   "id": "D1",
+   "channel": "Search Console",
+   "question": "",
+   "who": "",
+   "how": "",
+   "changes": ""
+  }
+ ],
+ "agreed": [
+  {
+   "what": "",
+   "answer": "",
+   "confirmed": "Yes"
+  }
+ ],
+ "method": {
+  "paragraphs": [
+   "",
+   ""
+  ],
+  "refused": [
+   {
+    "source": "",
+    "what": "",
+    "settle": ""
+   }
+  ],
+  "too_new": []
+ },
+ "sources": [
+  {
+   "id": "E1",
+   "kind": "Seen",
+   "name": "",
+   "url": "https://",
+   "date": "2026-01-31",
+   "counted": "What exactly was counted, and what was left out",
+   "showed": ""
+  }
+ ]
+}

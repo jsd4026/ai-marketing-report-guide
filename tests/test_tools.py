@@ -1,0 +1,196 @@
+import datetime
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from sample import fresh  # noqa: E402  (also puts tools/ on the path)
+import build_all_in_one  # noqa: E402
+import build_report  # noqa: E402
+import check_report  # noqa: E402
+import robots_check  # noqa: E402
+
+TODAY = datetime.date(2026, 12, 29)
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def problems(data):
+    return check_report.check(data, TODAY)
+
+
+class Checker(unittest.TestCase):
+    def refuses(self, change, words):
+        """The sample passes, and the same sample with one change is refused for this reason."""
+        data = fresh()
+        self.assertEqual(problems(data), [])
+        change(data)
+        found = problems(data)
+        self.assertTrue(any(words in p for p in found), f"wanted '{words}', got {found}")
+
+    def finding(self, d, n=0):
+        return d["sections"][n]["findings"][0]
+
+    def test_number_not_in_source(self):
+        self.refuses(lambda d: self.finding(d).update(title="The menu lists 9 services"), "9 isn't in the source")
+
+    def test_number_in_another_source_only(self):
+        self.refuses(lambda d: self.finding(d).update(text="It has 212 reviews."), "212 isn't in the source")
+
+    def test_number_in_summary(self):
+        self.refuses(lambda d: d["summary"].update(headline="Lost 77 calls."), "summary: 77")
+
+    def test_number_in_table_and_chart(self):
+        self.refuses(lambda d: d["sections"][2]["tables"][0]["rows"][0].__setitem__(1, "44"), "44 isn't")
+        self.refuses(lambda d: d["sections"][8]["charts"][0]["items"][0].update(value=44), "44 isn't")
+
+    def test_no_source(self):
+        self.refuses(lambda d: self.finding(d).update(e=[]), "no source")
+        self.refuses(lambda d: self.finding(d).update(e=["E9"]), "isn't in the source list")
+        self.refuses(lambda d: d["sources"][0].update(url=""), "no link")
+        self.refuses(lambda d: d["sources"][0].update(date="2027-05-01"), "date must be real")
+
+    def test_absence_needs_method_and_confidence(self):
+        self.refuses(lambda d: self.finding(d).update(text="We found no phone number."), "not how you looked")
+        self.refuses(lambda d: d["channels"][1]["absence"].update(confidence=""), "not how sure")
+        self.refuses(lambda d: d["channels"][1]["absence"].update(searched="Looked"), "not how you looked")
+
+    def test_absence_wordings_are_caught(self):
+        for text in ("No Instagram account was found.", "The page doesn't show a price.", "Reviews are missing.",
+                     "There are no town pages.", "It has no gallery.", "Prices aren't listed.", "It couldn't find one."):
+            data = fresh()
+            self.finding(data)["text"] = text
+            self.assertTrue(any("not how you looked" in p for p in problems(data)), text)
+
+    def test_plain_statements_are_not_absences(self):
+        for text in ("The number is easy to see.", "This isn't a problem.", "Not every buyer reads it.",
+                     "We couldn't see what happens after an estimate.", "Your two pages match."):
+            data = fresh()
+            self.finding(data)["text"] = text
+            self.assertEqual(problems(data), [], text)
+
+    def test_normality_rule_both_ways(self):
+        def vague(d):
+            d["channels"][1]["absence"]["normal"] = ""
+        self.refuses(vague, "under a year old")
+        old = fresh()
+        vague(old)
+        old["business"]["started"] = "2009-01-01"
+        self.assertEqual(problems(old), [])
+        for word in ("Normal at this age: few have one", "Not explained by age: a first-day job"):
+            data = fresh()
+            data["channels"][1]["absence"]["normal"] = word
+            self.assertEqual(problems(data), [])
+
+    def test_unknown_needs_its_own_question(self):
+        self.refuses(lambda d: d["channels"][2].pop("discovery"), "needs its own open question")
+        self.refuses(lambda d: d["channels"].append(dict(d["channels"][2], name="Analytics")), "One question for each")
+        self.refuses(lambda d: d["discovery"].append(dict(d["discovery"][0], id="D2", channel="Email")), "no Unknown row points to it")
+
+    def test_scorecard_has_no_marks(self):
+        for basis in ("7/10 overall", "Scores 80 out of 100", "Grade B", "60% there"):
+            self.refuses(lambda d: d["scorecard"][0].update(basis=basis), "no marks")
+        self.refuses(lambda d: d["scorecard"][0].update(verdict="8"), "the verdict must be")
+
+    def test_sections(self):
+        self.refuses(lambda d: d["sections"].pop(5), "section 'ads' must be there once")
+        self.refuses(lambda d: d["sections"][5].pop("tables"), "needs a table")
+        self.refuses(lambda d: d["sections"][5].update(skipped="n/a"), "say why it was left out")
+
+    def test_actions(self):
+        self.refuses(lambda d: d["actions"][0].update(steps=["Do it."]), "at least two")
+        self.refuses(lambda d: d["actions"][0].update(measure=""), "'measure' is empty")
+        self.refuses(lambda d: d["actions"][0].update(why="This will double your calls."), "sounds like a promise")
+        self.refuses(lambda d: d["actions"][0].update(cost="$500"), "'cost' must start with")
+        self.refuses(lambda d: self.finding(d).update(actions=[]), "no action")
+        self.refuses(lambda d: [a.update(phase="30") for a in d["actions"]], "nothing in 'Months 4 to 12'")
+
+    def test_an_opportunity_needs_no_finding(self):
+        self.refuses(lambda d: self.finding(d).update(actions=[], no_action="Nothing needed."), "no finding points to it")
+        data = fresh()
+        self.finding(data).update(actions=[], no_action="Nothing needed.")
+        data["actions"][0].update(findings=[], section="brand")
+        self.assertEqual(problems(data), [])
+        self.assertIn('Based on: <a href="#brand">', Page().page(data))
+
+    def test_a_title_may_repeat_its_own_target(self):
+        self.refuses(lambda d: d["actions"][0].update(title="Have 4321 first talks"), "4321 isn't in anything")
+        self.refuses(lambda d: d["actions"][0].update(why="4321 people want this.", steps=["List 4321 people.", "Call each one."]), "4321 isn't in anything")
+        data = fresh()
+        data["actions"][0].update(title="Have 4321 first talks", steps=["List 4321 people.", "Call each one."])
+        self.assertEqual(problems(data), [])
+
+    def test_too_new_is_not_a_gap(self):
+        self.refuses(lambda d: d["method"]["too_new"].append("Instagram"), "too new to exist")
+
+    def test_blanks_and_missing_parts(self):
+        self.refuses(lambda d: d["summary"].update(headline="[Say it here]"), "a blank was left in")
+        self.refuses(lambda d: d.pop("channels"), "missing part: channels")
+        self.refuses(lambda d: d.update(sections="none"), "wrong shape")
+        self.assertTrue(problems([]))
+
+    def test_template_is_refused(self):
+        self.assertTrue(problems(json.loads((ROOT / "templates/report.json").read_text(encoding="utf-8"))))
+
+
+class Page(unittest.TestCase):
+    def page(self, data):
+        with tempfile.TemporaryDirectory() as folder:
+            return build_report.Page(data, folder).build()
+
+    def test_every_link_lands(self):
+        page = self.page(fresh())
+        self.assertEqual(build_report.dead_links(page), [])
+        self.assertTrue(build_report.dead_links(page + '<a href="#nowhere">x</a>'))
+        self.assertTrue(build_report.dead_links(page + '<p id="summary">'))
+
+    def test_nothing_is_fetched(self):
+        page = self.page(fresh())
+        self.assertNotRegex(page, r'<(?:script|link|img|iframe)[^>]+(?:src|href)="(?!data:)')
+
+    def test_words_cannot_become_code(self):
+        data = fresh()
+        data["business"]["name"] = '<script>alert(1)</script>'
+        data["sources"][0]["url"] = 'javascript:alert(1)'
+        page = self.page(data)
+        self.assertNotIn("<script>alert", page)
+        self.assertNotIn('href="javascript', page)
+
+    def test_pictures_only_from_beside_the_report(self):
+        for name in ("../secret.png", "/etc/hosts", "missing.png", "notes.txt"):
+            data = fresh()
+            data["sections"][0]["images"] = [{"file": name, "alt": "", "caption": ""}]
+            with self.assertRaises(ValueError):
+                self.page(data)
+
+    def test_bad_report_is_not_built(self):
+        with tempfile.TemporaryDirectory() as folder:
+            source, target = pathlib.Path(folder) / "r.json", pathlib.Path(folder) / "r.html"
+            data = fresh()
+            data["summary"]["headline"] = "Lost 77 calls."
+            source.write_text(json.dumps(data), encoding="utf-8")
+            self.assertEqual(build_report.main(["x", str(source), str(target)]), 1)
+            self.assertFalse(target.exists())
+            self.assertEqual(build_report.main(["x", str(source), str(target), "--draft"]), 0)
+            self.assertIn("DRAFT.", target.read_text(encoding="utf-8"))
+
+
+class Robots(unittest.TestCase):
+    TEXT = "User-agent: *\nDisallow: /private\nAllow: /private/open\nDisallow: /*.pdf$\n\nUser-agent: BadBot\nUser-agent: Worse\nDisallow: /\n"
+
+    def test_rules(self):
+        for path, want in (("/", True), ("/private/x", False), ("/private/open/x", True), ("/a.pdf", False), ("/a.pdf?x", True)):
+            self.assertEqual(robots_check.allowed(self.TEXT, path), want, path)
+        self.assertFalse(robots_check.allowed(self.TEXT, "/", "Worse"))
+        self.assertTrue(robots_check.allowed("", "/anything"))
+        self.assertTrue(robots_check.allowed("User-agent: *\nDisallow:\n", "/x"))
+
+
+class Guide(unittest.TestCase):
+    def test_all_in_one_is_current(self):
+        self.assertEqual((ROOT / "ALL_IN_ONE.md").read_text(encoding="utf-8"), build_all_in_one.build())
+
+
+if __name__ == "__main__":
+    unittest.main()

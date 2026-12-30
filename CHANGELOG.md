@@ -1,0 +1,25 @@
+# Changes
+
+## 0.10.0 (draft)
+
+The first full test on a real client showed that 0.9.0 made reports that were correct but thin: a plain text page, few actions, one light check of search, and nothing on ads or AI search. Its own limits caused that.
+
+- The report is now a designed web page, with a menu, charts, screenshots and a clean printout.
+- Eleven sections, always. New: SEO in depth, local search, AI search, ads, social, partners and tracking.
+- A channel map, a scorecard of verdicts (never marks), and an open question for every unknown.
+- A growth plan for a year, with no limit on actions. Each one has steps, words to use and a measure.
+- Every "not found" says how we looked and how sure we are.
+- Rules for AIs that can't see web pages, and a ready-made page for AIs that can't run code.
+- Marketing limits for tax preparers, test makers, drug developers, laboratories and health businesses.
+- A finished example report.
+- A setup page: Claude first, then what differs in other AIs.
+- A check by somebody who didn't write the report is now a step, with a ready-made brief.
+- Tested with Claude on a contractor, an online shop and an accounting firm (twice). The separate check found mistakes that mattered in all four reports, and each lesson went into this guide. The last fixes haven't been through another full test, and no business owner has yet used it alone from start to finish.
+- Robots.txt is checked before any page is opened. A person does the rest from one short list.
+
+
+## 0.9.0 (draft)
+
+First version. Tested with Claude on three real businesses (a trade, an online shop and a regulated service), once as far as a full report. Not yet tested end to end by a business owner who hadn't seen it before: version 1.0.0 waits for that.
+
+<!-- END OF FILE: CHANGELOG.md -->
