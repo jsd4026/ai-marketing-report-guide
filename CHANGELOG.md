@@ -1,5 +1,17 @@
 # Changes
 
+## 0.10.2 (draft)
+
+Compared with what high-end marketing firms deliver.
+
+- The report now says who to win and what to tell them, and lists the numbers to watch each month.
+- The AI asks for the owner's own numbers by name, and says what each one shows.
+- With the owner's own figures, the report can show what an action could be worth. It still never promises a result.
+- Charities have their own page section: several audiences, giving, trust, season, stories and rules. Tested on one.
+- Counting SPF records is now part of the email check.
+- Before writing, the AI reads back through its notes so that nothing big is left out. In the charity test, a closed site was.
+- Prompts for after the report: a walk through the first 30 days, and a monthly review.
+
 ## 0.10.1 (draft)
 
 Fixes from an outside review of 0.10.0.

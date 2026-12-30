@@ -42,7 +42,7 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REGULATED.md` (only if question 5 there sends you to it), `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
 
 - **Can run commands:** clone the tag into a temporary folder outside the project.
-- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.1/<path>`.
+- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.2/<path>`.
 - **Can do neither, or only get summaries:** ask the person to attach `ALL_IN_ONE.md`. It holds everything.
 
 **Is this the newest version?** Look at the top of [CHANGELOG.md on the main page](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/main/CHANGELOG.md). If it names a newer one, tell the person once and ask which to use. If you can't open it, carry on.
@@ -59,7 +59,7 @@ Before going further, confirm that the site, the name and any listing you found 
 
 ## Step 2. Research, briefly
 
-The goal is a good first reply, not the report. Aim for about 20 useful pages, and stop at about 45 searches and page visits together (robots checks don't count). The full research comes in step 4:
+The goal is a good first reply, not the report. Aim for about 20 useful pages, and stop at about 45 searches and page visits together (robots checks don't count, and neither do public accounts or filings). The full research comes in step 4:
 
 - **The home page as a customer sees it:** if you can view pages, look at it at phone size before anything else, and read the words inside its pictures. Our own test missed four old phone numbers painted on a van until it did this.
 - **The site:** home, main product or service pages, about, contact, pricing or shipping, a few recent posts, the footer, and robots.txt.
@@ -98,12 +98,14 @@ Work through **every row** of [docs/CHANNELS.md](docs/CHANNELS.md) that fits. Us
 
 - **Save each fact as a source row as you go:** what, where, when, what was counted, what it showed.
 - **Keep what you captured.** Save the text or picture of each page you rely on in a folder beside the report, with the date in the name. Pages change, and this is how the owner can still prove a number months later. Leave out private details.
-- **Take pictures of the home page,** on a phone and a computer, and of anything the report describes. Save them beside the report. Don't use a picture that shows a private person's details.
+- **Take pictures of the home page,** on a phone and a computer, and of anything the report describes. Save them beside the report. Don't use a picture that shows a private person's details or a client's, patient's or child's story, even one the business published: blur it.
 - **Keep two lists:** sources that refused, and things you doubt.
-- If the person gave you their own data, use it. It beats any outside estimate.
+- **If the person gave you their own data, use it first.** It beats any outside estimate. Mark it *Told*, with the dates it covers, and look for what it changes: the searches that already work, the pages people leave, the ads that cost too much.
 - If you can use helpers, split the work by section, and have each one hand back source rows, not prose.
 
-**Before you write, check your coverage.** Is there a real answer, an honest Unknown or a reason for every channel? Search, AI search and ads are the ones most often skipped.
+**Before you write, read back through everything you saved,** the first reply included, and list the ten facts that matter most to this business. A closure, a move, a new owner, a big change in money or staff comes first. Each one has to be in the report, or on your list of doubts with the reason. In one of our tests the AI found that a site had closed, told the owner in its first reply, and then left it out of the report.
+
+**Then check your coverage.** Is there a real answer, an honest Unknown or a reason for every channel? Search, AI search and ads are the ones most often skipped.
 
 ## Step 5. Write the report
 
@@ -117,7 +119,7 @@ Follow [docs/QUALITY.md](docs/QUALITY.md). Run `tools/check_report.py` and fix w
 
 ## Step 7. Hand it over
 
-Give the person the web page, then three things in a few lines: what you're least sure of, what you couldn't check, and the three numbers they should check themselves. Tell them privately about anything sensitive that you left out. Don't publish it or send it to anyone.
+Give the person the web page, then three things in a few lines: what you're least sure of, what you couldn't check, and the three numbers they should check themselves. Offer to walk them through the first 30 days, one action at a time. Tell them how to make a PDF: open the page and print it to PDF. Tell them privately about anything sensitive that you left out. Don't publish it or send it to anyone.
 
 ## Which AI model to use
 
@@ -204,9 +206,24 @@ Ask only what you couldn't find and what would change the report. **Five at most
 | Are you leaving, or have you recently left, an employer in the same field? Is there anything you agreed not to do? | New businesses | Not known, so the plan won't suggest contacting past customers |
 | What have you tried that didn't work? | Older businesses | Not known |
 | How much time or money can go into this each month? | Nearly always | A few hours, little money |
+| **Charity:** which matters most this year: money, goods, volunteers, or people to help? | Charities, in place of the first question | Money |
+| **Charity:** where did your last ten donors or volunteers come from? What else might they support? | Charities, in place of the next two | Not known |
 | Who will read this report? | If it may be a consultant | The owner |
 
-**Their own numbers** make the report much better: a screenshot or export from website analytics, search data, their maps listing, ads or email. Offer this under "It would help to see". It isn't one of the five questions, and they can say no.
+**Their own numbers are the biggest upgrade they can give you.** A paid marketing firm would ask for them. Offer this under "It would help to see": pick the two or three that fit, and say where to click. It isn't one of the five questions, and they can say no.
+
+| Ask for | What it tells you |
+|---|---|
+| Google Search Console: Performance, last 12 months | The real searches that show the site, and which ones bring clicks |
+| Google Business Profile: Performance | Calls, direction requests and the words people searched |
+| Google Analytics: traffic by source, last 12 months | Where visitors come from, and which pages they leave |
+| Google or Meta ads: results by campaign | What each inquiry costs now |
+| Booking, till or order system: totals by month only | Busy and quiet times, the average sale |
+| Email tool: list size, and the last five sends | Whether the list is worth more work |
+| What an average customer is worth, and how many inquiries turn into sales | What each action could be worth |
+| What the last five customers said: how they found you, why they chose you, what nearly put them off | The words buyers really use |
+
+A screenshot is enough. **Totals only: no customer names, contact details, health or payment information.**
 
 ## The hand checks
 
@@ -363,7 +380,7 @@ Never guess what anyone spends. Do say what the ads say: it shows which messages
 | Partners | Businesses that serve the same customer first | Ask, your search tool |
 | Makers' and suppliers' lists | "Find a contractor" or "where to buy" lists. **A credential check and a free source of leads.** Who's on it nearby, and what does it take to join? For roofing and exteriors: GAF, Owens Corning, CertainTeed, James Hardie, Andersen | The maker's own site |
 | Email and text list | A way to join, a welcome, follow-up on quotes, news to past customers | The site, ask |
-| Email that arrives | SPF, DKIM and DMARC records. DKIM can't be listed from outside. Try the usual names (`google._domainkey`, `selector1._domainkey`); finding none is a question for whoever runs the email, not proof | DNS lookup |
+| Email that arrives | SPF, DKIM and DMARC records. **Count the SPF records: two make that check fail** ([RFC 7208](https://www.rfc-editor.org/rfc/rfc7208)). It's common, and a quick fix. DKIM can still carry the mail, so don't call it an emergency. DKIM can't be listed from outside. Try the usual names (`google._domainkey`, `selector1._domainkey`); finding none is a question for whoever runs the email, not proof | DNS lookup |
 | Press | Local news, trade magazines and podcasts that cover this field. Have they covered this business or a rival, and why? Which awards or "best of" lists are open to enter? | Your search tool |
 | Community, events, print | Sponsoring, talks, signs, vans, mail | Ask, your search tool |
 
@@ -481,6 +498,7 @@ Never multiply two estimates together.
 - **A picture that changes.** Many home pages rotate their first picture. Look at every slide before you say what the first screen shows or leaves out. We once judged a shop on slide three. Slide two said exactly what we called missing.
 - **Small print nobody reads.** Open every product or service page and each policy page once, and look for dates that have passed, blanks never filled in ("within a certain amount of days"), and a title, price and description that disagree. We missed all three in one shop, and they mattered more than most of what we'd found.
 - **Naming the cause of a fault.** Say what you saw. Only say what causes it if you tested that.
+- **Trusting a printed total.** Add up any table of figures you rely on. Totals in published documents can be wrong too.
 - **One price isn't a comparison.** Compare at least three like-for-like items before you say a business is cheap or expensive.
 - **A menu link that jumps down the page** isn't a broken link. Open it before you say so.
 
@@ -540,7 +558,7 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 | **Anyone who ships orders** | A late order needs a delay notice with set contents. What silence means depends on the length of the delay: sometimes the order has to be cancelled ([16 CFR 435.2](https://www.law.cornell.edu/cfr/text/16/435.2)). A shop that is behind should look at this first |
 | **Anyone who sends marketing email** | Each one needs a clear way to stop them and the sender's postal address ([15 U.S.C. 7704](https://www.law.cornell.edu/uscode/text/15/7704)) |
 
-- **Tax, health, lab tests, drugs or medical devices? Read [REGULATED.md](REGULATED.md) now,** before you write the plan.
+- **Tax, health, lab tests, drugs, medical devices or a charity? Read [REGULATED.md](REGULATED.md) now,** before you write the plan.
 - **Look up today's rule at the official source** for that place and field. Don't rely on memory: rules differ by state and country, and they change.
 - **Replies to reviews** can reveal that someone is a patient or client. Flag it, and don't quote names.
 - **An action must not suggest** testimonials, guarantees, comparisons or incentives for reviews without the same warning.
@@ -575,11 +593,22 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 | Software | National, careful, repeat | What it does in one line, price, trial, comparisons | G2, Capterra, the app stores of tools it connects to |
 | Consultant, agency | National, careful, business buyers | A clear niche, proof, a small first step | LinkedIn, partner directories |
 | Maker or wholesaler | Business buyers | What they make, minimum order, how to get a quote | Thomasnet, GlobalSpec, distributor locators |
-| Charity | Any, donors and users | Two audiences, where the money goes, registration | Charity Navigator, Candid, volunteer sites |
+| Charity | Any, several audiences | See "Charities" below | Charity Navigator, Candid, volunteer sites |
 
 Use the platforms as a reminder, not a limit, and check the ones used in that country. The robots check applies to each. Many will be hand checks.
 
-**Charities:** ask whether they use [Google Ad Grants](https://www.google.com/grants/faq/): up to $10,000 a month of free search ads for groups that qualify. Hospitals, schools and government bodies usually don't.
+### Charities
+
+A charity has several audiences, and each needs its own path: people who give money, people who give goods or time, companies and foundations, the people it helps, and whoever refers them. **Ask which matters most this year.** In "who to win", use these groups in place of customers. "Competitors" are the other causes a donor or volunteer would consider: be respectful, and learn from them.
+
+- **Giving:** how many taps from the home page to a gift, on a phone? Is there a monthly gift, a note about employer matching, and a line on what a gift does? Never work out what a gift buys yourself: use the charity's own costs.
+- **Trust:** do the annual report, the audit and the public tax return tell the same story? They can differ for good reasons, such as donated goods or a different year. Check that you're comparing the same thing, and make a difference a question for the treasurer, not an accusation.
+- **Season:** many give at year end. Work out what can still be done before the deadline, and what is for next year. Confirm what "year end" means for the appeal: the calendar or the charity's own year. Donor tax rules change, so look up this year's: from 2026, US donors who don't itemize can deduct up to $1,000 of qualifying cash gifts, or $2,000 for a couple filing jointly ([IRS](https://www.irs.gov/newsroom/irs-reminder-permanent-charitable-contribution-deduction-begins-for-returns-filed-next-year-for-taxpayers-who-do-not-itemize)).
+- **After the gift:** a thank-you, a receipt, news of what it did. How many donors give again, and where most of the money comes from: ask, because one large funder is a risk.
+- **Can it serve more people?** If it's short of space, staff or goods, plan for that before bringing in more requests.
+- **Stories:** don't repeat or picture the people it helps, even if the charity published them. Blur them in screenshots.
+- **Free help:** ask whether it uses [Google Ad Grants](https://www.google.com/grants/faq/), up to $10,000 a month of search ads for groups that qualify. Hospitals, schools and government bodies usually don't. It isn't effortless: the account needs conversion tracking, and 5% of the people who see its ads have to click ([Google's rules](https://support.google.com/nonprofits/answer/117827)).
+- **Rules:** read [REGULATED.md](REGULATED.md).
 
 If the business fits none of these, answer the seven questions and say in the report that you did.
 
@@ -599,6 +628,7 @@ If the business fits none of these, answer the seven questions and say in the re
 | **Test makers (IVD) and drug developers** | What may be said depends on each product's status, so list the products and the status of each first. Research-only and investigational tests must carry set wording on the label ([21 CFR 809.10(c)](https://www.law.cornell.edu/cfr/text/21/809.10)). An investigational device or drug can't be promoted, or called safe or effective for the use being studied; for drugs, sharing scientific information is still allowed ([devices](https://www.law.cornell.edu/cfr/text/21/812.7), [drugs](https://www.law.cornell.edu/cfr/text/21/312.7)). Buyers are usually scientists, labs and partner companies: look at publications, conferences, LinkedIn, technical pages and how a partner gets in touch |
 | **Clinical laboratories** (they test patients' samples) | Paying for referrals is a federal crime, and it covers labs by name. The exception for staff and contractors fails if the pay changes with the number of people referred, tests done or amount billed ([18 U.S.C. 220](https://www.law.cornell.edu/uscode/text/18/220)). So never suggest commission, per-lead pay or referral rewards. Two audiences are common: clinicians who order, and patients |
 | **Any health provider or product** | Health claims need proper scientific proof ([FTC](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance)). HIPAA has its own rules on using patient details for marketing and on website tracking tools: a person has to open the current guidance at hhs.gov, because it refused our tools. Don't suggest ad or analytics tracking on patient pages until their compliance adviser has answered |
+| **Charities** | Many states require a charity to register before it asks their residents for money: check each state it raises money in ([IRS overview](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-solicitation-state-requirements)). A donor needs a written receipt with set contents for a gift of $250 or more ([IRS](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contributions-written-acknowledgments)). Most file a yearly return that the public can read, and lose their tax-exempt status after three missed years ([IRS](https://www.irs.gov/charities-non-profits/annual-filing-and-forms)). Don't write receipt or tax-deduction wording: name who should |
 
 **Not on this list?** That doesn't mean there are no rules. Go back to question 5 in [BUSINESS_TYPES.md](BUSINESS_TYPES.md).
 
@@ -639,6 +669,8 @@ python3 tools/build_report.py report.json report.html
 
 **Speak to one reader.** The report talks to the owner as "you", from the cover to the last line, even when a consultant asked for it. Facts the consultant gave you are *Told by the consultant*, not "told by you". Never put "you" and "he" or "she" for the same person in one report.
 
+**A lookup with no page of its own**, such as a DNS record: link to the public lookup tool you used, and put the exact name you looked up in `counted`.
+
 **If you worked a number out yourself** ("3 of 5 rivals"), make it its own source row of the kind *Inferred* that says what you counted. Don't slip it into what a page showed.
 
 **Defaults nobody confirmed** go under `agreed` with "No, we used our own guess".
@@ -652,11 +684,14 @@ There's no length limit. There is a rule: **every paragraph earns its place.** S
 ## A section
 
 1. **`intro`:** one or two sentences with your judgment. "You can be found by name, but not by anyone who needs a roof and hasn't heard of you."
-2. **Something to look at**, where it helps: a chart of a real comparison, a table, or a screenshot. `seo`, `ai`, `ads` and `competitors` must have a table of what was checked:
+2. **Something to look at**, where it helps: a chart of a real comparison, a table, or a screenshot. These sections must have a table:
+   - `brand`: **who to win.** Two to four customer groups, the best first: what sets them looking, what worries them, and what to say to them. Take it from reviews, the owner and rivals' messages, and mark your own reasoning Inferred. Include past customers or donors if there are any: they're often the easiest to win again. Then give one sentence the business could own: for whom, what, and why them
    - `seo`: each phrase, and who shows up
    - `ai`: each question asked and who was named. If nobody could ask, show the readiness checks instead
    - `ads`: each business, what it runs, and what the ads say
    - `competitors`: the same checks for everyone, this business included. Where it helps, add a second table: rivals down the side, services or customer groups across, and mark the groups nobody serves well
+   - `tracking`: **the numbers to watch.** Three to six, each with where to find it, today's figure or "Not known yet", how often to look, and what to do if it's going the wrong way. If the business has announced a goal, progress toward it comes first. Then **the year on one page:** each stage's main job, hours, money, busy dates and when it's done
+
    Pictures: two or three to a row, all the same shape. Phone pictures work best in pairs, such as "today" beside "a suggestion". Label anything you made up as a suggestion. Don't put a stock photo of a person beside the owner's name.
 3. **Findings:** what you saw, why it matters to this business, and a link to the action.
 
@@ -693,6 +728,8 @@ This is what the owner is paying for. Make each one good enough to hand to someo
 **Already behind on work?** Then the first actions are the ones that shorten the wait or set the right date, such as pausing slow items. Bring in more buyers only after that.
 
 **Fit the plan to the owner's hours.** Each stage has to fit the time they said they have. If they have a few hours a month, put the rest under months 4 to 12, and say which three actions matter if they do nothing else.
+
+**Say what an action could be worth, but only with the owner's own numbers.** If they told you an average sale and how many inquiries become customers, show the sum: "An average job is $8,000 (you told us), so one extra job a year would cover this." That's arithmetic, not a promise. Never fill in a number they didn't give. Without theirs, keep Low, Medium or High, and say which number would settle it.
 
 **Then test each action:** "Would I say this to every business?" If so, make it specific or cut it. "Post more on social media" fails. "Post the three jobs you photographed in Warren, one a week, with the street's age of house and what went wrong" passes.
 
@@ -755,6 +792,8 @@ Check this marketing report. You didn't write it, so don't trust it.
    in the wrong order, risky or missing? Do the hours add up?
 5. Does the ready-to-use wording claim anything the owner hasn't confirmed?
 6. Does anything hint at what was meant to stay private?
+7. Has something big about the business been left out? Read its news,
+   notices and older pages.
 List the errors, most serious first. Say plainly what is fine.
 ```
 
@@ -765,6 +804,8 @@ If nobody else can check it, say so at the top of the report's "Method and limit
 **Then the plan as a whole:**
 
 - **Add up the hours** in the first 30 days: courses, forms, messages and all. Does it fit the time the owner said they have? If not, move things or say the real figure.
+- **Is the biggest news in it?** Compare the report with your notes and the first reply. Nothing big may drop out on the way.
+- **Does the plan suggest something they already do?** Check each action against "What's already working" and the site.
 - **Check the order.** If one action needs another, the first has to be finished before it starts. Does each deadline match its message? After a change, does the plan still do what it says, on a phone too?
 - **Follow each legal condition through every action.** If a name, license or number has to be sorted out first, no earlier action, advert or ready-made sentence may use it.
 - **Check the words you wrote for them.** "On site every day" is a claim. If the owner hasn't confirmed it, put the condition right beside the wording.
@@ -879,6 +920,7 @@ section{padding:16px 0 4px!important}.f,.bar,tr,figure,.a>summary{break-inside:a
 <div id="detail"></div>
 <!-- All eleven sections are here. Keep every one. Copy the chart, finding and table blocks from the first into the others -->
 <section class="ch" id="brand"><div class="w"><div class="sec"><h2>Brand and trust</h2><span class="st gap"><i>!</i>Gap</span></div><p class="lead">[Your judgment in one or two sentences]</p>
+<!-- This section needs a table: who to win, what sets them looking, what worries them, what to say -->
 <div class="chart"><div class="t">[A real comparison of three or more]</div><!-- REPEAT. The width is the share of the largest --><div class="bar"><span class="k">[Name]</span><span class="tr"><span class="b" style="width:70%"></span>[Number]</span></div><div class="n">[What the bars show, and what they don't]</div></div>
 <!-- REPEAT for each finding --><div class="f"><div><h3>[What you saw]</h3><p>[Detail]</p><details><summary>Evidence</summary><p>[Seen, Search or Told: source link, date, what was counted. How sure]</p></details></div><div class="side"><b>Why it matters</b><p>[Why]</p><b>What to do</b><p><a href="#A1">[Action]</a></p></div></div>
 </div></section>
@@ -891,7 +933,7 @@ section{padding:16px 0 4px!important}.f,.bar,tr,figure,.a>summary{break-inside:a
 <section class="ch" id="reviews"><div class="w"><div class="sec"><h2>Reviews</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
 <section class="ch" id="partners"><div class="w"><div class="sec"><h2>Referrals, partners and email</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
 <section class="ch" id="competitors"><div class="w"><div class="sec"><h2>Competitors and market</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- This section needs a table: the same checks for everyone --><!-- FINDINGS --></div></section>
-<section class="ch" id="tracking"><div class="w"><div class="sec"><h2>Tracking</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
+<section class="ch" id="tracking"><div class="w"><div class="sec"><h2>Tracking</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- This section needs a table: the numbers to watch, and today's figure --><!-- FINDINGS --></div></section>
 <section class="plan" id="plan"><div class="w"><h2>Growth plan</h2><p>[How the plan is ordered]</p>
 <!-- REPEAT for each stage --><div class="phase"><h3>First 30 days</h3>
 <!-- REPEAT for each action --><details class="a" id="A1"><summary><span class="num">1</span><span><span class="ti">[Action]</span><span class="wy">[Why]</span></span></summary><div class="body"><div class="meta"><span><b>Who</b> [Owner]</span><span><b>Effort</b> [Low]</span><span><b>Cost</b> [Free]</span></div><ol><li>[Step]</li></ol><div class="copy"><small>Words you can use</small>[Text]</div><p><b>How you'll know:</b> [Measure]</p><div class="care"><b>Before you start</b>[Condition, if any]</div></div></details></div></div></section>
@@ -970,6 +1012,7 @@ Checked December 29, 2026. These things change, so look again before relying on 
 | A US rule bans fake reviews, and paying for reviews that must be positive or negative. In force since October 21, 2024 | [FTC: questions and answers](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) |
 | Google doesn't allow asking only for positive reviews, or asking for particular content | [Google Maps review policy](https://support.google.com/contributionpolicy/answer/7400114) |
 | US investment advisers may use testimonials only if they meet set conditions, such as clear notices | [SEC: marketing rule guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/investment-adviser-marketing) |
+| Two SPF records on one domain make the check fail | [RFC 7208, sections 3.2 and 4.5](https://www.rfc-editor.org/rfc/rfc7208) |
 | Google Ad Grants gives groups that qualify $10,000 a month of search ads | [Google Ad Grants questions](https://www.google.com/grants/faq/) |
 | Claude opens pages for a person as Claude-User. ClaudeBot collects training data, and Claude-SearchBot improves search results | [Claude Help Center: crawlers](https://support.claude.com/en/articles/8896518) |
 | Claude chat and Cowork are now one Claude, rolled out in stages | [Claude Help Center](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude) |

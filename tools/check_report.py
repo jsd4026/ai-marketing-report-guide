@@ -22,7 +22,7 @@ STATES = {"working", "in motion", "open lane", "gap", "unknown", "not relevant"}
 PHASES = {"30": "First 30 days", "60": "Days 31 to 60", "90": "Days 61 to 90", "365": "Months 4 to 12"}
 SECTIONS = ("brand", "website", "seo", "local", "ai", "ads", "social", "reviews", "partners",
             "competitors", "tracking")
-NEED_TABLE = ("seo", "ai", "ads", "competitors")
+NEED_TABLE = ("brand", "seo", "ai", "ads", "competitors", "tracking")
 
 SMALL = ("zero one two three four five six seven eight nine ten eleven twelve thirteen "
          "fourteen fifteen sixteen seventeen eighteen nineteen").split()
@@ -86,7 +86,7 @@ GONE = re.compile(
     r"(?:\w+ )?(?:find|see|have|show|appear|mention|list|name|there|listed|shown|claimed|published|set up)\b(?! (?:what|how|whether|why|who|from outside))"
     r"|\bwithout (?:a|an|any)\b", re.I)
 SCORE = re.compile(r"\b\d+(?:\.\d+)?\s?(?:/|out of)\s?(?:5|10|100)\b|\d\s?(?:%|percent)|\bgrade [a-f]\b|\bpoints?\b", re.I)
-BLANK = re.compile(r"\bTODO\b|\bTBD\b|\blorem ipsum\b|\[(?!\d+\])[^\]\n]{3,}\]", re.I)
+BLANK = re.compile(r"\bTODO\b|\bTBD\b|\blorem ipsum\b|\[(?!\d+\]|[a-z0-9]+_[a-z0-9_]+[ \]])[^\]\n]{3,}\]", re.I)
 
 
 def words(item, *keys):

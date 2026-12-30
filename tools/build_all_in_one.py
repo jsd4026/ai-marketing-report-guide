@@ -39,6 +39,7 @@ SHELL = """<!doctype html>
 <div id="detail"></div>
 <!-- All eleven sections are here. Keep every one. Copy the chart, finding and table blocks from the first into the others -->
 <section class="ch" id="brand"><div class="w"><div class="sec"><h2>Brand and trust</h2><span class="st gap"><i>!</i>Gap</span></div><p class="lead">[Your judgment in one or two sentences]</p>
+<!-- This section needs a table: who to win, what sets them looking, what worries them, what to say -->
 <div class="chart"><div class="t">[A real comparison of three or more]</div><!-- REPEAT. The width is the share of the largest --><div class="bar"><span class="k">[Name]</span><span class="tr"><span class="b" style="width:70%%"></span>[Number]</span></div><div class="n">[What the bars show, and what they don't]</div></div>
 <!-- REPEAT for each finding --><div class="f"><div><h3>[What you saw]</h3><p>[Detail]</p><details><summary>Evidence</summary><p>[Seen, Search or Told: source link, date, what was counted. How sure]</p></details></div><div class="side"><b>Why it matters</b><p>[Why]</p><b>What to do</b><p><a href="#A1">[Action]</a></p></div></div>
 </div></section>
@@ -58,7 +59,7 @@ OTHERS = {"website": "Website and inquiries", "seo": "Search engines (SEO)", "lo
           "ads": "Ads", "social": "Social and video", "reviews": "Reviews", "partners": "Referrals, partners and email",
           "competitors": "Competitors and market", "tracking": "Tracking"}
 TABLES = {"seo": "each phrase, and who shows up", "ai": "each question, and who was named", "ads": "each business, and what its ads say",
-          "competitors": "the same checks for everyone"}
+          "competitors": "the same checks for everyone", "tracking": "the numbers to watch, and today's figure"}
 
 
 def others():

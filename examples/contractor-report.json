@@ -775,7 +775,42 @@
    "e": [],
    "images": [],
    "charts": [],
-   "tables": [],
+   "tables": [
+    {
+     "title": "Who to win, and what to tell them",
+     "columns": [
+      "Customer",
+      "What sets them looking",
+      "What worries them",
+      "What to say"
+     ],
+     "rows": [
+      [
+       "Homeowners who need a roof, siding, windows or doors now",
+       "A leak, storm damage or a failed inspection",
+       "Being pushed, or never seeing the person who sold it",
+       "You deal with the owner, and you get a written price"
+      ],
+      [
+       "Homeowners planning ahead",
+       "Drafts, worn siding, or a home they plan to sell",
+       "Paying too much for the wrong thing",
+       "Honest choices explained, and no rush to sign"
+      ],
+      [
+       "People sent by someone they trust",
+       "A neighbor's finished job, or a partner's word",
+       "Embarrassing the person who sent them",
+       "The same care for every home, and a call back when promised"
+      ]
+     ],
+     "us_row": null,
+     "note": "A sentence you could own: \"For homeowners who want a straight answer, Example Exteriors is the exterior company where the owner looks after your job.\" These groups are our judgment. Check them against your first customers.",
+     "e": [
+      "E71"
+     ]
+    }
+   ],
    "findings": [
     {
      "id": "F1",
@@ -2181,6 +2216,58 @@
      "note": "Your own hours only, not work on roofs or visits for estimates. They're our estimates, added up from the plan. Each stage starts when the one before is cleared, not on a fixed date: the states set the pace. At 3 hours a week, the first stage takes about 9 weeks.",
      "e": [
       "E56"
+     ]
+    },
+    {
+     "title": "The numbers to watch",
+     "columns": [
+      "Number",
+      "Where to find it",
+      "Today",
+      "How often",
+      "If it's going the wrong way"
+     ],
+     "rows": [
+      [
+       "Inquiries, and where each came from",
+       "Your notebook: ask every caller",
+       "Not known yet",
+       "Weekly",
+       "Put your time into the source that brought the last good one"
+      ],
+      [
+       "Estimates sent, and jobs won",
+       "Your notebook",
+       "Not known yet",
+       "Monthly",
+       "Ask the ones who said no what decided it"
+      ],
+      [
+       "Calls and website clicks from Google",
+       "Your Google profile, once it's live",
+       "Not set up yet",
+       "Monthly",
+       "Add photos and ask for reviews"
+      ],
+      [
+       "Google reviews",
+       "Your Google profile",
+       "None yet",
+       "Monthly",
+       "Check that every customer was asked"
+      ],
+      [
+       "Average job value",
+       "Your invoices",
+       "Not known yet",
+       "Quarterly",
+       "Look at which service earns best"
+      ]
+     ],
+     "us_row": null,
+     "note": "Once you know the average job value, you can work out how many extra jobs would pay for an ad test.",
+     "e": [
+      "E71"
      ]
     }
    ],
@@ -3898,6 +3985,15 @@
    "date": "2026-12-29",
    "counted": "Our own judgment, not measurements. The owner's hours for each action, added up",
    "showed": "First 30 days: about 27 hours, or 6 a week. The biggest item is the Rhode Island registration, about 9 hours with its class. Days 31 to 60: about 23 hours, or 5 a week, with the 8-hour lead class. Days 61 to 90: about 14 hours, or 3 a week. Months 4 to 12: about 10 hours for new steps, plus 1 or 2 most weeks. At 3 hours a week the first stage takes about 9 weeks. Suggested ad test: $20 a day for 30 days, so $600."
+  },
+  {
+   "id": "E71",
+   "kind": "Inferred",
+   "name": "Our reasoning about customers and tracking",
+   "url": "",
+   "date": "2026-12-29",
+   "counted": "Nothing counted: our judgment",
+   "showed": "Drawn from the services on the site, the messages rivals use, the growth plan, and what the owner told us"
   }
  ]
 }

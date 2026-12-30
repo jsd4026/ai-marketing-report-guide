@@ -29,6 +29,8 @@ python3 tools/build_report.py report.json report.html
 
 **Speak to one reader.** The report talks to the owner as "you", from the cover to the last line, even when a consultant asked for it. Facts the consultant gave you are *Told by the consultant*, not "told by you". Never put "you" and "he" or "she" for the same person in one report.
 
+**A lookup with no page of its own**, such as a DNS record: link to the public lookup tool you used, and put the exact name you looked up in `counted`.
+
 **If you worked a number out yourself** ("3 of 5 rivals"), make it its own source row of the kind *Inferred* that says what you counted. Don't slip it into what a page showed.
 
 **Defaults nobody confirmed** go under `agreed` with "No, we used our own guess".
@@ -42,11 +44,14 @@ There's no length limit. There is a rule: **every paragraph earns its place.** S
 ## A section
 
 1. **`intro`:** one or two sentences with your judgment. "You can be found by name, but not by anyone who needs a roof and hasn't heard of you."
-2. **Something to look at**, where it helps: a chart of a real comparison, a table, or a screenshot. `seo`, `ai`, `ads` and `competitors` must have a table of what was checked:
+2. **Something to look at**, where it helps: a chart of a real comparison, a table, or a screenshot. These sections must have a table:
+   - `brand`: **who to win.** Two to four customer groups, the best first: what sets them looking, what worries them, and what to say to them. Take it from reviews, the owner and rivals' messages, and mark your own reasoning Inferred. Include past customers or donors if there are any: they're often the easiest to win again. Then give one sentence the business could own: for whom, what, and why them
    - `seo`: each phrase, and who shows up
    - `ai`: each question asked and who was named. If nobody could ask, show the readiness checks instead
    - `ads`: each business, what it runs, and what the ads say
    - `competitors`: the same checks for everyone, this business included. Where it helps, add a second table: rivals down the side, services or customer groups across, and mark the groups nobody serves well
+   - `tracking`: **the numbers to watch.** Three to six, each with where to find it, today's figure or "Not known yet", how often to look, and what to do if it's going the wrong way. If the business has announced a goal, progress toward it comes first. Then **the year on one page:** each stage's main job, hours, money, busy dates and when it's done
+
    Pictures: two or three to a row, all the same shape. Phone pictures work best in pairs, such as "today" beside "a suggestion". Label anything you made up as a suggestion. Don't put a stock photo of a person beside the owner's name.
 3. **Findings:** what you saw, why it matters to this business, and a link to the action.
 
@@ -83,6 +88,8 @@ This is what the owner is paying for. Make each one good enough to hand to someo
 **Already behind on work?** Then the first actions are the ones that shorten the wait or set the right date, such as pausing slow items. Bring in more buyers only after that.
 
 **Fit the plan to the owner's hours.** Each stage has to fit the time they said they have. If they have a few hours a month, put the rest under months 4 to 12, and say which three actions matter if they do nothing else.
+
+**Say what an action could be worth, but only with the owner's own numbers.** If they told you an average sale and how many inquiries become customers, show the sum: "An average job is $8,000 (you told us), so one extra job a year would cover this." That's arithmetic, not a promise. Never fill in a number they didn't give. Without theirs, keep Low, Medium or High, and say which number would settle it.
 
 **Then test each action:** "Would I say this to every business?" If so, make it specific or cut it. "Post more on social media" fails. "Post the three jobs you photographed in Warren, one a week, with the street's age of house and what went wrong" passes.
 

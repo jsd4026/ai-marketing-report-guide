@@ -12,7 +12,7 @@
 
 **Which model:** use the strongest one your plan offers for the report. A faster one is fine for collecting pages.
 
-**The separate check:** in Claude Code, ask for a helper that didn't write the report. Anywhere else, open a **new chat**, attach the report and paste the checking prompt from [QUALITY.md](QUALITY.md). Don't skip this: it found mistakes that mattered in all four reports we've tested with this version.
+**The separate check:** in Claude Code, ask for a helper that didn't write the report. Anywhere else, open a **new chat**, attach the report and paste the checking prompt from [QUALITY.md](QUALITY.md). Don't skip this: it found mistakes that mattered in all five test reports we've had checked.
 
 **If Claude stops partway:** say "carry on from the last finished part". The corrected list is saved, so nothing has to be agreed again.
 

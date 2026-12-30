@@ -73,9 +73,24 @@ Ask only what you couldn't find and what would change the report. **Five at most
 | Are you leaving, or have you recently left, an employer in the same field? Is there anything you agreed not to do? | New businesses | Not known, so the plan won't suggest contacting past customers |
 | What have you tried that didn't work? | Older businesses | Not known |
 | How much time or money can go into this each month? | Nearly always | A few hours, little money |
+| **Charity:** which matters most this year: money, goods, volunteers, or people to help? | Charities, in place of the first question | Money |
+| **Charity:** where did your last ten donors or volunteers come from? What else might they support? | Charities, in place of the next two | Not known |
 | Who will read this report? | If it may be a consultant | The owner |
 
-**Their own numbers** make the report much better: a screenshot or export from website analytics, search data, their maps listing, ads or email. Offer this under "It would help to see". It isn't one of the five questions, and they can say no.
+**Their own numbers are the biggest upgrade they can give you.** A paid marketing firm would ask for them. Offer this under "It would help to see": pick the two or three that fit, and say where to click. It isn't one of the five questions, and they can say no.
+
+| Ask for | What it tells you |
+|---|---|
+| Google Search Console: Performance, last 12 months | The real searches that show the site, and which ones bring clicks |
+| Google Business Profile: Performance | Calls, direction requests and the words people searched |
+| Google Analytics: traffic by source, last 12 months | Where visitors come from, and which pages they leave |
+| Google or Meta ads: results by campaign | What each inquiry costs now |
+| Booking, till or order system: totals by month only | Busy and quiet times, the average sale |
+| Email tool: list size, and the last five sends | Whether the list is worth more work |
+| What an average customer is worth, and how many inquiries turn into sales | What each action could be worth |
+| What the last five customers said: how they found you, why they chose you, what nearly put them off | The words buyers really use |
+
+A screenshot is enough. **Totals only: no customer names, contact details, health or payment information.**
 
 ## The hand checks
 

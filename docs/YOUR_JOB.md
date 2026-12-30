@@ -14,6 +14,8 @@ A one-line answer is enough: "A right, B right, C wrong, we compete with Smith's
 
 **If it asks for screenshots of your home page, send them.** Start at the top and take one for each scroll down, on a computer and on a phone. Some AIs can't see your site without them, and will get it wrong.
 
+**Share your own numbers if you can.** A screenshot from Search Console, your Google listing or your ads makes the biggest difference of all. Totals only, no customer details.
+
 **Then do the short list of hand checks.** Some sites, such as Facebook, Yelp and Google's results, don't let AI tools in. The AI gives you ready-made links and says what to look for. Skip any you like, but these make the report much better, above all the ones about AI assistants and ads.
 
 ## 2. Do the 10-minute check (before you act on it or send it)
@@ -28,7 +30,13 @@ If one number is wrong, don't just fix that one. Paste: *"This number is wrong. 
 
 ## 3. Do the first action
 
-One finished action beats a perfect report. Come back and run it again in three to six months.
+One finished action beats a perfect report. These help you keep going. Paste them into the same chat, or a new one with the report attached:
+
+- **To get started:** *"Walk me through the first 30 days, one action at a time. Wait for me after each one."*
+- **Once a month:** *"Here are this month's figures for the numbers to watch. What's working, what should I stop, and what's next?"*
+- **To share it:** open the report, print it, and choose "Save as PDF".
+
+Run the whole report again in three to six months.
 
 ## If something looks off, paste this
 

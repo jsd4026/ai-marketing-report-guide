@@ -2,9 +2,11 @@
 
 **Give your AI a website address. Check what it learned. Get a professional marketing report and a 12-month growth plan, with facts you can trust.**
 
-**Built and tested with Claude.** Best in Claude Code. It should also work in ChatGPT, Grok and other AIs that can read web pages, but we haven't tested those. [What to expect from each](docs/TOOLS.md). Version **0.10.1**: a draft.
+**Built and tested with Claude.** Best in Claude Code. It should also work in ChatGPT, Grok and other AIs that can read web pages, but we haven't tested those. [What to expect from each](docs/TOOLS.md). Version **0.10.2**: a draft.
 
 ---
+
+**In a hurry? [Go straight to the prompt](#how-to-use-it-3-steps).**
 
 ## Why you should care
 
@@ -30,7 +32,7 @@ You know your business. You'd catch mistakes like these quickly, **if the AI had
 
 ```text
 Create a marketing report for my business using the AI Marketing Report Guide:
-https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.10.1
+https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.10.2
 Use only that official address, or the ALL_IN_ONE.md file if I've attached it. Start with
 AGENTS.md and follow it. Get the exact text, not a web summary. If you can't, tell me.
 First research my business. Then show me what you believe and what you couldn't find out,
@@ -55,6 +57,8 @@ A designed web page you can click through, print or send, with:
 5. **A growth plan** for 30, 60 and 90 days and the rest of the year. Each action has steps, an owner, a cost level, words you can use and a way to tell it worked.
 6. **Open questions,** and exactly how to answer each one.
 7. **The evidence** behind every fact, one click away.
+
+**Want it closer to what a paid firm would do?** Share a few of your own numbers when it asks, such as your Google search and listing figures. A firm would ask for the same. Remove customer details first.
 
 It uses free tools only. It won't promise results, invent your traffic or guess what a competitor spends.
 

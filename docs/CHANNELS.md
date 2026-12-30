@@ -121,7 +121,7 @@ Never guess what anyone spends. Do say what the ads say: it shows which messages
 | Partners | Businesses that serve the same customer first | Ask, your search tool |
 | Makers' and suppliers' lists | "Find a contractor" or "where to buy" lists. **A credential check and a free source of leads.** Who's on it nearby, and what does it take to join? For roofing and exteriors: GAF, Owens Corning, CertainTeed, James Hardie, Andersen | The maker's own site |
 | Email and text list | A way to join, a welcome, follow-up on quotes, news to past customers | The site, ask |
-| Email that arrives | SPF, DKIM and DMARC records. DKIM can't be listed from outside. Try the usual names (`google._domainkey`, `selector1._domainkey`); finding none is a question for whoever runs the email, not proof | DNS lookup |
+| Email that arrives | SPF, DKIM and DMARC records. **Count the SPF records: two make that check fail** ([RFC 7208](https://www.rfc-editor.org/rfc/rfc7208)). It's common, and a quick fix. DKIM can still carry the mail, so don't call it an emergency. DKIM can't be listed from outside. Try the usual names (`google._domainkey`, `selector1._domainkey`); finding none is a question for whoever runs the email, not proof | DNS lookup |
 | Press | Local news, trade magazines and podcasts that cover this field. Have they covered this business or a rival, and why? Which awards or "best of" lists are open to enter? | Your search tool |
 | Community, events, print | Sponsoring, talks, signs, vans, mail | Ask, your search tool |
 

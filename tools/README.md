@@ -12,7 +12,7 @@ For AI agents that can run code. Python 3.8 or later, nothing to install.
 
 - A number that isn't in the source its finding points to, even if it's somewhere else in the notes.
 - "Not found" with no word on how you looked and how sure you are. For a business under a year old, also with no word on whether that's normal.
-- A missing section with no reason, or SEO, AI search, ads or competitors without a table.
+- A missing section with no reason, or brand, SEO, AI search, ads, competitors or tracking without a table.
 - An Unknown channel without its own open question.
 - A mark, grade or percentage in the scorecard.
 - An action without steps, an owner, a cost or a measure; a finding that leads nowhere; an empty stage in the plan.

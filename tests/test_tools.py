@@ -95,7 +95,8 @@ class Checker(unittest.TestCase):
 
     def test_sections(self):
         self.refuses(lambda d: d["sections"].pop(5), "section 'ads' must be there once")
-        self.refuses(lambda d: d["sections"][5].pop("tables"), "needs a table")
+        for n in (0, 5, 10):
+            self.refuses(lambda d: d["sections"][n].pop("tables"), "needs a table")
         self.refuses(lambda d: d["sections"][5].update(skipped="n/a"), "say why it was left out")
 
     def test_actions(self):
@@ -126,6 +127,9 @@ class Checker(unittest.TestCase):
 
     def test_blanks_and_missing_parts(self):
         self.refuses(lambda d: d["summary"].update(headline="[Say it here]"), "a blank was left in")
+        quoted = fresh()
+        quoted["summary"]["headline"] = "The page shows its raw code, [give_form]."
+        self.assertEqual(problems(quoted), [])
         self.refuses(lambda d: d.pop("channels"), "missing part: channels")
         self.refuses(lambda d: d.update(sections="none"), "wrong shape")
         self.assertTrue(problems([]))

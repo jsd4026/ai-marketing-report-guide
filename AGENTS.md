@@ -33,7 +33,7 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REGULATED.md` (only if question 5 there sends you to it), `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
 
 - **Can run commands:** clone the tag into a temporary folder outside the project.
-- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.1/<path>`.
+- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.2/<path>`.
 - **Can do neither, or only get summaries:** ask the person to attach `ALL_IN_ONE.md`. It holds everything.
 
 **Is this the newest version?** Look at the top of [CHANGELOG.md on the main page](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/main/CHANGELOG.md). If it names a newer one, tell the person once and ask which to use. If you can't open it, carry on.
@@ -50,7 +50,7 @@ Before going further, confirm that the site, the name and any listing you found 
 
 ## Step 2. Research, briefly
 
-The goal is a good first reply, not the report. Aim for about 20 useful pages, and stop at about 45 searches and page visits together (robots checks don't count). The full research comes in step 4:
+The goal is a good first reply, not the report. Aim for about 20 useful pages, and stop at about 45 searches and page visits together (robots checks don't count, and neither do public accounts or filings). The full research comes in step 4:
 
 - **The home page as a customer sees it:** if you can view pages, look at it at phone size before anything else, and read the words inside its pictures. Our own test missed four old phone numbers painted on a van until it did this.
 - **The site:** home, main product or service pages, about, contact, pricing or shipping, a few recent posts, the footer, and robots.txt.
@@ -89,12 +89,14 @@ Work through **every row** of [docs/CHANNELS.md](docs/CHANNELS.md) that fits. Us
 
 - **Save each fact as a source row as you go:** what, where, when, what was counted, what it showed.
 - **Keep what you captured.** Save the text or picture of each page you rely on in a folder beside the report, with the date in the name. Pages change, and this is how the owner can still prove a number months later. Leave out private details.
-- **Take pictures of the home page,** on a phone and a computer, and of anything the report describes. Save them beside the report. Don't use a picture that shows a private person's details.
+- **Take pictures of the home page,** on a phone and a computer, and of anything the report describes. Save them beside the report. Don't use a picture that shows a private person's details or a client's, patient's or child's story, even one the business published: blur it.
 - **Keep two lists:** sources that refused, and things you doubt.
-- If the person gave you their own data, use it. It beats any outside estimate.
+- **If the person gave you their own data, use it first.** It beats any outside estimate. Mark it *Told*, with the dates it covers, and look for what it changes: the searches that already work, the pages people leave, the ads that cost too much.
 - If you can use helpers, split the work by section, and have each one hand back source rows, not prose.
 
-**Before you write, check your coverage.** Is there a real answer, an honest Unknown or a reason for every channel? Search, AI search and ads are the ones most often skipped.
+**Before you write, read back through everything you saved,** the first reply included, and list the ten facts that matter most to this business. A closure, a move, a new owner, a big change in money or staff comes first. Each one has to be in the report, or on your list of doubts with the reason. In one of our tests the AI found that a site had closed, told the owner in its first reply, and then left it out of the report.
+
+**Then check your coverage.** Is there a real answer, an honest Unknown or a reason for every channel? Search, AI search and ads are the ones most often skipped.
 
 ## Step 5. Write the report
 
@@ -108,7 +110,7 @@ Follow [docs/QUALITY.md](docs/QUALITY.md). Run `tools/check_report.py` and fix w
 
 ## Step 7. Hand it over
 
-Give the person the web page, then three things in a few lines: what you're least sure of, what you couldn't check, and the three numbers they should check themselves. Tell them privately about anything sensitive that you left out. Don't publish it or send it to anyone.
+Give the person the web page, then three things in a few lines: what you're least sure of, what you couldn't check, and the three numbers they should check themselves. Offer to walk them through the first 30 days, one action at a time. Tell them how to make a PDF: open the page and print it to PDF. Tell them privately about anything sensitive that you left out. Don't publish it or send it to anyone.
 
 ## Which AI model to use
 

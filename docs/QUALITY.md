@@ -34,6 +34,8 @@ Check this marketing report. You didn't write it, so don't trust it.
    in the wrong order, risky or missing? Do the hours add up?
 5. Does the ready-to-use wording claim anything the owner hasn't confirmed?
 6. Does anything hint at what was meant to stay private?
+7. Has something big about the business been left out? Read its news,
+   notices and older pages.
 List the errors, most serious first. Say plainly what is fine.
 ```
 
@@ -44,6 +46,8 @@ If nobody else can check it, say so at the top of the report's "Method and limit
 **Then the plan as a whole:**
 
 - **Add up the hours** in the first 30 days: courses, forms, messages and all. Does it fit the time the owner said they have? If not, move things or say the real figure.
+- **Is the biggest news in it?** Compare the report with your notes and the first reply. Nothing big may drop out on the way.
+- **Does the plan suggest something they already do?** Check each action against "What's already working" and the site.
 - **Check the order.** If one action needs another, the first has to be finished before it starts. Does each deadline match its message? After a change, does the plan still do what it says, on a phone too?
 - **Follow each legal condition through every action.** If a name, license or number has to be sorted out first, no earlier action, advert or ready-made sentence may use it.
 - **Check the words you wrote for them.** "On site every day" is a claim. If the owner hasn't confirmed it, put the condition right beside the wording.

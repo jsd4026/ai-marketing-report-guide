@@ -78,6 +78,7 @@ Never multiply two estimates together.
 - **A picture that changes.** Many home pages rotate their first picture. Look at every slide before you say what the first screen shows or leaves out. We once judged a shop on slide three. Slide two said exactly what we called missing.
 - **Small print nobody reads.** Open every product or service page and each policy page once, and look for dates that have passed, blanks never filled in ("within a certain amount of days"), and a title, price and description that disagree. We missed all three in one shop, and they mattered more than most of what we'd found.
 - **Naming the cause of a fault.** Say what you saw. Only say what causes it if you tested that.
+- **Trusting a printed total.** Add up any table of figures you rely on. Totals in published documents can be wrong too.
 - **One price isn't a comparison.** Compare at least three like-for-like items before you say a business is cheap or expensive.
 - **A menu link that jumps down the page** isn't a broken link. Open it before you say so.
 
