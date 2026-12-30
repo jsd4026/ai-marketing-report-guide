@@ -1,6 +1,6 @@
 # Runbook: [business]
 
-Guide version: 0.17.0
+Guide version: 0.17.1
 
 **AI, if you can run code:** `tools/next.py` keeps this table. Don't edit it yourself. Write only under the headings below it.
 

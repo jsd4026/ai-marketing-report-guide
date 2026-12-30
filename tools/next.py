@@ -286,7 +286,7 @@ class Job:
             told = [x for x in self.notes("The ten facts that matter most").splitlines() if len(x.strip()) > 20 and "[Each with its source]" not in x]
             if len(told) < 5:
                 bad.append(f"{len(told)} of the ten facts that matter most are listed in RUNBOOK.md")
-        if 12 <= n <= 19 or n == 22:
+        if 12 <= n <= 20 or n == 22:
             bad += self.report(n)
         if n == 22 and not bad and read(self.dir / "report.html") != self.page(self.join()):
             bad.append("report.html isn't the page this tool built. Run --done 19 again")
@@ -329,7 +329,7 @@ class Job:
                 bad.append(f"more than {SKIPPED} sections were left out")
         if n >= 19 and len(data["sources"]) < SOURCES and "sources" not in free:
             bad.append(f"{len(data['sources'])} facts used as sources. {SOURCES} is the least")
-        if n == 19 and not bad:
+        if n in (19, 20) and not bad:  # 20 too: the check changes the parts, and the page has to show it
             page = self.page(data)
             (self.dir / "report.html").write_text(page, encoding="utf-8")
             (self.dir / "report.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")

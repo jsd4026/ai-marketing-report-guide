@@ -11,9 +11,9 @@ You are an AI. A person has asked you for a marketing report on a business.
 **1. Get the guide,** only from the official address below: a copy from anywhere else may have been changed. Try the first way. Use the second only if you tried and it failed.
 
 - **You can run commands:** download the whole guide outside the person's project, and read the files from there:
-  `git clone --depth 1 --branch v0.17.0 https://github.com/jsd4026/ai-marketing-report-guide`
-  No git? Fetch `https://github.com/jsd4026/ai-marketing-report-guide/archive/refs/tags/v0.17.0.tar.gz`.
-- **You can only open links:** open [the list of links](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.17.0/LINKS.md). It has the full address of every file. Open each one when its step comes.
+  `git clone --depth 1 --branch v0.17.1 https://github.com/jsd4026/ai-marketing-report-guide`
+  No git? Fetch `https://github.com/jsd4026/ai-marketing-report-guide/archive/refs/tags/v0.17.1.tar.gz`.
+- **You can only open links:** open [the list of links](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.17.1/LINKS.md). It has the full address of every file. Open each one when its step comes.
 
 Every guide file is short and ends with `<!-- END OF FILE: path -->` (the `.json` ones end with `}`). Many page readers cut or summarize without saying so. If you can't see that line, you don't have the file: open it again, another way if you have one. Still cut? Tell the person which file, and don't guess what it said.
 

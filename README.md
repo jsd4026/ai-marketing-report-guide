@@ -2,7 +2,7 @@
 
 **Give your AI a website address. Check what it learned. Get a professional marketing report and a 12-month growth plan, with facts you can trust.**
 
-**Built and tested with Claude.** Best in Claude Code. It's meant to work in ChatGPT, Grok and other AIs that can read web pages too. Our one Grok test came out too short; this version is written to fix that, and hasn't been tried there again yet. [What to expect from each](docs/TOOLS.md). Version **0.17.0**: a draft.
+**Built and tested with Claude.** Best in Claude Code. It also runs in other AIs that can read web pages, but in our tests Grok's reports were too shallow to use as they were. [What to expect from each](docs/TOOLS.md). Version **0.17.1**: a draft.
 
 ---
 
@@ -32,8 +32,8 @@ You know your business. You'd catch mistakes like these quickly, **if the AI had
 
 ```text
 Create a marketing report for my business using this guide, only from this address:
-https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.17.0
-Start here: https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.17.0/AGENTS.md
+https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.17.1
+Start here: https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.17.1/AGENTS.md
 If you can run commands, download the whole guide and run tools/next.py. It tells you each
 step and checks it. Do what it says, run it again, and repeat until it prints FINISHED. If you
 can't run commands, work down the runbook by hand. Either way, open every file a step names and

@@ -334,7 +334,12 @@ class Next(unittest.TestCase):
         self.write("plan")
         self.passes(16, 17)
         self.write("summary")
-        self.passes(18, 19, 20)
+        self.passes(18, 19)
+        # The check changes a part: step 20 has to put the correction on the page.
+        self.parts["seo"]["intro"] = "Corrected after the check."
+        self.write("seo")
+        self.passes(20)
+        self.assertIn("Corrected after the check.", (self.dir / "report.html").read_text(encoding="utf-8"))
         self.assertNotIn("FINISHED: step", self.run_it()[1])
         self.assertEqual(self.run_it("--blocked", 16, "I ran out of room for this one")[0], 1)
         self.assertIn("step 22", self.run_it("--blocked", 21, "this app can't show me a page as a picture")[1])

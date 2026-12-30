@@ -48,7 +48,7 @@ details, and health or payment information first. Never send a password.]
 Reply with corrections, such as "A right, B right, C wrong: we also do commercial work".
 Then I'll do the rest and give you the finished report.
 
-PAUSED at step 5 of 23. Next: your corrections. (AI Marketing Report Guide 0.17.0)
+PAUSED at step 5 of 23. Next: your corrections. (AI Marketing Report Guide 0.17.1)
 ```
 
 ## How to fill it in
@@ -81,4 +81,4 @@ PAUSED at step 5 of 23. Next: your corrections. (AI Marketing Report Guide 0.17.
 
 Their corrections beat anything you read. If a correction disagrees with a public source, use the correction, and tell them the public source is wrong: that's a finding.
 
-<!-- END OF FILE: docs/FIRST_REPLY.md. Code: ea95 -->
+<!-- END OF FILE: docs/FIRST_REPLY.md. Code: 47ae -->

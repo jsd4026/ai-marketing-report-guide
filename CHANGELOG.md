@@ -1,5 +1,10 @@
 # Changes
 
+## 0.17.1 (December 30, 2026)
+
+- **The page is rebuilt after the check.** Step 20 accepted corrections but left the old page in place until someone noticed. It now builds the page again.
+- The front page says how Grok's reports compared in our tests.
+
 ## 0.17.0 (December 30, 2026)
 
 - **Padding is refused.** In a test, an AI met the length check by adding the same ten words to 48 steps. The tool now refuses filler, repeated findings, the same text to paste twice, and the template's own wording left in place.
