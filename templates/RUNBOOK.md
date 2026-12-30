@@ -1,0 +1,56 @@
+# Runbook: [business]
+
+**AI:** copy this, and keep it up to date. Read it at the start of every turn. Take the first line that isn't DONE, open the files it names, and work until its test passes. Mark it DONE only with the proof beside it. If a line can't be done, write BLOCKED and why: never leave it out, and never mark it DONE.
+
+**No files?** Keep it in the chat. End each turn with the lines you changed, the facts you saved, and the next line.
+
+I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictures [ ] · get a separate checker [ ]
+
+| # | Do | Open first (in docs/) | Done means | Status and proof |
+|---|---|---|---|---|
+| 1 | Try the tools, start this file | | The line above is filled in | |
+| 2 | Right business, first research | RESEARCH_1, ROBOTS, BUSINESS_MIXES | Site, name and listing match. About 20 pages noted, each with date and source | |
+| 3 | Plan the first reply | FIRST_REPLY, QUESTIONS | Up to ten beliefs, the unknowns, five questions at most, hand checks with links. No search tool? The hand checks ask the person to try three buyer phrases | |
+| 4 | Send the first reply | | It has no findings and no advice | |
+| 5 | **STOP. Wait for corrections** | | The person has answered. Their words are saved below | |
+| 6 | Rules and business type | BUSINESS_TYPES_1, BUSINESS_TYPES_2 | Seven answers written. Rules opened at the official page | |
+| 7 | Look deeper: brand, website | RESEARCH_2, CHANNELS_1, CHECKS_1, TRAPS, NOT_FOUND | Every channel row there has a status, and a source or the reason there's none | |
+| 8 | Search, local, AI search, ads | CHANNELS_2, CHECKS_2 | The same. 8 to 12 buyer phrases tried. No search tool? Use what the person found, or mark it Unknown | |
+| 9 | Social, reviews, partners, tracking | CHANNELS_3 | The same | |
+| 10 | Competitors | CHANNELS_3 | Three to six, the same checks for each, with sources | |
+| 11 | The ten facts that matter most | RESEARCH_2 | Listed below, from all the notes | |
+| 12 | Start the report | REPORT, SECTIONS | The report file exists, with its sources | |
+| 13 | Sections: brand, website, seo | SECTIONS | Each has a judgment, findings with sources, and a table where SECTIONS asks for one | |
+| 14 | Sections: local, ai, ads, social | SECTIONS | The same | |
+| 15 | Sections: reviews, partners, competitors, tracking | SECTIONS | The same | |
+| 16 | Growth plan. As much care as all the findings: it's what the owner pays for | ACTIONS | Every action has why, owner, effort, cost, steps and a measure. All four stages filled | |
+| 17 | Scorecard, channel map, what works, open questions | REPORT | One open question for each Unknown | |
+| 18 | Summary, last | REPORT | The first action fixes real trouble, or brings what the owner wants most | |
+| 19 | Build the web page | REPORT | The file opens. If you can run code, the checker passes | |
+| 20 | Check it | QUALITY | Someone who didn't write it checked it, or the report says nobody did. Mistakes fixed, page built again, checker passes again | |
+| 21 | Look at the page | QUALITY | Seen at phone and computer width, every menu link clicked | |
+| 22 | Count what's there | | The table below is filled in from the finished file | |
+| 23 | Hand it over | HANDOVER | The person has the file | |
+
+## What the person told me
+[Their corrections, answers and goals, in their words]
+
+## The ten facts that matter most
+[Each with its source]
+
+## Count, from the finished file
+| Part | Needed | Found |
+|---|---|---|
+| Channel map | The 52 rows, less those left out with a reason | |
+| Sections | 11, each with findings or a reason | |
+| Tables | Who to win, phrases, AI questions, ads, competitors, numbers to watch, the year on one page | |
+| Competitors | 3 to 6 | |
+| Actions | All complete, out of | |
+| First action | Fixes real trouble, or brings what the owner wants most | |
+| Checked by | Someone who didn't write it, or the report says nobody did | |
+| Unknown channels, open questions | One each | |
+| Sources | Each with link, date and what was counted | |
+
+If a line falls short, go back to its step (channels 7 to 10, sections and tables 12 to 15, actions 16, questions 17, summary 18). If it can't be fixed, say why. Show this table to the person when you hand over.
+
+<!-- END OF FILE: templates/RUNBOOK.md -->

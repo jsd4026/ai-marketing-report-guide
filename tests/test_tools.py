@@ -1,13 +1,13 @@
 import datetime
 import json
 import pathlib
+import re
 import sys
 import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from sample import fresh  # noqa: E402  (also puts tools/ on the path)
-import build_all_in_one  # noqa: E402
 import build_report  # noqa: E402
 import check_report  # noqa: E402
 import robots_check  # noqa: E402
@@ -212,14 +212,58 @@ class Guide(unittest.TestCase):
             self.assertEqual(out.read_text(encoding="utf-8"), (folder / "contractor-report.html").read_text(encoding="utf-8"))
 
     def test_fill_in_page_has_every_section(self):
-        page = build_all_in_one.shell()
-        for key in ("brand", *build_all_in_one.OTHERS):
-            self.assertEqual(page.count(f'<section class="ch" id="{key}">'), 1, key)
+        page = (ROOT / "templates/page_shell.html").read_text(encoding="utf-8")
+        for key in check_report.SECTIONS:
+            self.assertEqual(page.count(f'<section id="{key}">'), 1, key)
             self.assertIn(f'href="#{key}"', page)
-        self.assertNotIn("[[", page)
 
-    def test_all_in_one_is_current(self):
-        self.assertEqual((ROOT / "ALL_IN_ONE.md").read_text(encoding="utf-8"), build_all_in_one.build())
+
+class Guide(unittest.TestCase):
+    """What an AI reads has to survive a page reader that cuts long files."""
+
+    FILES = [ROOT / "AGENTS.md", ROOT / "LINKS.md", ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md")), *sorted((ROOT / "templates").iterdir()),
+             *sorted((ROOT / "examples").glob("*.md"))]
+
+    def test_every_file_is_short_and_has_its_end_line(self):
+        for path in self.FILES:
+            text = path.read_text(encoding="utf-8")
+            name = path.relative_to(ROOT).as_posix()
+            self.assertLessEqual(len(text.encode("utf-8")), 6000, name)
+            if path.suffix != ".json":
+                self.assertTrue(text.rstrip().endswith(f"<!-- END OF FILE: {name} -->"), name)
+
+    def test_links_between_files_work(self):
+        for path in self.FILES:
+            for link in re.findall(r"\]\((?!https?:|#)([^)#\s]+)", path.read_text(encoding="utf-8")):
+                self.assertTrue((path.parent / link).exists(), f"{path.name}: {link}")
+
+    def test_runbook_names_real_files_and_misses_none(self):
+        book = (ROOT / "templates/RUNBOOK.md").read_text(encoding="utf-8")
+        rows = [r.split("|") for r in re.findall(r"^\| \d+ \|.*$", book, re.M)]
+        named = {n.strip() for r in rows for n in r[3].split(",") if n.strip()}
+        for name in named:
+            self.assertTrue((ROOT / "docs" / f"{name}.md").exists(), name)
+        elsewhere = {"REGULATED", "CHARITIES", "SOURCES", "TOOLS", "YOUR_JOB"}
+        self.assertEqual({p.stem for p in (ROOT / "docs").glob("*.md")} - named, elsewhere)
+
+    def test_list_of_links_is_complete(self):
+        listed = set(re.findall(r"/v[\d.]+/(\S+)", (ROOT / "LINKS.md").read_text(encoding="utf-8")))
+        real = {p.relative_to(ROOT).as_posix() for f in ("docs", "templates") for p in (ROOT / f).iterdir()}
+        self.assertEqual(real - listed, {"docs/TOOLS.md", "docs/YOUR_JOB.md"})
+        self.assertEqual(listed - real, set())
+
+    def test_channel_count_is_right(self):
+        rows = 0
+        for n in (1, 2, 3):
+            part = (ROOT / f"docs/CHANNELS_{n}.md").read_text(encoding="utf-8").split("\n### ", 1)[1]
+            rows += sum(1 for r in part.splitlines() if r.startswith("| ") and not r.startswith("| Channel"))
+        self.assertIn(f"The {rows} rows", (ROOT / "templates/RUNBOOK.md").read_text(encoding="utf-8"))
+
+    def test_one_version_everywhere(self):
+        version = re.search(r'version: "(.+)"', (ROOT / "CITATION.cff").read_text(encoding="utf-8")).group(1)
+        for name in ("README.md", "AGENTS.md", "LINKS.md"):
+            found = set(re.findall(r"v(\d+\.\d+\.\d+)", (ROOT / name).read_text(encoding="utf-8")))
+            self.assertEqual(found, {version}, name)
 
 
 if __name__ == "__main__":

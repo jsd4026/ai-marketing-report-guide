@@ -1,0 +1,32 @@
+# Every file's full address
+
+For an AI that opens links one at a time. They're in the order the runbook needs them. Start with the runbook. REGULATED and CHARITIES are only for businesses they fit. `page_shell.html` is for AIs that can't run code, `report.json` for those that can.
+
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/templates/RUNBOOK.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/RESEARCH_1.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/ROBOTS.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/BUSINESS_MIXES.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/FIRST_REPLY.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/QUESTIONS.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/BUSINESS_TYPES_1.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/BUSINESS_TYPES_2.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/REGULATED.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/CHARITIES.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/RESEARCH_2.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/CHANNELS_1.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/CHECKS_1.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/TRAPS.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/NOT_FOUND.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/CHANNELS_2.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/CHECKS_2.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/CHANNELS_3.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/REPORT.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/SECTIONS.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/ACTIONS.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/QUALITY.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/HANDOVER.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/docs/SOURCES.md
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/templates/page_shell.html
+- https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.11.0/templates/report.json
+
+<!-- END OF FILE: LINKS.md -->

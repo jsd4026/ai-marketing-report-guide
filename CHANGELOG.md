@@ -1,5 +1,16 @@
 # Changes
 
+## 0.11.0 (December 30, 2026)
+
+Everything is now in the prompt and on GitHub. Nobody has to attach a file.
+
+- **The AI sets up a runbook** and works through it, one line at a time. Each line names the files to open and what "done" means. It ends with a count of what's in the finished report.
+- **Every guide file is under 6,000 characters.** In our Grok test the page reader cut four longer files at about 7,000 to 7,700 without saying so, and the AI worked from what was left. A test now refuses a longer file.
+- AIs that can run commands download the whole guide first. Others open each file when its step comes.
+- [LINKS.md](LINKS.md) gives the full address of every file, for AIs that can only open a link they've been shown.
+- The long pages were split, not cut: the checks, channels and rules are the same.
+- `ALL_IN_ONE.md` is gone. The fill-in page for AIs that can't run code is now a short, simpler one.
+
 ## 0.10.3 (draft)
 
 From a test in Grok, which could make files and run code but handed over a short summary in the chat.

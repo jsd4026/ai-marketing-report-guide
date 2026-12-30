@@ -10,6 +10,6 @@
 | **Any health provider or product** | Health claims need proper scientific proof ([FTC](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance)). HIPAA has its own rules on using patient details for marketing and on website tracking tools: a person has to open the current guidance at hhs.gov, because it refused our tools. Don't suggest ad or analytics tracking on patient pages until their compliance adviser has answered |
 | **Charities** | Many states require a charity to register before it asks their residents for money: check each state it raises money in ([IRS overview](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-solicitation-state-requirements)). A donor needs a written receipt with set contents for a gift of $250 or more ([IRS](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contributions-written-acknowledgments)). Most file a yearly return that the public can read, and lose their tax-exempt status after three missed years ([IRS](https://www.irs.gov/charities-non-profits/annual-filing-and-forms)). Don't write receipt or tax-deduction wording: name who should |
 
-**Not on this list?** That doesn't mean there are no rules. Go back to question 5 in [BUSINESS_TYPES.md](BUSINESS_TYPES.md).
+**Not on this list?** That doesn't mean there are no rules. Go back to question 5 in [BUSINESS_TYPES_2.md](BUSINESS_TYPES_2.md).
 
 <!-- END OF FILE: docs/REGULATED.md -->
