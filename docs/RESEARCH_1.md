@@ -17,7 +17,7 @@ The goal is a good first reply, not the report. Aim for about 20 useful pages, a
 
 Many review, social and search sites refuse automated visits. **Collect everything a person has to look at, and ask for it all at once in the first reply,** so you only trouble them once. You may quote what a search result says about a page you couldn't open, marked *Search*, and never above Low.
 
-Write down each fact as you go: what, where, when, how you know. 
+Write down each fact before you open the next page: a number (F1, F2), what it showed, link, date, how you know. Use `findings/02-first-look.md`, or the chat if you can't make files. 
 
 **Go straight to the first reply and put it at the top** if any of these is true, because it changes the whole report:
 

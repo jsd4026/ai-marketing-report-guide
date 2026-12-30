@@ -1,5 +1,7 @@
 # How to write a section
 
+**First open the findings files for this section.** Use only what's in them. Need something that isn't there? Go and look, add the row, then write.
+
 1. **`intro`:** one or two sentences with your judgment. "You can be found by name, but not by anyone who needs a roof and hasn't heard of you."
 2. **Something to look at**, where it helps: a chart of a real comparison, a table, or a screenshot. These sections must have a table:
    - `brand`: **who to win.** Two to four customer groups, the best first: what sets them looking, what worries them, and what to say to them. Take it from reviews, the owner and rivals' messages, and mark your own reasoning Inferred. Include past customers or donors if there are any: they're often the easiest to win again. Then give one sentence the business could own: for whom, what, and why them

@@ -1,10 +1,12 @@
 # Runbook: [business]
 
-Guide version: 0.11.1
+Guide version: 0.12.0
 
-**AI:** copy this, and keep it up to date. Read it at the start of every turn, and start your reply with where things stand: "Step 7 of 23". Take the first line that isn't DONE, open the files it names, and work until its test passes. Mark it DONE only with the proof beside it. If a line can't be done, write BLOCKED and why: never leave it out, swap it for something else, or mark it DONE.
+**AI:** copy this, and keep it up to date. Read it at the start of every turn. When you do write to the person, say where things stand: "Step 7 of 23". Take the first line that isn't DONE, open the files it names, and work until its test passes. Then start the next line in the same reply. Mark it DONE only with the proof beside it. If a line can't be done, write BLOCKED and why: never leave it out, swap it for something else, or mark it DONE.
 
-**No files?** Keep it in the chat. End each turn with the lines you changed, the facts you saved, and the next line.
+Facts go in `findings/`, one file for each line, saved before you open the next page.
+
+**No files?** Then do lines 6 to 23 in as few replies as you can. End each with the lines you changed, the facts you found, and the next line.
 
 I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictures [ ] · get a separate checker [ ]
 
@@ -16,7 +18,7 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | 4 | Send the first reply | | It has no findings and no advice, and ends with the version line | |
 | 5 | **STOP. Wait for corrections** | | The person has answered. Their words are saved below | |
 | 6 | Rules and business type | BUSINESS_TYPES_1, BUSINESS_TYPES_2 | Seven answers written. Rules opened at the official page | |
-| 7 | Look deeper: brand, website | RESEARCH_2, CHANNELS_1, CHECKS_1, TRAPS, NOT_FOUND | Every channel row there has a status, and a source or the reason there's none | |
+| 7 | Look deeper: brand, website | RESEARCH_2, CHANNELS_1, CHECKS_1, TRAPS, NOT_FOUND | Every channel row there has a status, and F rows or the reason there are none | |
 | 8 | Search, local, AI search, ads | CHANNELS_2, CHECKS_2 | The same. 8 to 12 buyer phrases tried. No search tool? Use what the person found, or mark it Unknown | |
 | 9 | Social, reviews, partners, tracking | CHANNELS_3 | The same | |
 | 10 | Competitors | CHANNELS_3 | Three to six, the same checks for each, with sources | |
@@ -29,7 +31,7 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | 17 | Scorecard, channel map, what works, open questions | REPORT | One open question for each Unknown | |
 | 18 | Summary, last | REPORT | The first action fixes real trouble, or brings what the owner wants most | |
 | 19 | Build the web page | REPORT | The file opens. If you can run code, the checker passes | |
-| 20 | Check it | QUALITY, REVIEW | Someone who didn't write it checked it, or the report says nobody did. Mistakes fixed, page built again, checker passes again | |
+| 20 | Check it | QUALITY, REVIEW | Someone who didn't write it checked it. No helper? Don't stop: check it yourself, say so in the report, and hand over the brief at the end. Mistakes fixed, page built again, checker passes again | |
 | 21 | Look at the page | QUALITY | Seen at phone and computer width, every menu link clicked | |
 | 22 | Count what's there | | The table below is filled in from the finished file | |
 | 23 | Hand it over | HANDOVER | The person has the file | |
@@ -56,6 +58,7 @@ I can: run commands [yes/no, tried how] · make files [ ] · see pages as pictur
 | Checked by | Someone who didn't write it, or the report says nobody did | |
 | Unknown channels, open questions | One each | |
 | Sources | Each with link, date and what was counted | |
+| Findings | F rows saved, F rows used, and why the rest weren't. Count with code if you can | |
 
 If a line falls short, go back to its step (channels 7 to 10, sections and tables 12 to 15, actions 16, questions 17, summary 18). If it can't be fixed, say why. Show this table to the person when you hand over.
 

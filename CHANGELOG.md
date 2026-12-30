@@ -1,5 +1,11 @@
 # Changes
 
+## 0.12.0 (December 30, 2026)
+
+- **One stop, then it works alone.** After your corrections the AI goes through the rest of the runbook without asking for "continue". It stops early only at a real limit.
+- **Findings files:** each fact is saved, with a number and its link, before the next page is opened. The report is written from those files, not from memory, and the last count shows how many were used.
+- With no second checker to hand, the AI no longer stops to ask for one. It checks its own work, says so, and gives you the brief at the end.
+
 ## 0.11.1 (December 30, 2026)
 
 - **Try to prove every gap wrong** before it goes in the report: a new runbook step, with how to do it in [NOT_FOUND.md](docs/NOT_FOUND.md). A test report made without this guide called three things missing that were there.

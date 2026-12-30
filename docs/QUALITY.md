@@ -17,7 +17,7 @@ The tool never goes online, so open the links yourself. **Passing doesn't mean t
 
 ## 2. What needs judgment
 
-**Somebody who didn't write it has to check it.** Use a separate helper if you have one. If not, give the person that brief to paste into a new chat or another AI, with the report attached. In our own full test the writer checked everything and passed it. A fresh reader then found that a legal rule had been half read, that a form "problem" wasn't one while a worse one was missed, and that the plan's hours didn't add up.
+**Somebody who didn't write it has to check it.** Use a separate helper if you have one. If not, do the steps below yourself and don't stop to ask: the person gets that brief when you hand over, to paste into a new chat or another AI. In our own full test the writer checked everything and passed it. A fresh reader then found that a legal rule had been half read, that a form "problem" wasn't one while a worse one was missed, and that the plan's hours didn't add up.
 
 The paste-ready brief is in [REVIEW.md](REVIEW.md).
 
