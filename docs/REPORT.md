@@ -33,6 +33,8 @@ python3 tools/build_report.py report.json report.html
 
 **Defaults nobody confirmed** go under `agreed` with "No, we used our own guess".
 
+**If only the owner told you something important,** say so in the same sentence every time it appears, the summary included: "you told us".
+
 **General claims need a source too**, not only numbers. "Most buyers check three quotes" is a claim. Find a source, say it's your judgment, or cut it.
 
 There's no length limit. There is a rule: **every paragraph earns its place.** Say a thing once, in the part where it belongs, and link to it. Detail goes behind the evidence click.
@@ -44,9 +46,16 @@ There's no length limit. There is a rule: **every paragraph earns its place.** S
    - `seo`: each phrase, and who shows up
    - `ai`: each question asked and who was named. If nobody could ask, show the readiness checks instead
    - `ads`: each business, what it runs, and what the ads say
-   - `competitors`: the same checks for everyone, this business included
+   - `competitors`: the same checks for everyone, this business included. Where it helps, add a second table: rivals down the side, services or customer groups across, and mark the groups nobody serves well
    Pictures: two or three to a row, all the same shape. Phone pictures work best in pairs, such as "today" beside "a suggestion". Label anything you made up as a suggestion. Don't put a stock photo of a person beside the owner's name.
 3. **Findings:** what you saw, why it matters to this business, and a link to the action.
+
+**When a finding says something isn't there,** fill in its `absence`. The checker refuses the report without it, and if you can't run the checker, write the same things in the evidence:
+   - `searched`: the exact words, place and tool, in a sentence
+   - `confidence`: High, Medium or Low
+   - `normal`, only if the business is under a year old: start it with "Normal at this age" or "Not explained by age"
+
+**Pictures:** about 800 pixels wide for a phone and 1,400 for a computer is plenty. The page has to be easy to email.
 
 A chart needs a note saying what the bars show and what they don't. Don't chart fewer than three things.
 

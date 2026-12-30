@@ -43,21 +43,18 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 - **How to say it:** "This claim may need proof or a notice. Ask your lawyer, or your licensing body." Never say something is legal or illegal.
 - **Some fields limit marketing itself,** and the rule is easy to miss. Look for it before you write the plan:
 
-| Field (US) | Look up first |
+| Who (US) | Look up first |
 |---|---|
 | **Anyone who ships orders** | A late order needs a delay notice with set contents. What silence means depends on the length of the delay: sometimes the order has to be cancelled ([16 CFR 435.2](https://www.law.cornell.edu/cfr/text/16/435.2)). A shop that is behind should look at this first |
 | **Anyone who sends marketing email** | Each one needs a clear way to stop them and the sender's postal address ([15 U.S.C. 7704](https://www.law.cornell.edu/uscode/text/15/7704)) |
-| **Tax preparers** | A client list built from tax returns may only be used for tax news, general business information and more tax return work, not to sell other services. It may hold only names, contact details, type of taxpayer and form number. So "email the farm clients about bookkeeping" can break it. Accountants may use a client's details to do other accounting work for that client, but that isn't clearly a license to advertise, and written consent is a separate route: ask a lawyer. A public post uses no client details ([26 CFR 301.7216-2, (h) and (n)](https://www.law.cornell.edu/cfr/text/26/301.7216-2)). Also check the state board's rules on advertising and referral fees |
-| **Test makers (IVD) and drug developers** | What may be said depends on each product's status, so list the products and the status of each first. Research-only and investigational tests must carry set wording on the label ([21 CFR 809.10(c)](https://www.law.cornell.edu/cfr/text/21/809.10)). An investigational device or drug can't be promoted, or called safe or effective for the use being studied; for drugs, sharing scientific information is still allowed ([devices](https://www.law.cornell.edu/cfr/text/21/812.7), [drugs](https://www.law.cornell.edu/cfr/text/21/312.7)). Buyers are usually scientists, labs and partner companies: look at publications, conferences, LinkedIn, technical pages and how a partner gets in touch |
-| **Clinical laboratories** (they test patients' samples) | Paying for referrals is a federal crime, and it covers labs by name. The exception for staff and contractors fails if the pay changes with the number of people referred, tests done or amount billed ([18 U.S.C. 220](https://www.law.cornell.edu/uscode/text/18/220)). So never suggest commission, per-lead pay or referral rewards. Two audiences are common: clinicians who order, and patients |
-| **Any health provider or product** | Health claims need proper scientific proof ([FTC](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance)). HIPAA has its own rules on using patient details for marketing and on website tracking tools: a person has to open the current guidance at hhs.gov, because it refused our tools. Don't suggest ad or analytics tracking on patient pages until their compliance adviser has answered |
 
+- **Tax, health, lab tests, drugs or medical devices? Read [REGULATED.md](REGULATED.md) now,** before you write the plan.
 - **Look up today's rule at the official source** for that place and field. Don't rely on memory: rules differ by state and country, and they change.
 - **Replies to reviews** can reveal that someone is a patient or client. Flag it, and don't quote names.
 - **An action must not suggest** testimonials, guarantees, comparisons or incentives for reviews without the same warning.
 - **Never upload** patient, client or account records to an AI.
 
-**Asking for reviews:** unless the field limits it (see above: a client list may not be free to use), ask every customer, not only happy ones. Offer nothing, and don't tell them what to write. In the US a federal rule bans fake reviews and paying for positive ones, and Google's own policy goes further. See [SOURCES.md](SOURCES.md).
+**Asking for reviews:** unless the field limits it (a tax preparer's client list may not be free to use, for one), ask every customer, not only happy ones. Offer nothing, and don't tell them what to write. In the US a federal rule bans fake reviews and paying for positive ones, and Google's own policy goes further. See [SOURCES.md](SOURCES.md).
 
 ## 6. How many locations?
 
@@ -74,19 +71,23 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 
 ## Common mixes
 
-| Business | Answers | The checks that matter most |
-|---|---|---|
-| Plumber, electrician, roofer | Local, urgent or careful, licensed | Maps listing, phone, towns, license, recent reviews |
-| Restaurant, café | Local, quick | Hours, menu as text, photos, booking, reviews |
-| Dentist, clinic | Local, careful, regulated | New-patient path, insurance, privacy in replies, claims |
-| Online shop | Online, quick, maybe repeat | Product pages, delivery and returns, reviews, marketplaces |
-| Test maker, drug developer | National or worldwide, slow and careful, regulated, business buyers | What each product may claim, proof and publications, partner inquiries, conferences, LinkedIn |
-| Clinical laboratory | National or local, careful, regulated, business buyers | Who orders and who pays, proof behind claims, certifications on the official register, referral-payment rules, privacy |
-| Lawyer, accountant, adviser | Local or national, careful, regulated | Registration, who you'll deal with, proof within the rules |
-| Software | National, careful, repeat | What it does in one line, price, trial, comparisons |
-| Consultant, agency | National, careful, business buyers | A clear niche, proof, a small first step |
-| Maker or wholesaler | Business buyers | What they make, minimum order, how to get a quote |
-| Charity | Any, donors and users | Two audiences, where the money goes, registration |
+| Business | Answers | The checks that matter most | Platforms to check |
+|---|---|---|---|
+| Plumber, electrician, roofer | Local, urgent or careful, licensed | Maps listing, phone, towns, license, recent reviews | Google Local Services, Angi, Thumbtack, Houzz, makers' lists |
+| Restaurant, café | Local, quick | Hours, menu as text, photos, booking, reviews | DoorDash, Uber Eats, OpenTable, Resy, Tripadvisor |
+| Dentist, clinic | Local, careful, regulated | New-patient path, insurance, privacy in replies, claims | Zocdoc, Healthgrades, insurers' “find a doctor” pages |
+| Online shop | Online, quick, maybe repeat | Product pages, delivery and returns, reviews, marketplaces | Etsy, Amazon, Google Shopping |
+| Test maker, drug developer | National or worldwide, slow and careful, regulated, business buyers | What each product may claim, proof and publications, partner inquiries, conferences, LinkedIn | LinkedIn, trade directories, conference exhibitor lists |
+| Clinical laboratory | National or local, careful, regulated, business buyers | Who orders and who pays, proof behind claims, certifications on the official register, referral-payment rules, privacy | The official lab register, insurers' network lists |
+| Lawyer, accountant, adviser | Local or national, careful, regulated | Registration, who you'll deal with, proof within the rules | The licensing body's register, trade directories |
+| Software | National, careful, repeat | What it does in one line, price, trial, comparisons | G2, Capterra, the app stores of tools it connects to |
+| Consultant, agency | National, careful, business buyers | A clear niche, proof, a small first step | LinkedIn, partner directories |
+| Maker or wholesaler | Business buyers | What they make, minimum order, how to get a quote | Thomasnet, GlobalSpec, distributor locators |
+| Charity | Any, donors and users | Two audiences, where the money goes, registration | Charity Navigator, Candid, volunteer sites |
+
+Use the platforms as a reminder, not a limit, and check the ones used in that country. The robots check applies to each. Many will be hand checks.
+
+**Charities:** ask whether they use [Google Ad Grants](https://www.google.com/grants/faq/): up to $10,000 a month of free search ads for groups that qualify. Hospitals, schools and government bodies usually don't.
 
 If the business fits none of these, answer the seven questions and say in the report that you did.
 

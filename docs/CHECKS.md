@@ -41,7 +41,7 @@ The count in a public ad library covers ads it has ever shown, or shows now, dep
 | Check | What's true | Don't say |
 |---|---|---|
 | Does robots.txt block AI search? | OpenAI uses separate names for search (OAI-SearchBot) and training (GPTBot). Blocking the first keeps a site out of ChatGPT's search answers, though it can still appear as a plain link. Read which pages are blocked too: many sites only block the cart or account pages | "They block AI" without saying which, and from what |
-| Is the important text in the page itself? | In a 2024 study, most AI crawlers didn't run JavaScript, so text loaded by scripts can be missed. Google's can run it | "AI can't read this site" |
+| Is the important text in the page itself? | In a study from late 2024, now old, most AI crawlers didn't run JavaScript, so text loaded by scripts can be missed. Google's can run it | "AI can't read this site" |
 | Do assistants mention the business? | Answers change nearly every time. A 2026 study found under a 1 in 100 chance of getting the same list twice from ChatGPT or Google's AI | Any "AI ranking" or position |
 | Is the site switched off for Google's AI features? | It's a setting in Google Search Console, on by default. Only the owner can see it | That it's off, unless the owner checked |
 | Is it easy to quote? | Assistants draw on clear statements and on pages other sites trust. Plain facts, prices, credentials, questions with short answers, and a mention on the lists they cite | That any markup or file gets you into an answer |
@@ -65,7 +65,7 @@ Never multiply two estimates together.
 
 ## Traps we've fallen into
 
-- **Counting the whole page.** Remove the menu, header, footer, pop-ups and repeated blocks before counting words or topics.
+- **Counting the whole page.** Before counting words or topics, drop every line that repeats on more than about half the pages you read. That takes out the menu, header, footer and pop-ups. Do the same to rivals' pages before you compare.
 - **A name in the code isn't an installed tool.** Look for it working on the page, or say "mentioned in the code".
 - **Not finding something isn't proof that it's missing.** Say "I didn't find it on these pages". If your tool can't see scripts or images, say that too.
 - **Same name, different business or town.** Check the address or phone number.

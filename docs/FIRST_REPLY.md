@@ -90,7 +90,7 @@ This is the only time you ask, so make it count, and make it easy. **Ten at most
 | Online shop: does it show up when a buyer searches for its main product? Who are the first three? | A search link for the product |
 | Links to every social account it has | Just ask |
 | Ads by the business and one or two competitors on Facebook and Instagram | `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=NAME` |
-| **What AI assistants say:** paste one buyer question into ChatGPT, Google's AI and Perplexity, each in a new chat, and copy the names back | The exact question, ready to paste |
+| **What AI assistants say:** paste one buyer question into ChatGPT, Google's AI and Perplexity, each in a new chat, and copy the names back. One question is enough for a snapshot, marked Low. Ask for more only if they offer | The exact question, ready to paste |
 | Yelp, BBB, Nextdoor and trade sites | A search link for each |
 | A public register that refused | The lookup page, and the exact words to enter |
 

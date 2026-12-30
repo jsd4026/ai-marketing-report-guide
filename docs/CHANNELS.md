@@ -15,7 +15,7 @@ Every way a customer could find, judge or hear from a business. **Cover every ro
 
 ## Before you open anything: the robots gate
 
-Run `python3 tools/robots_check.py <address>` on every address before you open it, **in a browser too**. If you can't run it, read the site's `/robots.txt` yourself.
+Run `python3 tools/robots_check.py <address>` on every address before you open it, **in a browser too**. It checks the rules for everyone and for Claude-User, the name Claude uses when it opens a page for a person. **Not Claude?** Add your own tool's name: `--agent ChatGPT-User`. If you can't run it, read the site's `/robots.txt` yourself and check both.
 
 - **ALLOWED:** open it, slowly: a page every few seconds.
 - **Sent on to another site?** Check that address too before you read it.
@@ -25,7 +25,7 @@ Run `python3 tools/robots_check.py <address>` on every address before you open i
 - **Your own search tool** is fine to use. Opening a search engine's results page yourself usually isn't.
 - Write each refusal down: it goes in "Method and limits".
 
-On December 29, 2026 these refused automated visits: Google and Bing results pages, Google Trends, Facebook (the Ad Library too), Instagram, Yelp, BBB, Etsy, Nextdoor, YouTube search and LinkedIn's ad library. Google Maps, Google's Ads Transparency Center, PageSpeed Insights, the Schema.org validator, data.census.gov and Houzz allowed the pages we tried. Census QuickFacts refused. PageSpeed has a daily limit, so it may fail: mark speed Unknown and add it to the hand checks. It changes, so check. In a shell, put quotes round an address that has `?`, `*` or `&` in it.
+On December 29, 2026 these refused automated visits: Google and Bing results pages, Google Trends, Facebook (the Ad Library too), Instagram, TikTok, Yelp, BBB, Etsy, Nextdoor, YouTube search and LinkedIn's ad library. Google Maps, Google's Ads Transparency Center, PageSpeed Insights, the Schema.org validator, data.census.gov and Houzz allowed the pages we tried. Census QuickFacts refused. PageSpeed has a daily limit, so it may fail: mark speed Unknown and add it to the hand checks. It changes, so check. In a shell, put quotes round an address that has `?`, `*` or `&` in it.
 
 **Looking someone up in a public register** is a search, not a contact form, so it's fine where robots rules allow it. Anything that sends the business, a rival or an office a message is never fine.
 
@@ -56,6 +56,7 @@ On December 29, 2026 these refused automated visits: Google and Bing results pag
 | Calls, forms, booking, checkout | Where the phone button is on a phone, how many fields, what happens after. Read the form's code for consent boxes that aren't checked. **Never submit** | A browser, the page source |
 | Photos and video | The business's own work, or stock? | Page source, picture addresses |
 | Speed and accessibility | Lab results for phone. Say "lab test", not "visitors wait" | [PageSpeed Insights](https://pagespeed.web.dev) |
+| Price and offer | Is there a price, a range or a "from" figure? A guarantee, financing, a free first step, a reason to act now? How does it compare with rivals on at least three like-for-like items? A missing price is a question for the owner, not always a fault | The site, rivals' sites |
 | Trust pages | Insurance, warranty, returns, privacy, terms, who's behind it | The site |
 
 ### 3. Search engines (SEO)
@@ -101,7 +102,8 @@ Never guess what anyone spends. Do say what the ads say: it shows which messages
 | Channel | Look at | With |
 |---|---|---|
 | Facebook, Instagram | Followers, last post, how often, what gets a reply. **Ask the owner for the links before saying there's no account** | Hand |
-| YouTube, TikTok, LinkedIn, Pinterest | Where buyers of this thing really look | Hand |
+| YouTube | People search it like Google for how-tos, comparisons and reviews. Is there a channel? What comes up for the main buyer questions, and who made it? | Your search tool, then Hand |
+| TikTok, LinkedIn, Pinterest | Where buyers of this thing really look | Hand |
 | Local and interest groups | Town groups, trade groups, forums | Hand |
 
 ### 8. Reviews and reputation
@@ -120,7 +122,8 @@ Never guess what anyone spends. Do say what the ads say: it shows which messages
 | Makers' and suppliers' lists | "Find a contractor" or "where to buy" lists. **A credential check and a free source of leads.** Who's on it nearby, and what does it take to join? For roofing and exteriors: GAF, Owens Corning, CertainTeed, James Hardie, Andersen | The maker's own site |
 | Email and text list | A way to join, a welcome, follow-up on quotes, news to past customers | The site, ask |
 | Email that arrives | SPF, DKIM and DMARC records. DKIM can't be listed from outside. Try the usual names (`google._domainkey`, `selector1._domainkey`); finding none is a question for whoever runs the email, not proof | DNS lookup |
-| Community, events, press, print | Sponsoring, talks, signs, vans, mail | Ask, your search tool |
+| Press | Local news, trade magazines and podcasts that cover this field. Have they covered this business or a rival, and why? Which awards or "best of" lists are open to enter? | Your search tool |
+| Community, events, print | Sponsoring, talks, signs, vans, mail | Ask, your search tool |
 
 ### 10. Competitors and market
 | Channel | Look at | With |

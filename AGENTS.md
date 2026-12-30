@@ -30,11 +30,15 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 
 ## Step 0. Get the exact text
 
-You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
+You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REGULATED.md` (only if question 5 there sends you to it), `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
 
 - **Can run commands:** clone the tag into a temporary folder outside the project.
-- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.0/<path>`.
+- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.1/<path>`.
 - **Can do neither, or only get summaries:** ask the person to attach `ALL_IN_ONE.md`. It holds everything.
+
+**Is this the newest version?** Look at the top of [CHANGELOG.md on the main page](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/main/CHANGELOG.md). If it names a newer one, tell the person once and ask which to use. If you can't open it, carry on.
+
+**Three things here go out of date:** which sites refuse tools (CHANNELS), what each AI app can do (TOOLS), and the AI search research (SOURCES). Each has a date. If it's more than three months old, check it yourself before you rely on it.
 
 Each `.md` file ends with `<!-- END OF FILE: path -->`. If that line is missing, your copy is incomplete.
 
@@ -84,6 +88,7 @@ Save the corrected list first (in a file, or as a block the person can copy), so
 Work through **every row** of [docs/CHANNELS.md](docs/CHANNELS.md) that fits. Use the add-ons in [docs/BUSINESS_TYPES.md](docs/BUSINESS_TYPES.md) to decide what matters most, and [docs/CHECKS.md](docs/CHECKS.md) for how each check goes wrong. Do the same checks on three to six confirmed competitors.
 
 - **Save each fact as a source row as you go:** what, where, when, what was counted, what it showed.
+- **Keep what you captured.** Save the text or picture of each page you rely on in a folder beside the report, with the date in the name. Pages change, and this is how the owner can still prove a number months later. Leave out private details.
 - **Take pictures of the home page,** on a phone and a computer, and of anything the report describes. Save them beside the report. Don't use a picture that shows a private person's details.
 - **Keep two lists:** sources that refused, and things you doubt.
 - If the person gave you their own data, use it. It beats any outside estimate.

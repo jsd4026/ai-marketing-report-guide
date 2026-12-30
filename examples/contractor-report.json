@@ -1,0 +1,3903 @@
+{
+ "business": {
+  "name": "Example Exteriors",
+  "url": "https://example.com/",
+  "what": "Roofing, siding, windows and doors for homeowners in Rhode Island and Southeastern Massachusetts. An example made from a real report: names, places, numbers that identify anyone, and pictures are changed.",
+  "started": "2026-12-01"
+ },
+ "prepared": {
+  "title": "Marketing audit and growth plan",
+  "for": "Sam Porter",
+  "by": "Example Consulting",
+  "date": "2026-12-29",
+  "lang": "en",
+  "hide_credit": false
+ },
+ "summary": {
+  "headline": "The brand is ready to meet people. Registrations that cover its name have to come first, in both states.",
+  "paragraphs": [
+   "Example Exteriors already has what's hard to invent: an owner with a face, a clear promise and a giving idea people will want to talk about. What's missing is mostly practical.",
+   "Neither state is ready for promotion yet. No current Rhode Island registration was found, and that state doesn't allow advertising or bids without one. Your Massachusetts registration is in your own name, and the law there doesn't allow trading under a different one. The first stage settles the name, insurance, registrations and contracts, while we get the website and wording ready.",
+   "Then don't try to outspend Rival A or Rival B. Win a few towns, one introduction and one well-photographed job at a time. Leave ads until people have a good page to land on and real reviews to read."
+  ],
+  "facts": [
+   {
+    "value": "0",
+    "label": "Google reviews today. Firms on the Eastmere map list have between 0 and 907"
+   },
+   {
+    "value": "15 screens",
+    "label": "down a phone before a phone number appears outside the menu"
+   },
+   {
+    "value": "3 in 4",
+    "label": "homes in Harbor County, Rhode Island were built before 1980"
+   },
+   {
+    "value": "27 hours",
+    "label": "of your time in the first stage. That's 6 a week for a month, or 3 a week for about 9 weeks"
+   }
+  ],
+  "priorities": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "e": [
+   "E5",
+   "E20",
+   "E21",
+   "E42",
+   "E56",
+   "E12",
+   "E14",
+   "E62"
+  ]
+ },
+ "working": [
+  {
+   "title": "The promise is clear and personal",
+   "text": "Education instead of pressure, honest prices, and an owner whose name and face are on the site. That's a real position, and it's one a large company finds hard to copy.",
+   "e": [
+    "E1",
+    "E10"
+   ]
+  },
+  {
+   "title": "You already hold a Massachusetts registration",
+   "text": "HIC 000000 is active in your own name until December 2028. It doesn't cover the trade name yet, but you know the process and the office.",
+   "e": [
+    "E14"
+   ]
+  },
+  {
+   "title": "Example Gives is a good idea",
+   "text": "$250 to one of six organizations for each referral that becomes a finished job. It gives people a reason to talk about you that isn't a discount.",
+   "e": [
+    "E3"
+   ]
+  },
+  {
+   "title": "The website is quick to understand and open to everyone",
+   "text": "It names four services, explains how a job runs, and lets every search and AI crawler in. In a lab test its main content appeared after 3.4 seconds on a phone.",
+   "e": [
+    "E1",
+    "E7",
+    "E6"
+   ]
+  },
+  {
+   "title": "Email is protected",
+   "text": "The public records that stop others from faking your address are in place.",
+   "e": [
+    "E9"
+   ]
+  },
+  {
+   "title": "Both social pages have started",
+   "text": "Facebook and Instagram carry the same logo and are already being posted to.",
+   "e": [
+    "E16"
+   ]
+  },
+  {
+   "title": "Privacy is handled with care",
+   "text": "The site has a privacy page and a separate text-message policy, and the form has a clearly worded consent box that links to both and doesn't come already ticked.",
+   "e": [
+    "E2",
+    "E4"
+   ]
+  }
+ ],
+ "scorecard": [
+  {
+   "theme": "Brand and trust",
+   "section": "brand",
+   "verdict": "Gap",
+   "basis": "A strong personal promise, but neither state has a registration that covers the trading name yet.",
+   "e": [
+    "E13",
+    "E14",
+    "E12"
+   ]
+  },
+  {
+   "theme": "Website and inquiries",
+   "section": "website",
+   "verdict": "Gap",
+   "basis": "Good looking. The phone view slides sideways, the call button is hidden, and the text-message tick may not reach you.",
+   "e": [
+    "E5",
+    "E61"
+   ]
+  },
+  {
+   "theme": "Search engines",
+   "section": "seo",
+   "verdict": "Not yet built",
+   "basis": "Technically open. No service or town has its own page.",
+   "e": [
+    "E7"
+   ]
+  },
+  {
+   "theme": "Local search and maps",
+   "section": "local",
+   "verdict": "Not yet built",
+   "basis": "No Google Business Profile was found. It comes after the registrations.",
+   "e": [
+    "E15",
+    "E19"
+   ]
+  },
+  {
+   "theme": "AI search",
+   "section": "ai",
+   "verdict": "Not yet built",
+   "basis": "Assistants can read it, but there's little to quote. Nobody has tested what they say.",
+   "e": [
+    "E7",
+    "E1"
+   ]
+  },
+  {
+   "theme": "Ads",
+   "section": "ads",
+   "verdict": "Not yet built",
+   "basis": "None running, and that's right for now.",
+   "e": [
+    "E29"
+   ]
+  },
+  {
+   "theme": "Social media",
+   "section": "social",
+   "verdict": "Solid",
+   "basis": "Two matching accounts with small audiences. Pause new posts until the registrations are settled.",
+   "e": [
+    "E16",
+    "E11"
+   ]
+  },
+  {
+   "theme": "Reviews",
+   "section": "reviews",
+   "verdict": "Not yet built",
+   "basis": "No finished jobs yet, so nobody to ask.",
+   "e": [
+    "E48",
+    "E16"
+   ]
+  },
+  {
+   "theme": "Referrals and partners",
+   "section": "partners",
+   "verdict": "Solid",
+   "basis": "The most distinctive asset. It needs clear terms and a few conversations.",
+   "e": [
+    "E3"
+   ]
+  },
+  {
+   "theme": "Position against rivals",
+   "section": "competitors",
+   "verdict": "Solid",
+   "basis": "There's room for a company run by a named local owner. Rivals still show far more proof.",
+   "e": [
+    "E26",
+    "E27",
+    "E28"
+   ]
+  },
+  {
+   "theme": "Tracking",
+   "section": "tracking",
+   "verdict": "Gap",
+   "basis": "No analytics code was found beyond the website host's own counter.",
+   "e": [
+    "E53"
+   ]
+  }
+ ],
+ "channels": [
+  {
+   "group": "Brand and message",
+   "name": "Offer and message",
+   "status": "In motion",
+   "what": "A clear promise, but the first screen on a phone leads with the slogan.",
+   "e": [
+    "E1",
+    "E5"
+   ]
+  },
+  {
+   "group": "Brand and message",
+   "name": "Name",
+   "status": "In motion",
+   "what": "Several other firms use the same or nearly the same name. Always pair it with the town and your own name.",
+   "e": [
+    "E19",
+    "E51"
+   ]
+  },
+  {
+   "group": "Brand and message",
+   "name": "Proof behind claims",
+   "status": "Gap",
+   "what": "The experience claim is told in two ways on the same page.",
+   "e": [
+    "E1"
+   ]
+  },
+  {
+   "group": "Brand and message",
+   "name": "Contractor registrations",
+   "status": "Gap",
+   "what": "Massachusetts covers your personal name only. No current Rhode Island registration was found.",
+   "e": [
+    "E13",
+    "E14",
+    "E12"
+   ],
+   "absence": {
+    "searched": "We searched the state lookup for the company and for Porter.",
+    "confidence": "Medium",
+    "normal": "Not explained by age."
+   }
+  },
+  {
+   "group": "Brand and message",
+   "name": "Lead license",
+   "status": "Unknown",
+   "what": "The firm needs its own license to offer this work on older homes.",
+   "e": [
+    "E69",
+    "E68"
+   ],
+   "discovery": "D1"
+  },
+  {
+   "group": "Brand and message",
+   "name": "Massachusetts supervisor license",
+   "status": "Unknown",
+   "what": "The state's table asks for one for roofing, siding and windows.",
+   "e": [
+    "E67"
+   ],
+   "discovery": "D2"
+  },
+  {
+   "group": "Website and inquiries",
+   "name": "Home page",
+   "status": "Gap",
+   "what": "It looks professional, but slides sideways on a phone.",
+   "e": [
+    "E5"
+   ]
+  },
+  {
+   "group": "Website and inquiries",
+   "name": "Service pages",
+   "status": "Open lane",
+   "what": "Four services share one page.",
+   "e": [
+    "E7"
+   ]
+  },
+  {
+   "group": "Website and inquiries",
+   "name": "Calls and forms",
+   "status": "Gap",
+   "what": "The number is deep in the page on a phone, and the form's code doesn't appear to send the text-message tick. Test it.",
+   "e": [
+    "E5",
+    "E2",
+    "E61"
+   ],
+   "absence": {
+    "searched": "Read the page's send code. The form was not sent.",
+    "confidence": "Medium",
+    "normal": "Not explained by age."
+   }
+  },
+  {
+   "group": "Website and inquiries",
+   "name": "Photos and video",
+   "status": "In motion",
+   "what": "A real photo of you. The rest is stock until you have finished jobs.",
+   "e": [
+    "E10"
+   ]
+  },
+  {
+   "group": "Website and inquiries",
+   "name": "Speed and accessibility",
+   "status": "Working",
+   "what": "Good lab results on a phone, with a heavy page.",
+   "e": [
+    "E6"
+   ]
+  },
+  {
+   "group": "Website and inquiries",
+   "name": "Insurance and warranty",
+   "status": "Unknown",
+   "what": "Nothing about either was seen on the site.",
+   "e": [
+    "E1"
+   ],
+   "discovery": "D3"
+  },
+  {
+   "group": "Search engines",
+   "name": "Technical SEO",
+   "status": "Working",
+   "what": "Crawlers are welcome and there's a sitemap.",
+   "e": [
+    "E7"
+   ]
+  },
+  {
+   "group": "Search engines",
+   "name": "Structured data",
+   "status": "In motion",
+   "what": "Present, with the wrong organization name in one block.",
+   "e": [
+    "E52"
+   ]
+  },
+  {
+   "group": "Search engines",
+   "name": "Search visibility",
+   "status": "Open lane",
+   "what": "Example Exteriors didn't come up in the nine searches we tried.",
+   "e": [
+    "E25"
+   ],
+   "absence": {
+    "searched": "One search for each of nine buyer phrases in a tool that isn't local.",
+    "confidence": "Medium",
+    "normal": "Normal at this age."
+   }
+  },
+  {
+   "group": "Search engines",
+   "name": "Helpful content",
+   "status": "Open lane",
+   "what": "Cost, comparisons and front doors are the openings.",
+   "e": [
+    "E25"
+   ]
+  },
+  {
+   "group": "Search engines",
+   "name": "Links from other sites",
+   "status": "Open lane",
+   "what": "Our six searches for the business didn't show any mention elsewhere.",
+   "e": [
+    "E51"
+   ],
+   "absence": {
+    "searched": "Six searches for the trade name, legal name, phone number and owner in our search tool.",
+    "confidence": "Low",
+    "normal": "Normal at this age."
+   }
+  },
+  {
+   "group": "Local search",
+   "name": "Google Business Profile",
+   "status": "Gap",
+   "what": "None was found under either name.",
+   "e": [
+    "E15",
+    "E19"
+   ],
+   "absence": {
+    "searched": "Google Maps searches for both names, plus our own Google search.",
+    "confidence": "Medium",
+    "normal": "Not explained by age."
+   }
+  },
+  {
+   "group": "Local search",
+   "name": "Google Maps results",
+   "status": "Open lane",
+   "what": "Rivals fill the Eastmere, Millbrook and Harborton lists.",
+   "e": [
+    "E20",
+    "E22",
+    "E24"
+   ]
+  },
+  {
+   "group": "Local search",
+   "name": "The map as neighbors see it",
+   "status": "Unknown",
+   "what": "Our view was signed out and not from Eastmere.",
+   "e": [
+    "E20"
+   ],
+   "discovery": "D4"
+  },
+  {
+   "group": "Local search",
+   "name": "Bing Places and Apple Maps",
+   "status": "Unknown",
+   "what": "Not checked.",
+   "e": [],
+   "discovery": "D5"
+  },
+  {
+   "group": "Local search",
+   "name": "BBB",
+   "status": "Open lane",
+   "what": "No listing was seen.",
+   "e": [
+    "E18"
+   ],
+   "absence": {
+    "searched": "We searched the BBB for the name in Eastmere.",
+    "confidence": "Medium",
+    "normal": "Normal at this age."
+   }
+  },
+  {
+   "group": "Local search",
+   "name": "Yelp, Houzz, Angi and Nextdoor",
+   "status": "Unknown",
+   "what": "These sites were closed to our tools, or weren't checked.",
+   "e": [],
+   "discovery": "D6"
+  },
+  {
+   "group": "AI search",
+   "name": "Can assistants read it?",
+   "status": "Working",
+   "what": "Yes. All crawlers are allowed and the words are in the page.",
+   "e": [
+    "E7",
+    "E54"
+   ]
+  },
+  {
+   "group": "AI search",
+   "name": "Is it easy to quote?",
+   "status": "Open lane",
+   "what": "Few plain facts: one town, and no price range or credentials.",
+   "e": [
+    "E1"
+   ]
+  },
+  {
+   "group": "AI search",
+   "name": "Do assistants mention it?",
+   "status": "Unknown",
+   "what": "An AI can't fairly test itself.",
+   "e": [],
+   "discovery": "D7"
+  },
+  {
+   "group": "AI search",
+   "name": "Where assistants may look",
+   "status": "Open lane",
+   "what": "Angi, HomeAdvisor, Today's Homeowner and the BBB came up most in our searches.",
+   "e": [
+    "E25"
+   ]
+  },
+  {
+   "group": "Ads",
+   "name": "Google Ads",
+   "status": "Open lane",
+   "what": "No ads on record. Rival B and Rival A's parent group run many.",
+   "e": [
+    "E29",
+    "E30",
+    "E31"
+   ],
+   "absence": {
+    "searched": "Google's Ads Transparency Center, by web address, United States, any date.",
+    "confidence": "High",
+    "normal": "Normal at this age."
+   }
+  },
+  {
+   "group": "Ads",
+   "name": "Facebook and Instagram ads",
+   "status": "Unknown",
+   "what": "Meta's Ad Library refuses our tools.",
+   "e": [],
+   "discovery": "D8"
+  },
+  {
+   "group": "Ads",
+   "name": "Local Services Ads",
+   "status": "Unknown",
+   "what": "Not visible in our view.",
+   "e": [
+    "E47"
+   ],
+   "discovery": "D9"
+  },
+  {
+   "group": "Ads",
+   "name": "LinkedIn, TikTok and Microsoft ads",
+   "status": "Not relevant",
+   "what": "Too much work for a small, local start.",
+   "e": []
+  },
+  {
+   "group": "Ads",
+   "name": "Paid leads (Angi, Thumbtack)",
+   "status": "Not relevant",
+   "what": "Not until you have reviews and time to answer within minutes.",
+   "e": []
+  },
+  {
+   "group": "Ads",
+   "name": "Following up website visitors",
+   "status": "Open lane",
+   "what": "No ad tags were found. Not needed until ads start.",
+   "e": [
+    "E53"
+   ],
+   "absence": {
+    "searched": "Searched the code of all five pages and what loaded on the home page.",
+    "confidence": "Medium",
+    "normal": "Normal at this age."
+   }
+  },
+  {
+   "group": "Social and video",
+   "name": "Facebook",
+   "status": "In motion",
+   "what": "65 followers and regular posts.",
+   "e": [
+    "E16"
+   ]
+  },
+  {
+   "group": "Social and video",
+   "name": "Instagram",
+   "status": "In motion",
+   "what": "Started, with the first followers still to come. The website doesn't link to it.",
+   "e": [
+    "E16",
+    "E7"
+   ],
+   "absence": {
+    "searched": "Read every link on the five pages of the site.",
+    "confidence": "High",
+    "normal": "Not explained by age."
+   }
+  },
+  {
+   "group": "Social and video",
+   "name": "YouTube and other video",
+   "status": "Unknown",
+   "what": "Not checked.",
+   "e": [],
+   "discovery": "D10"
+  },
+  {
+   "group": "Social and video",
+   "name": "Town groups",
+   "status": "Unknown",
+   "what": "Private groups can't be seen from outside.",
+   "e": [],
+   "discovery": "D11"
+  },
+  {
+   "group": "Reviews and reputation",
+   "name": "Google reviews",
+   "status": "Open lane",
+   "what": "They need a profile and a first finished job.",
+   "e": [
+    "E15",
+    "E48"
+   ]
+  },
+  {
+   "group": "Reviews and reputation",
+   "name": "Asking for reviews",
+   "status": "Unknown",
+   "what": "No finished jobs yet, so no habit to see.",
+   "e": [
+    "E48"
+   ],
+   "discovery": "D12"
+  },
+  {
+   "group": "Reviews and reputation",
+   "name": "Complaints and record",
+   "status": "Unknown",
+   "what": "Our searches weren't a full check.",
+   "e": [],
+   "discovery": "D13"
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Referral offer",
+   "status": "In motion",
+   "what": "Example Gives is live. Its terms still need writing.",
+   "e": [
+    "E3"
+   ]
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Partner agreements",
+   "status": "Unknown",
+   "what": "Six logos are shown.",
+   "e": [
+    "E3"
+   ],
+   "discovery": "D14"
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Makers' and suppliers' lists",
+   "status": "Unknown",
+   "what": "The site doesn't mention a maker.",
+   "e": [
+    "E34"
+   ],
+   "discovery": "D15"
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Email list and follow-up",
+   "status": "Unknown",
+   "what": "Can't be seen from outside.",
+   "e": [],
+   "discovery": "D16"
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Email that arrives",
+   "status": "Working",
+   "what": "Two of the three usual protections are visible. The third can't be seen from outside.",
+   "e": [
+    "E9",
+    "E59"
+   ]
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Signs, truck and print",
+   "status": "Unknown",
+   "what": "Not visible online.",
+   "e": [],
+   "discovery": "D17"
+  },
+  {
+   "group": "Referrals, partners and email",
+   "name": "Chamber and local events",
+   "status": "Open lane",
+   "what": "The Shoreline chamber covers four of the towns you could serve.",
+   "e": [
+    "E50"
+   ]
+  },
+  {
+   "group": "Competitors and market",
+   "name": "Position against rivals",
+   "status": "Open lane",
+   "what": "A company run by its named owner is a message we didn't see on the rival home pages we read.",
+   "e": [
+    "E26",
+    "E27",
+    "E28"
+   ],
+   "absence": {
+    "searched": "Read the home page text of Rival A, Rival D and Rival C.",
+    "confidence": "Medium",
+    "normal": "Normal at this age."
+   }
+  },
+  {
+   "group": "Competitors and market",
+   "name": "The local market",
+   "status": "Open lane",
+   "what": "Harbor County, Rhode Island has 14,483 detached houses, and about 3 in 4 homes were built before 1980.",
+   "e": [
+    "E42"
+   ]
+  },
+  {
+   "group": "Competitors and market",
+   "name": "Season and events",
+   "status": "Open lane",
+   "what": "The Rhode Island Home Show is listed for April 2027.",
+   "e": [
+    "E49"
+   ]
+  },
+  {
+   "group": "Tracking",
+   "name": "Website analytics",
+   "status": "Gap",
+   "what": "No Google Analytics was found. The host's own counter is running.",
+   "e": [
+    "E53"
+   ],
+   "absence": {
+    "searched": "Searched the code of all five pages, and what loaded on the home page before a cookie choice.",
+    "confidence": "Medium",
+    "normal": "Not explained by age."
+   }
+  },
+  {
+   "group": "Tracking",
+   "name": "Google Search Console",
+   "status": "Unknown",
+   "what": "Only the owner can see this.",
+   "e": [],
+   "discovery": "D18"
+  },
+  {
+   "group": "Tracking",
+   "name": "Counting calls and forms",
+   "status": "Unknown",
+   "what": "Only the owner can see this.",
+   "e": [],
+   "discovery": "D19"
+  }
+ ],
+ "sections": [
+  {
+   "id": "brand",
+   "title": "Brand and trust",
+   "intro": "The name, look and values are ready. The registrations behind them don't cover that name yet, in either state. That has to come before any promotion.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [],
+   "findings": [
+    {
+     "id": "F1",
+     "title": "Rhode Island: the company has to be registered before it advertises or bids",
+     "text": "The lookup on December 29 found no current Rhode Island registration for Example Remodeling or in your name. State law says a company may not do contracting work, offer to do it or submit a bid until that company is registered. It also prohibits advertising in any form by an unregistered contractor. The website and social pages are already offering estimates there.",
+     "matters": "This decides when everything else in Rhode Island can start. It also raises a question for today: what to do with the pages that are already up.",
+     "how": "Told and Seen. We searched the state lookup, and we read the statute and the board's rules. We couldn't open the lookup ourselves.",
+     "sure": "Medium",
+     "wrong_if": "an application is already in, or the registration is under another name.",
+     "actions": [
+      "A1",
+      "A4",
+      "A3"
+     ],
+     "no_action": "",
+     "e": [
+      "E13",
+      "E11",
+      "E62",
+      "E63"
+     ],
+     "absence": {
+      "searched": "We searched the state's contractor lookup for Example Remodeling and for Porter on December 29, 2026.",
+      "confidence": "Medium",
+      "normal": "Not explained by age. A new firm needs this before it advertises or takes work."
+     }
+    },
+    {
+     "id": "F2",
+     "title": "Massachusetts: the registration doesn't cover the name on the website",
+     "text": "HIC 000000 is active, but only in the name Sam Porter. The website trades as Example Exteriors and names Example Remodeling LLC as the company behind it. The law prohibits running a residential contracting business in any name other than the registered one, and prohibits ads without the registration number. A certificate can't be transferred to another person or company.",
+     "matters": "So Massachusetts can't simply go first. The trade name, and probably the company, has to be on a registration before the site, a profile, a sign or a contract uses it there. The state office or your lawyer has to confirm how.",
+     "how": "Told and Seen. We looked up the registration. We read the whole of section 17 and the state's regulation. We couldn't open the state's own guidance pages.",
+     "sure": "High",
+     "wrong_if": "the trade name or company was added after the lookup, or the office says the name on the site is covered.",
+     "actions": [
+      "A2",
+      "A5"
+     ],
+     "no_action": "",
+     "e": [
+      "E14",
+      "E12",
+      "E66",
+      "E4",
+      "E55"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F36",
+     "title": "Massachusetts also asks for a supervisor license",
+     "text": "The state's table says new roofing, siding and windows each need a construction supervisor license as well as the home improvement registration, plus a permit. Different people may hold them. We don't know whether you, or someone on the crew, has one. Rival D prints its own on its website. The state office or the town's building office has to confirm who may supervise.",
+     "matters": "Without it, a Massachusetts job could be sold and then not get its permit.",
+     "how": "Search, for the rule: the state's site refused our tools. Seen, for Rival D.",
+     "sure": "Medium",
+     "wrong_if": "you or your crew already hold the right license.",
+     "actions": [
+      "A7"
+     ],
+     "no_action": "",
+     "e": [
+      "E67",
+      "E27"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F37",
+     "title": "Contracts, deposits, permits and insurance have rules in both states",
+     "text": "Both states want a written contract for work over $1,000. Massachusetts lists what it must contain, caps the deposit at one-third of the price or the cost of special-order materials, whichever is greater, and gives a 3-day right to cancel. Rhode Island wants a lien notice, any notice of the right to cancel, and at least $500,000 of insurance. In both, the contractor sees to the permits.",
+     "matters": "The contract and insurance have to exist before the first estimate turns into a job. Done well, they're also proof for a careful buyer.",
+     "how": "Seen. We read the state laws. They have exceptions and required wording that a lawyer should check. We didn't find a deposit limit for Rhode Island, which doesn't prove there isn't one.",
+     "sure": "High",
+     "wrong_if": "your lawyer or insurance agent already has these in hand.",
+     "actions": [
+      "A3",
+      "A6",
+      "A7"
+     ],
+     "no_action": "",
+     "e": [
+      "E62",
+      "E64",
+      "E65"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F3",
+     "title": "Older homes: the firm needs a lead license even to offer the work",
+     "text": "Rhode Island says a business must be licensed as a Lead Renovation Firm to offer or perform renovation work covered by its lead rules, and must put the license number in every advertisement for it. For homes built before 1978 that covers any window replacement, and siding or roof work that disturbs enough lead paint. One person's class certificate isn't enough: the firm needs its own license. EPA says the same of a firm that hands the whole job to others. Massachusetts runs its own program.",
+     "matters": "About 3 in 4 homes in Harbor County, Rhode Island were built before 1980, so this touches much of the local work. Using a licensed subcontractor may not be enough, because your company makes the offer.",
+     "how": "Seen: Rhode Island's two sets of lead rules and EPA's page. EPA's answer is about the federal rule, and both of your states run their own versions, so the state offices have the last word. The Census groups homes by decade, so 1980 is the closest cut to 1978.",
+     "sure": "High",
+     "wrong_if": "the company already holds the license.",
+     "actions": [
+      "A11"
+     ],
+     "no_action": "",
+     "e": [
+      "E39",
+      "E40",
+      "E42",
+      "E68",
+      "E69"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F4",
+     "title": "The experience claim is told two ways",
+     "text": "The home page says '25+ years of experience' in one spot. In another it says 'more than two decades', with carpentry since 2002. Counting from 2002 gives about 24 years.",
+     "matters": "Careful buyers notice, and so do the AI assistants and directories that copy facts from the site.",
+     "how": "Seen. Both statements are on the home page. The 24 is our subtraction from 2026.",
+     "sure": "High",
+     "wrong_if": "the extra years come from work before 2002.",
+     "actions": [
+      "A10"
+     ],
+     "no_action": "",
+     "e": [
+      "E1",
+      "E60"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F5",
+     "title": "Many firms share this name",
+     "text": "Google Maps showed five other listings called Example Exteriors, all with phone numbers from other states. A Rhode Island firm called Example Home Improvement came up too. Another firm shares the legal name and the trades, and appears to be in North Carolina.",
+     "matters": "People who hear about you and search the name could call someone else. Always pairing the name with 'Eastmere, RI', the phone number and your own name makes you easier to pick out.",
+     "how": "Seen on Google Maps in a signed-out view. The North Carolina firm is from search results only.",
+     "sure": "Medium",
+     "wrong_if": "Google shows different results to people nearby.",
+     "actions": [
+      "A12",
+      "A10"
+     ],
+     "no_action": "",
+     "e": [
+      "E19",
+      "E51"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "website",
+   "title": "Website and inquiries",
+   "intro": "It looks professional and loads reasonably fast. On a phone, though, it makes calling harder than it should be.",
+   "skipped": "",
+   "e": [],
+   "images": [
+    {
+     "file": "shots/home-phone.jpg",
+     "alt": "The Example Exteriors home page on a phone: logo, slogan, a form button and a menu icon, with no phone number in view",
+     "caption": "Today: the first screen on a phone, December 29, 2026. Redrawn to hide the business."
+    },
+    {
+     "file": "shots/suggested-phone.jpg",
+     "alt": "A suggested first screen with a call button, a photo of you, a plain headline, two buttons and a line for the registration numbers",
+     "caption": "A suggestion, not live, and not for use until the registrations are settled. Leave out windows and siding until the lead license is settled."
+    },
+    {
+     "file": "shots/form-end-phone.jpg",
+     "alt": "The end of the estimate form on a phone, with the text-message box below the send button",
+     "caption": "Today: a clearly worded text-message box, below the send button. Test whether the tick reaches you. Redrawn to hide the business."
+    },
+    {
+     "file": "shots/suggested-form.jpg",
+     "alt": "A suggested short form: name, phone, town, what you need, an optional text-message box and then the send button",
+     "caption": "A suggestion: fewer fields, a phone number, and the same consent wording above the button, marked optional, with the answer sent to you."
+    }
+   ],
+   "charts": [],
+   "tables": [
+    {
+     "title": "Small fixes to hand to whoever runs the website",
+     "columns": [
+      "Where",
+      "Now",
+      "Change to"
+     ],
+     "rows": [
+      [
+       "Top of every page, on phones",
+       "Logo and menu icon",
+       "Add a 'Call' button that stays on screen"
+      ],
+      [
+       "'Start Today' box on the home page",
+       "Sticks out past the edge",
+       "Keep it inside the photo on phones"
+      ],
+      [
+       "Text-message box on the form",
+       "Clear wording. In the code, the tick isn't among the details sent",
+       "Keep the wording. Optional, above the button, and sent with each request"
+      ],
+      [
+       "Name, phone and email on the form",
+       "The code doesn't check that they're filled in",
+       "Ask for a name and at least one way to reply"
+      ],
+      [
+       "Four 'Learn more' links",
+       "All open the form",
+       "Each opens that service's own page, once written"
+      ],
+      [
+       "'How we work', step two",
+       "Planing",
+       "Planning"
+      ],
+      [
+       "'How we work', step four",
+       "Installation in complete",
+       "Installation is complete"
+      ]
+     ],
+     "us_row": null,
+     "note": "",
+     "e": [
+      "E1",
+      "E2",
+      "E5",
+      "E61"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F6",
+     "title": "On a phone, the number is about 15 screens down",
+     "text": "The first screen on a phone has a button to the form and a menu icon. Outside the menu, the first tappable phone number is about 15 screens down.",
+     "matters": "Someone with a leaking roof wants to call, not fill in a form.",
+     "how": "Seen at 390 pixels wide, a common phone width.",
+     "sure": "High",
+     "wrong_if": "the menu is counted. The number is inside it, one tap away.",
+     "actions": [
+      "A8"
+     ],
+     "no_action": "",
+     "e": [
+      "E5"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F7",
+     "title": "The page slides sideways on a phone",
+     "text": "The home page is 31 pixels wider than a 390-pixel phone, because the 'Start Today' box sticks out. That pushes the menu icon against the edge of the screen.",
+     "matters": "It feels broken, and it's a small fix. The contact and Example Gives pages don't have the problem.",
+     "how": "Seen. Measured in Chrome at phone size.",
+     "sure": "High",
+     "wrong_if": "a particular phone hides the overflow.",
+     "actions": [
+      "A8"
+     ],
+     "no_action": "",
+     "e": [
+      "E5"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F8",
+     "title": "The consent box is clear, but the tick may not reach you",
+     "text": "The form shows a well-worded text-message box, with links to the privacy and SMS policies. In the page's code, though, the tick isn't among the details sent when someone presses the button. The code also doesn't check that a name, email or phone was filled in, so a request could arrive with no way to reply.",
+     "matters": "You may have no record of who agreed to texts. A test tells for sure: send one form with the box ticked and one without, then compare what arrives. Until then, call or email people instead of texting them.",
+     "how": "Seen, by reading the page's code. We didn't send the form, so we can't see what arrives or what the server adds.",
+     "sure": "Medium",
+     "wrong_if": "your two test forms arrive with the answer shown.",
+     "actions": [
+      "A8",
+      "A9"
+     ],
+     "no_action": "",
+     "e": [
+      "E2",
+      "E61"
+     ],
+     "absence": {
+      "searched": "Read the page's send code for any check of the box, or any detail that carries the tick. The form was not sent.",
+      "confidence": "Medium",
+      "normal": "Not explained by age."
+     }
+    },
+    {
+     "id": "F9",
+     "title": "'Learn more' doesn't teach anyone anything",
+     "text": "All four 'Learn more' links open the contact form. A person who wants to know about siding is asked for their name instead.",
+     "matters": "This is a slow, careful purchase. People read first and call later.",
+     "how": "Seen. We checked where each link goes.",
+     "sure": "High",
+     "wrong_if": "the links have changed since December 29, 2026.",
+     "actions": [
+      "A8",
+      "A14"
+     ],
+     "no_action": "",
+     "e": [
+      "E1"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F10",
+     "title": "The first words don't say who, what or where",
+     "text": "The biggest words on the page are the slogan. The services come in smaller type, and the towns are described only as two states. You, the best reason to choose this firm, appear much further down.",
+     "matters": "A stranger decides in seconds. A company run by its named owner is something the largest rivals can't easily say.",
+     "how": "Seen on a phone and a computer.",
+     "sure": "High",
+     "wrong_if": "the slogan is already well known locally.",
+     "actions": [
+      "A10"
+     ],
+     "no_action": "",
+     "e": [
+      "E1",
+      "E5"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F11",
+     "title": "Six of the seven photos are stock",
+     "text": "Six home page photos and the two background videos come from a stock library. One picture is of you.",
+     "matters": "Exteriors are bought with the eyes. The stock photos do the job for now, but they can't show your work.",
+     "how": "Seen. We checked where each picture loads from. We confirmed that the photo is of you.",
+     "sure": "High",
+     "wrong_if": "some of the library pictures turn out to show your own work.",
+     "actions": [
+      "A17"
+     ],
+     "no_action": "",
+     "e": [
+      "E10"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F12",
+     "title": "Speed is fine, but the page is heavy",
+     "text": "In one lab test on a simulated phone, the main content appeared after 3.4 seconds. The whole page weighs about 24 MB, probably because of the two background videos.",
+     "matters": "It isn't urgent. Showing a still picture on phones would save people's data.",
+     "how": "Seen. A lab test, not real visitors. The link to the videos is our reasoning.",
+     "sure": "Medium",
+     "wrong_if": "the videos aren't loaded on real phones.",
+     "actions": [
+      "A8"
+     ],
+     "no_action": "",
+     "e": [
+      "E6",
+      "E10"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "title": "Search engines (SEO)",
+   "intro": "The site is open to search engines, but there's little on it for them to show. Four services share one page, and no town except Eastmere is named.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [
+    {
+     "title": "What came up when we searched like a buyer",
+     "columns": [
+      "Phrase",
+      "Who came up",
+      "What it tells us"
+     ],
+     "rows": [
+      [
+       "best roofing siding window replacement contractor Eastmere RI",
+       "Angi, HomeAdvisor, BBB, Today's Homeowner, Rival A",
+       "Lists win. Be on the free ones"
+      ],
+      [
+       "who is the best roofing contractor in Eastmere Rhode Island",
+       "Today's Homeowner, Angi, Rival W, HomeAdvisor",
+       "Reviews and lists decide"
+      ],
+      [
+       "roof replacement contractor Shoreline Eastmere Harborton Westbrook",
+       "Angi, Today's Homeowner, Fixr, GAF, HomeAdvisor",
+       "Maker lists show up too"
+      ],
+      [
+       "replacement windows and siding, RI and Southeastern MA",
+       "HomeAdvisor, Angi, Rival A, Rival B, Rival X",
+       "Established firms hold this"
+      ],
+      [
+       "roof replacement Millbrook, Oakridge, Fairmont MA",
+       "HomeAdvisor, Angi, Today's Homeowner, GAF",
+       "Few local firms' own pages"
+      ],
+      [
+       "James Hardie siding contractor Rhode Island",
+       "James Hardie's list, Rival A, Rival Z",
+       "The maker's list is the way in"
+      ],
+      [
+       "how much does a new roof cost in Rhode Island",
+       "This Old House, Rival W, calculators",
+       "An honest local guide can compete"
+      ],
+      [
+       "front door replacement installer Rhode Island Shoreline",
+       "Angi, BBB, HomeAdvisor, Modernize",
+       "An opening: no local firm's page"
+      ],
+      [
+       "vinyl or fiber cement siding, coastal Rhode Island",
+       "Angi, Bob Vila, Rival Y",
+       "An opening for local advice"
+      ]
+     ],
+     "us_row": null,
+     "note": "Searched once each on December 29, 2026 with a tool that isn't local. This is a snapshot, not a ranking. Example Exteriors came up for none of the nine.",
+     "e": [
+      "E25"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F13",
+     "title": "No service has a page of its own",
+     "text": "The sitemap has four pages: home, contact, Example Gives and the text-message policy. Roofing, siding, windows and doors are short blocks on the home page.",
+     "matters": "Search engines match a question to a page. Rival C links 24 service pages from its home page.",
+     "how": "Seen. We read the sitemap and every link on the pages.",
+     "sure": "High",
+     "wrong_if": "there are pages that nothing links to.",
+     "actions": [
+      "A14"
+     ],
+     "no_action": "",
+     "e": [
+      "E7",
+      "E28"
+     ],
+     "absence": {
+      "searched": "Read the whole sitemap and every link on the five pages.",
+      "confidence": "High",
+      "normal": "Normal at this age. It's still the biggest thing to build."
+     }
+    },
+    {
+     "id": "F14",
+     "title": "It didn't come up in nine buyer searches",
+     "text": "We searched nine phrases a homeowner might use. Example Exteriors appeared for none of them. Directories took most of the space.",
+     "matters": "A site registered in December 2026 has had little time. The useful part is what does come up, because it shows where the openings are.",
+     "how": "Search. One search each in our own tool, which isn't local.",
+     "sure": "Medium",
+     "wrong_if": "a local person's results differ. Search on a phone in Eastmere to compare.",
+     "actions": [
+      "A14",
+      "A23",
+      "A27"
+     ],
+     "no_action": "",
+     "e": [
+      "E25",
+      "E8"
+     ],
+     "absence": {
+      "searched": "One search for each of nine phrases in our search tool on December 29, 2026. The phrases are in the table above.",
+      "confidence": "Medium",
+      "normal": "Normal at this age."
+     }
+    },
+    {
+     "id": "F15",
+     "title": "Front doors and cost questions are the openings",
+     "text": "For front doors in the Shoreline, only directories and lead-selling pages came up. For roof costs, one local rival's guides came up alongside calculators.",
+     "matters": "A clear local page has less to beat there than in 'best roofer' searches.",
+     "how": "Search. We looked at who came up, not at how many people search.",
+     "sure": "Low",
+     "wrong_if": "local results already include good pages we couldn't see.",
+     "actions": [
+      "A23",
+      "A14"
+     ],
+     "no_action": "",
+     "e": [
+      "E25"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "title": "Local search and maps",
+   "intro": "This is where most of the first customers who don't know you are likely to come from. The key piece, a Google Business Profile, wasn't found. It has to wait for the registrations.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [
+    {
+     "title": "When homes in Harbor County, Rhode Island were built",
+     "unit": "homes",
+     "items": [
+      {
+       "label": "Before 1980",
+       "value": 16503,
+       "us": true
+      },
+      {
+       "label": "1980 to 1989",
+       "value": 2383
+      },
+      {
+       "label": "1990 to 1999",
+       "value": 1087
+      },
+      {
+       "label": "2000 to 2009",
+       "value": 1108
+      },
+      {
+       "label": "Since 2010",
+       "value": 476
+      }
+     ],
+     "note": "Homes in Eastmere, Westbrook and Harborton by the decade they were built. Massachusetts has a Harbor County too, which isn't counted here. It shows an older housing stock. It doesn't show how many need a new roof, siding or windows. Survey estimates.",
+     "e": [
+      "E42"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Who shows up on Google Maps",
+     "columns": [
+      "Search",
+      "First names shown",
+      "Google reviews"
+     ],
+     "rows": [
+      [
+       "roofing contractor, Eastmere RI",
+       "Rival D, Rival E, Rival H",
+       "226, 13 and 16"
+      ],
+      [
+       "windows and siding, Eastmere RI",
+       "Rival A, Rival F, Rival H",
+       "820, 3 and 16"
+      ],
+      [
+       "roofing contractor, Millbrook MA",
+       "Rival P and Rival Q (both paid), then Rival D",
+       "Not compared"
+      ],
+      [
+       "siding contractor, Port Ellis RI",
+       "Rival A, Rival O, Rival T",
+       "Not compared"
+      ],
+      [
+       "window replacement, Harborton RI",
+       "Rival G, Rival F (listed twice)",
+       "6, then 3 and 10"
+      ]
+     ],
+     "us_row": null,
+     "note": "One signed-out view of each on December 29, 2026. Results change with the searcher's location, so this isn't a ranking.",
+     "e": [
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F16",
+     "title": "No Google Business Profile was found",
+     "text": "The profile puts a local firm on Google Maps, and it's where its reviews live. We saw none on the first page for your name, and none of the 18 Maps results we saw for your two names had your phone number.",
+     "matters": "Without it, you can't appear on the map or collect Google reviews. It counts as promotion, so it comes right after the registrations, not before.",
+     "how": "Told and Seen, in a signed-out view.",
+     "sure": "Medium",
+     "wrong_if": "a profile exists but is waiting for verification, or is hidden.",
+     "actions": [
+      "A12"
+     ],
+     "no_action": "",
+     "e": [
+      "E15",
+      "E19"
+     ],
+     "absence": {
+      "searched": "Google Maps searches for the trade name and the legal name with Eastmere, and our own Google search.",
+      "confidence": "Medium",
+      "normal": "Normal at this age. It has to wait until a registration covers the trade name."
+     }
+    },
+    {
+     "id": "F17",
+     "title": "The towns next door look easier than 'all of Rhode Island'",
+     "text": "In our Maps searches, window replacement in Harborton showed only three listings, two of them the same firm. Millbrook already had two paid listings on top.",
+     "matters": "A small firm can become known in a few towns. Rival A has 820 Google reviews, so competing with it everywhere at once would be slow.",
+     "how": "Seen. One signed-out view of each search, so treat it as a hint.",
+     "sure": "Low",
+     "wrong_if": "people nearby see more firms than we did.",
+     "actions": [
+      "A12",
+      "A27",
+      "A19",
+      "A21"
+     ],
+     "no_action": "",
+     "e": [
+      "E24",
+      "E22",
+      "E21"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F18",
+     "title": "The free listings need checking and claiming",
+     "text": "We saw no BBB listing. We couldn't check Yelp, Houzz, Angi, Nextdoor, Apple Maps or Bing.",
+     "matters": "Directories came up in most of our buyer searches, so a free listing there can be seen before your own site is.",
+     "how": "Told, and partly not checked.",
+     "sure": "Low",
+     "wrong_if": "you have already set some up.",
+     "actions": [
+      "A10",
+      "A24"
+     ],
+     "no_action": "",
+     "e": [
+      "E18",
+      "E25"
+     ],
+     "absence": {
+      "searched": "We searched the BBB. The other sites were not checked by anyone.",
+      "confidence": "Low",
+      "normal": "Normal at this age."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI search (ChatGPT, Google's AI and others)",
+   "intro": "AI assistants can read the site today. What's missing is something worth quoting: prices, credentials, towns and proof.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [
+    {
+     "title": "Is the site ready for AI search?",
+     "columns": [
+      "Check",
+      "Result",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "May assistants' crawlers read it?",
+       "Yes, all of them",
+       "Nothing"
+      ],
+      [
+       "Is the text in the page itself?",
+       "Yes",
+       "Nothing"
+      ],
+      [
+       "Does it say what, where and who?",
+       "Partly: four services, one town, your name",
+       "List the towns"
+      ],
+      [
+       "Does it state credentials?",
+       "No numbers seen",
+       "Add each one once it covers the trade name"
+      ],
+      [
+       "Does it answer cost questions?",
+       "No prices seen",
+       "Publish honest ranges"
+      ],
+      [
+       "Are the facts the same everywhere?",
+       "Two names, and two versions of your experience",
+       "One fact sheet"
+      ],
+      [
+       "Do assistants recommend it?",
+       "Not tested",
+       "Ask the question in Open questions"
+      ]
+     ],
+     "us_row": null,
+     "note": "Nobody has asked the assistants yet. We are an AI too, so our own answer wouldn't count as a test.",
+     "e": [
+      "E1",
+      "E4",
+      "E7",
+      "E13",
+      "E52"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F19",
+     "title": "The door is open to AI search",
+     "text": "The site's rules allow every crawler, including the one ChatGPT uses for search. The words are in the page itself, not added later by scripts, so simple crawlers can read them.",
+     "matters": "It's the first thing AI search needs, and there's nothing to fix.",
+     "how": "Seen. We read robots.txt and the raw page.",
+     "sure": "High",
+     "wrong_if": "the website host blocks some crawlers in a way robots.txt doesn't show.",
+     "actions": [],
+     "no_action": "Nothing to do. Keep it this way when the site changes.",
+     "e": [
+      "E7",
+      "E54"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F20",
+     "title": "Few facts an assistant could repeat",
+     "text": "The site doesn't give a price range, a registration number, insurance, a warranty, product brands or a list of towns. The hidden details that machines read also name the organization 'example.com'.",
+     "matters": "Assistants tend to repeat plain facts and the pages other sites trust. The same missing facts would help human buyers too.",
+     "how": "Seen. We read the text and the hidden details on the home page.",
+     "sure": "High",
+     "wrong_if": "the facts are inside pictures we didn't read.",
+     "actions": [
+      "A15",
+      "A14",
+      "A24"
+     ],
+     "no_action": "",
+     "e": [
+      "E1",
+      "E52"
+     ],
+     "absence": {
+      "searched": "Read all the text and the structured data on the home page.",
+      "confidence": "High",
+      "normal": "Normal at this age. The registration number is the exception."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ads",
+   "title": "Ads",
+   "intro": "Don't buy ads yet. The two biggest rivals run many, and every click would land on a page that isn't ready. Below is what they say, and a small test for later.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [
+    {
+     "title": "Who advertises on Google, and what they say",
+     "columns": [
+      "Business",
+      "Ads on record",
+      "What the ads say"
+     ],
+     "rows": [
+      [
+       "Example Exteriors",
+       "0",
+       "Nothing yet"
+      ],
+      [
+       "Rival A (large group)",
+       "About 200, all brands",
+       "Roof estimates in Rhode Island after wear or storms; long experience"
+      ],
+      [
+       "Rival B",
+       "53",
+       "Review score, more than 76 years in business, free estimates, price matching, one-day showers"
+      ],
+      [
+       "Rival C",
+       "1",
+       "180 reviews, 12 years in business, senior and veteran discounts"
+      ],
+      [
+       "Rival D",
+       "0",
+       "Nothing found under its web address"
+      ]
+     ],
+     "us_row": 0,
+     "note": "Google ads only, United States, any date. Facebook and Instagram ads haven't been checked.",
+     "e": [
+      "E29",
+      "E30",
+      "E31",
+      "E32"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F21",
+     "title": "The big rivals advertise. The small ones mostly don't",
+     "text": "Rival B has 53 Google ads on record and The group that owns Rival A has about 200 across all its brands. Rival C has one. Rival D has none under its web address, and neither does Example Exteriors.",
+     "matters": "Large budgets chase broad searches. A small one should stay narrow: one service, a few towns.",
+     "how": "Seen. The counts cover any date and the whole United States. The spend isn't public, so we don't guess at it.",
+     "sure": "High",
+     "wrong_if": "a rival advertises under another web address or company name.",
+     "actions": [
+      "A25",
+      "A28"
+     ],
+     "no_action": "",
+     "e": [
+      "E29",
+      "E30",
+      "E31",
+      "E32"
+     ],
+     "absence": {
+      "searched": "Looked up each web address in Google's Ads Transparency Center, United States, any date.",
+      "confidence": "High",
+      "normal": "Normal at this age."
+     }
+    },
+    {
+     "id": "F22",
+     "title": "They sell years, scores and price",
+     "text": "The ads we saw lean on time in business, review scores, free estimates and matching a rival's price. None of the ones we opened named an owner.",
+     "matters": "Example Exteriors can't win on years or review counts yet. It can say who runs the company.",
+     "how": "Seen. We looked at the ads on the first page of each result, not all of them.",
+     "sure": "Medium",
+     "wrong_if": "other ads in the same accounts say it.",
+     "actions": [
+      "A10",
+      "A25",
+      "A29"
+     ],
+     "no_action": "",
+     "e": [
+      "E30",
+      "E31",
+      "E32"
+     ],
+     "absence": {
+      "searched": "Read the ads on the first page of results for each firm in Google's Ads Transparency Center.",
+      "confidence": "Low",
+      "normal": "Normal at this age."
+     }
+    },
+    {
+     "id": "F23",
+     "title": "Paid leads can wait",
+     "text": "Directories sell the same homeowner to several firms. With little time and no reviews, that's a hard contest to win.",
+     "matters": "The money goes further on a finished profile, signs and photos.",
+     "how": "Inferred, from your time and money and from who comes up in searches.",
+     "sure": "Medium",
+     "wrong_if": "you need work urgently and can answer within minutes.",
+     "actions": [],
+     "no_action": "No action now. Look again once you have reviews and spare hours.",
+     "e": [
+      "E48",
+      "E25"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "title": "Social media and video",
+   "intro": "Both accounts are live and look the part. Pause them until the registrations are settled, then fill them with real jobs.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [
+    {
+     "title": "Six posts to start with",
+     "columns": [
+      "Post",
+      "Picture",
+      "Point of it"
+     ],
+     "rows": [
+      [
+       "Why I started Example Exteriors",
+       "You at work, not stock",
+       "Introduces the owner"
+      ],
+      [
+       "Three signs a roof has a year left",
+       "Close-up of worn shingles",
+       "Useful, easy to share"
+      ],
+      [
+       "What happens on day one of a roof job",
+       "Dumpster, tarps, clean yard",
+       "Calms the main worry"
+      ],
+      [
+       "Vinyl or fiber cement near the water?",
+       "Material samples in your hands",
+       "Matches a question people search"
+      ],
+      [
+       "Meet one Example Gives partner",
+       "Their photo, with permission",
+       "Reaches their community"
+      ],
+      [
+       "A finished job, with the story",
+       "Before and after from the same spot",
+       "Proof"
+      ]
+     ],
+     "us_row": null,
+     "note": "One a week is enough, starting once the registrations are settled. Post the same thing on Facebook and Instagram.",
+     "e": [
+      "E56"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F24",
+     "title": "Two accounts are up and posting, which needs a pause",
+     "text": "Facebook has 65 followers and Instagram has none yet. Both use the same logo and are being posted to.",
+     "matters": "It's a sound start. But posts that promote the work count as advertising in Rhode Island, so hold them until the registrations are settled.",
+     "how": "Told. Facebook and Instagram don't let our tools in, so we looked.",
+     "sure": "High",
+     "wrong_if": "the counts have changed since December 29, 2026.",
+     "actions": [
+      "A1",
+      "A4",
+      "A22"
+     ],
+     "no_action": "",
+     "e": [
+      "E16",
+      "E11"
+     ],
+     "absence": {
+      "searched": "We opened both pages and read the follower counts.",
+      "confidence": "High",
+      "normal": "Normal at this age."
+     }
+    },
+    {
+     "id": "F25",
+     "title": "The website links to only one of them",
+     "text": "The site links to Facebook but not to Instagram.",
+     "matters": "It's a quick fix, and it also helps Google connect the accounts to the business.",
+     "how": "Seen. We read every link on the five pages.",
+     "sure": "High",
+     "wrong_if": "the link is added by a script we didn't see.",
+     "actions": [
+      "A10"
+     ],
+     "no_action": "",
+     "e": [
+      "E7",
+      "E16"
+     ],
+     "absence": {
+      "searched": "Read every link on the home, contact, Example Gives, privacy and text-message pages.",
+      "confidence": "High",
+      "normal": "Not explained by age. The account already exists."
+     }
+    }
+   ]
+  },
+  {
+   "id": "reviews",
+   "title": "Reviews and reputation",
+   "intro": "There are no reviews yet, and there couldn't be: no job is finished under this name. What matters is having the habit ready before the first one is.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [
+    {
+     "title": "Google reviews: the names a Eastmere homeowner sees",
+     "unit": "reviews",
+     "items": [
+      {
+       "label": "Rival B",
+       "value": 907
+      },
+      {
+       "label": "Rival A",
+       "value": 820
+      },
+      {
+       "label": "Rival D",
+       "value": 226
+      },
+      {
+       "label": "Rival O",
+       "value": 198
+      },
+      {
+       "label": "Rival C",
+       "value": 189
+      },
+      {
+       "label": "Rival H",
+       "value": 16
+      },
+      {
+       "label": "Rival E",
+       "value": 13
+      },
+      {
+       "label": "Example Exteriors",
+       "value": 0,
+       "shown": "0, too new",
+       "us": true
+      }
+     ],
+     "note": "Google's review counts on December 29, 2026. They show how long and how often firms have asked, not who does better work.",
+     "e": [
+      "E20",
+      "E21"
+     ]
+    }
+   ],
+   "tables": [],
+   "findings": [
+    {
+     "id": "F26",
+     "title": "The local bar is high in quality, but reachable in number",
+     "text": "Around Eastmere, nearly every firm with reviews scores 4.8 or better on Google. The number of reviews ranges from 0 to 907. Several firms on the first page have 16 or fewer.",
+     "matters": "You don't need hundreds to look like a real choice. You need the first ones to be genuine, recent and detailed.",
+     "how": "Seen on Google Maps for two Eastmere searches. We didn't read the reviews themselves.",
+     "sure": "High",
+     "wrong_if": "the counts have moved since December 29, 2026.",
+     "actions": [
+      "A18"
+     ],
+     "no_action": "",
+     "e": [
+      "E20",
+      "E21"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "partners",
+   "title": "Referrals, partners and email",
+   "intro": "This is your strongest lane, and it suits a small budget. Example Gives is an idea rivals can't copy overnight, because it runs on real relationships.",
+   "skipped": "",
+   "e": [],
+   "images": [
+    {
+     "file": "shots/sign-hanger.jpg",
+     "alt": "Suggested yard sign and door hanger in Example Exteriors's colors, with the phone number and space for registration numbers",
+     "caption": "A suggestion: a yard sign and door hanger for the first jobs. Fill in the registration numbers before printing. Leave out windows and siding until the lead license is settled."
+    }
+   ],
+   "charts": [],
+   "tables": [
+    {
+     "title": "Who could introduce you, and what's in it for them",
+     "columns": [
+      "Partner",
+      "Why they'd care",
+      "First step"
+     ],
+     "rows": [
+      [
+       "Home inspectors",
+       "They find worn roofs and need someone to send people to",
+       "Offer a same-week look for their clients"
+      ],
+      [
+       "Real estate agents",
+       "A roof question can hold up a sale",
+       "Offer a look and a plain answer within a few days"
+      ],
+      [
+       "Painters and gutter firms",
+       "They're on ladders and see bad siding first",
+       "Swap names, both ways"
+      ],
+      [
+       "Solar installers",
+       "An old roof often has to be replaced first",
+       "Ask who does their roofs today"
+      ],
+      [
+       "Insurance agents",
+       "Clients ask them who to call after a storm",
+       "Leave a one-page introduction"
+      ],
+      [
+       "Church, school and team",
+       "Example Gives supports them",
+       "Give them the one-sentence version"
+      ]
+     ],
+     "us_row": null,
+     "note": "Our suggestions, from how this trade usually works. Nobody has been contacted.",
+     "e": [
+      "E56"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F27",
+     "title": "Example Gives is distinctive, but not ready to pass on",
+     "text": "The page offers $250 to one of six organizations for each referral that becomes a finished job. It also mentions a separate rewards program without explaining it. It doesn't say when the gift is paid, or whether both rewards apply.",
+     "matters": "A pastor or coach needs one clear sentence to repeat. Written terms also protect everyone.",
+     "how": "Seen. We read the whole page.",
+     "sure": "High",
+     "wrong_if": "the terms are handed out in person.",
+     "actions": [
+      "A20"
+     ],
+     "no_action": "",
+     "e": [
+      "E3"
+     ],
+     "absence": {
+      "searched": "Read the whole Example Gives page for terms, timing and the rewards program.",
+      "confidence": "High",
+      "normal": "Not explained by age. The offer is already public."
+     }
+    },
+    {
+     "id": "F28",
+     "title": "Two partners share one address in Millbrook",
+     "text": "The church and the school list the same Millbrook address. That's a ready community in Massachusetts, close to home.",
+     "matters": "It's a natural place to be introduced first, once a registration covers the trade name there.",
+     "how": "Seen on both organizations' own sites. How well you know them is our guess.",
+     "sure": "Medium",
+     "wrong_if": "they are partners in name only.",
+     "actions": [
+      "A13",
+      "A20",
+      "A21"
+     ],
+     "no_action": "",
+     "e": [
+      "E57",
+      "E3"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F29",
+     "title": "Makers' lists are a free way in",
+     "text": "Makers publish lists of contractors, and those lists came up in our searches. James Hardie's now asks a homeowner for a ZIP code and groups contractors by level. Its entry membership is free. GAF asks for at least 3 years in business.",
+     "matters": "It adds a credential and a listing where buyers already look. Start with those open to a new firm.",
+     "how": "Search. We couldn't open most of the makers' program pages.",
+     "sure": "Medium",
+     "wrong_if": "the programs have changed. Ask each maker's local representative.",
+     "actions": [
+      "A26"
+     ],
+     "no_action": "",
+     "e": [
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F30",
+     "title": "Email is set up safely",
+     "text": "Mail runs on Microsoft 365, with two of the three standard protections in place against people faking your address. The third can't be seen from outside.",
+     "matters": "Estimates and invoices are less likely to land in junk, and nobody has to fix it.",
+     "how": "Seen in public records.",
+     "sure": "High",
+     "wrong_if": "the third protection, DKIM, is switched off.",
+     "actions": [],
+     "no_action": "Nothing to do. Keep these settings if the email or website host changes.",
+     "e": [
+      "E9",
+      "E59"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "competitors",
+   "title": "Competitors and market",
+   "intro": "You're up against two large firms with hundreds of reviews and several good family firms. None of the three rival home pages we read leads with a named owner.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [
+    {
+     "title": "The same checks for everyone",
+     "columns": [
+      "",
+      "Example Exteriors",
+      "Rival A",
+      "Rival D",
+      "Rival C",
+      "Rival B"
+     ],
+     "rows": [
+      [
+       "In business",
+       "Since December 2026",
+       "Since 1983",
+       "Since 1995",
+       "Since 2014",
+       "Ads say more than 76 years"
+      ],
+      [
+       "Google rating and reviews",
+       "None yet",
+       "4.9 from 820",
+       "4.9 from 226",
+       "4.9 from 189",
+       "4.7 from 907"
+      ],
+      [
+       "Owned by",
+       "Sam Porter",
+       "Large group",
+       "Family",
+       "Family",
+       "Not checked"
+      ],
+      [
+       "Registration number on its site",
+       "Not seen",
+       "Not seen on its home page",
+       "Yes, five of them",
+       "Says licensed; no number seen",
+       "Not checked"
+      ],
+      [
+       "Separate service pages",
+       "None",
+       "One services page seen",
+       "Several",
+       "24",
+       "Not checked"
+      ],
+      [
+       "Warranty or payment promise",
+       "None seen",
+       "Pay when the job is complete",
+       "Workmanship warranty",
+       "10-year labor warranty",
+       "Not checked"
+      ],
+      [
+       "Maker credentials",
+       "None seen",
+       "James Hardie Elite Preferred, from a search result",
+       "CertainTeed ShingleMaster Premier",
+       "Owens Corning, on its own word",
+       "Not checked"
+      ],
+      [
+       "Google ads on record",
+       "0",
+       "About 200 for the whole group",
+       "0",
+       "1",
+       "53"
+      ]
+     ],
+     "us_row": null,
+     "note": "Rival B's website refused our tools, so only its map listing and ads are shown. For rivals we read the home page and a few others, less than we read of Example Exteriors's.",
+     "e": [
+      "E8",
+      "E20",
+      "E21",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E48"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F31",
+     "title": "Rival A is now part of a larger group",
+     "text": "Rival A has served the area since 1983 and has 820 Google reviews. Its site says it's now backed by a larger group, and that customers pay only when the job is complete.",
+     "matters": "It leaves room for a plain contrast: locally owned, and run by its owner. Payment on completion is a strong promise that you need an answer to.",
+     "how": "Seen on Rival A's own site and Google Maps.",
+     "sure": "High",
+     "wrong_if": "the group leaves day-to-day work entirely local.",
+     "actions": [
+      "A10",
+      "A6"
+     ],
+     "no_action": "",
+     "e": [
+      "E26",
+      "E21"
+     ],
+     "absence": null
+    },
+    {
+     "id": "F32",
+     "title": "The family firms are the closer comparison",
+     "text": "Rival D and Rival C also call themselves family owned. Both show more proof: license numbers and a map of jobs at one, 24 service pages and a 10-year labor warranty at the other.",
+     "matters": "'Family owned' alone won't set Example Exteriors apart. Named owner, written warranty, credentials and photos can.",
+     "how": "Seen on their own sites.",
+     "sure": "High",
+     "wrong_if": "buyers compare you with firms we didn't look at.",
+     "actions": [
+      "A15",
+      "A17",
+      "A6"
+     ],
+     "no_action": "",
+     "e": [
+      "E27",
+      "E28"
+     ],
+     "absence": null
+    }
+   ]
+  },
+  {
+   "id": "tracking",
+   "title": "Tracking and time",
+   "intro": "Nothing yet tells you which effort brings in calls. A notebook and two free tools are enough for the first year.",
+   "skipped": "",
+   "e": [],
+   "images": [],
+   "charts": [],
+   "tables": [
+    {
+     "title": "The year on one page",
+     "columns": [
+      "When",
+      "Main job",
+      "Your hours",
+      "Money",
+      "Done when"
+     ],
+     "rows": [
+      [
+       "First 30 days",
+       "Names, registrations, insurance, contract. Site fixed, wording ready, nothing promoted",
+       "About 27, or 6 a week",
+       "Insurance, class, state and lawyer's fees: ask for quotes",
+       "Each registration shows the trading name, or you have the office's answer in writing"
+      ],
+      [
+       "Days 31 to 60",
+       "Lead license, Google profile, first conversations, service pages",
+       "About 23, or 5 a week",
+       "Lead class and license, a few hours of website work",
+       "People can find, check and call you, and the first estimates are out"
+      ],
+      [
+       "Days 61 to 90",
+       "Neighbors, partners, Example Gives, cost guide, a small ad test",
+       "About 14, or 3 a week",
+       "Signs, and $600 if you test ads",
+       "You know where every call came from"
+      ],
+      [
+       "Months 4 to 12",
+       "Repeat what worked, drop the rest",
+       "About 10 for new steps, plus an hour or two most weeks",
+       "Depends on what worked",
+       "A yearly review with real numbers"
+      ]
+     ],
+     "us_row": null,
+     "note": "Your own hours only, not work on roofs or visits for estimates. They're our estimates, added up from the plan. Each stage starts when the one before is cleared, not on a fixed date: the states set the pace. At 3 hours a week, the first stage takes about 9 weeks.",
+     "e": [
+      "E56"
+     ]
+    }
+   ],
+   "findings": [
+    {
+     "id": "F33",
+     "title": "No way to see what's working was found",
+     "text": "We found no Google Analytics or Meta code. GoDaddy's own counter runs, so basic visitor numbers may be in your GoDaddy account.",
+     "matters": "With little time to spend, you need to know what to stop.",
+     "how": "Seen. We read the code of all five pages and what loaded on the home page before any cookie choice.",
+     "sure": "Medium",
+     "wrong_if": "a tag loads only after someone accepts cookies.",
+     "actions": [
+      "A9",
+      "A30"
+     ],
+     "no_action": "",
+     "e": [
+      "E53"
+     ],
+     "absence": {
+      "searched": "Searched the code of all five pages for Google Analytics, Tag Manager and Meta tags, and watched what loaded on the home page before a cookie choice.",
+      "confidence": "Medium",
+      "normal": "Not explained by age. Tracking only counts from the day it's switched on."
+     }
+    },
+    {
+     "id": "F34",
+     "title": "What to leave alone this year",
+     "text": "TikTok, a podcast, a paid SEO contract, an llms.txt file, bulk town pages, a home show booth and bought leads. Each costs time or money that the steps in this plan would use better.",
+     "matters": "The plan only works if it stays small.",
+     "how": "Inferred, from your time and money.",
+     "sure": "Medium",
+     "wrong_if": "your time or budget grows.",
+     "actions": [],
+     "no_action": "Nothing to do. Come back to this list in the yearly review.",
+     "e": [
+      "E48"
+     ],
+     "absence": null
+    }
+   ]
+  }
+ ],
+ "plan_intro": "The first stage has nothing that promotes the business: it settles the name, insurance, registrations and contract, and gets the website and wording ready. It takes about 27 hours of your time, so 6 a week to finish in a month, or about 9 weeks at 3 hours a week. Everything after it starts state by state, once a registration covers the trade name there. If a week is busy, do the first unfinished item and nothing else.",
+ "actions": [
+  {
+   "id": "A1",
+   "phase": "30",
+   "title": "Decide today what happens to the website and social pages",
+   "why": "They're already offering estimates in both states. It's better to ask the question yourself than to be asked it.",
+   "owner": "You, then the website person",
+   "effort": "Low, about an hour and a half of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Before you change the site, send the two test forms described in 'Repair the form'. You can't run that test once the site is offline.",
+    "Stop new posts and shares on Facebook and Instagram today, and don't boost anything.",
+    "Send the message below to the Rhode Island Contractors' Registration and Licensing Board, and a similar one to the Massachusetts Home Improvement Contractor office. Keep the answers.",
+    "Know your choices. One: take the site and pages offline until you're registered. Two: replace the site with a plain page that has no services, prices or estimate form. Three: leave them as they are, only if the office says so in writing.",
+    "Until you have an answer, the first choice is the most careful one. Ask your lawyer if you'd rather use the second.",
+    "If a request for an estimate arrives meanwhile, don't quote. Say you'll be in touch once the company's registration is complete."
+   ],
+   "copy": "Hello, my company, Example Remodeling LLC, will trade as Example Exteriors. The LLC takes effect on January 1, 2027 and I am applying for registration. We already have a website and Facebook and Instagram pages. What should we do with them until the registration is issued: take them down, limit what they say, or something else? And may we visit homes or give estimates before then? Thank you, Sam Porter",
+   "measure": "Each office has answered in writing, and the pages match the answer.",
+   "caution": "We can tell you what the rules say, not what they mean for you. The office or your lawyer decides.",
+   "findings": [
+    "F1",
+    "F24"
+   ],
+   "e": []
+  },
+  {
+   "id": "A2",
+   "phase": "30",
+   "title": "Settle one name, one company and the order of the paperwork",
+   "why": "Two states, a trade name, a new company and a registration in your own name have to line up. One meeting can settle the order.",
+   "owner": "You, with a lawyer",
+   "effort": "Medium, about 3 hours of yours",
+   "cost": "Medium: one lawyer's meeting",
+   "impact": "High",
+   "steps": [
+    "Bring the company filing, the Massachusetts certificate and the list below to one meeting.",
+    "Ask about this order. First, the company takes effect on January 1, 2027. Second, the trade name Example Exteriors is filed wherever each state wants it. Third, the company is registered as a contractor in Rhode Island.",
+    "Fourth, for Massachusetts, choose one route. Either the company registers there in its own right with the trade name on the certificate, or the trade name is added to your personal registration and you contract in person. The website names the company, so the first route looks like the better fit.",
+    "Until a state's registration shows the name you trade under, don't use that name there on a quote, sign, profile or contract.",
+    "Write the agreed name and order on one page, and give it to everyone who prints or publishes anything."
+   ],
+   "copy": "Ask your lawyer:\n1. Which name goes on the contracts, insurance and each registration?\n2. Does the Rhode Island company have to register with the Massachusetts Secretary of the Commonwealth?\n3. What should our contract, deposit terms and warranty say in each state?\n4. How should people agree to text messages, and how do we keep the record?\n5. Are the Example Gives donations and referral rewards set up properly?",
+   "measure": "You have one page that says which name goes on which registration, contract and insurance certificate.",
+   "caution": "",
+   "findings": [
+    "F2"
+   ],
+   "e": []
+  },
+  {
+   "id": "A3",
+   "phase": "30",
+   "title": "Put insurance in place, in the company's name",
+   "why": "Rhode Island won't register the company without it, and Massachusetts asks for evidence of it too.",
+   "owner": "You, with an insurance agent",
+   "effort": "Medium, about 3 hours of yours",
+   "cost": "High: ask for three quotes",
+   "impact": "High",
+   "steps": [
+    "Ask an independent agent who insures roofers for quotes in the company's exact legal name. Say that you'll do roofing: some policies leave it out.",
+    "Ask for at least $500,000 of liability and property damage cover, which is Rhode Island's minimum. Ask what $1 million would add, because GAF's program asks for that.",
+    "Ask what workers' compensation you need, for yourself, for employees and for subcontractors.",
+    "Collect a certificate from every subcontractor before they start.",
+    "Put the end dates in your calendar. If the cover lapses, the Rhode Island registration does too."
+   ],
+   "copy": "",
+   "measure": "You have a certificate in the company's name that covers roofing, siding, windows and doors in both states.",
+   "caution": "",
+   "findings": [
+    "F1",
+    "F37"
+   ],
+   "e": []
+  },
+  {
+   "id": "A4",
+   "phase": "30",
+   "title": "Register the company in Rhode Island",
+   "why": "Until this is done, the company can't bid, work or advertise there. It's also something any customer can look up.",
+   "owner": "You",
+   "effort": "High, about 9 hours of yours",
+   "cost": "Medium: class and state fee",
+   "impact": "High",
+   "steps": [
+    "Call the board and ask what's needed today. State pages describe a 5-hour class in person, proof of insurance, the company filing and a $200 fee for two years, but older pages differ.",
+    "Book the class now, because dates can fill up.",
+    "Apply for Example Remodeling LLC once it takes effect on January 1, 2027. Each company needs its own registration, whoever owns it.",
+    "Ask how the trade name Example Exteriors should appear on it.",
+    "When the number arrives, put it on the website, both social pages, estimates, contracts, invoices, the truck and signs."
+   ],
+   "copy": "Example Exteriors, a trade name of Example Remodeling LLC. Rhode Island contractor registration (number).",
+   "measure": "The state lookup shows an active registration for the company, with the trade name dealt with.",
+   "caution": "Say 'registered', not 'licensed'. State law allows a fine for using the word 'license' when you're only registered.",
+   "findings": [
+    "F1",
+    "F24"
+   ],
+   "e": []
+  },
+  {
+   "id": "A5",
+   "phase": "30",
+   "title": "Get the trade name onto a Massachusetts registration",
+   "why": "The registration you have is real, but it only covers Sam Porter. The business can't trade there under another name until that's fixed.",
+   "owner": "You",
+   "effort": "Medium, about 3 hours of yours",
+   "cost": "Medium: filing and registration fees",
+   "impact": "High",
+   "steps": [
+    "Email the state's Home Improvement Contractor office with the question below before you file anything.",
+    "If the company registers: file it with the Secretary of the Commonwealth first if your lawyer says so. Then apply for the company's own registration, with you as the responsible person and the trade name on it.",
+    "If you add the trade name to your own registration instead: get a DBA certificate from the city or town clerk the office names, and send the change through the MA Contractor Hub.",
+    "Report any later change of name or address within 30 days.",
+    "Only then put a Massachusetts number on the website, estimates and signs. It may not be the number you have today."
+   ],
+   "copy": "Hello, I hold registration 000000 as an individual, Sam Porter. My Rhode Island company, Example Remodeling LLC, will trade as Example Exteriors. Which registration has to show which name before we advertise or sign contracts in Massachusetts? Does the company need its own? And what should our website show until then?",
+   "measure": "The state's lookup shows Example Exteriors on an active registration.",
+   "caution": "The law prohibits trading under a name other than the registered one. Let the state office or your lawyer confirm the right route.",
+   "findings": [
+    "F2"
+   ],
+   "e": []
+  },
+  {
+   "id": "A6",
+   "phase": "30",
+   "title": "Have a proper contract ready before the first estimate",
+   "why": "Both states want a written contract for work over $1,000, and each has its own required wording. A clear one also answers Rival A's 'pay when it's done'.",
+   "owner": "You, with the same lawyer",
+   "effort": "Medium, about 2 hours of yours",
+   "cost": "Medium: part of the lawyer's fee",
+   "impact": "High",
+   "steps": [
+    "Ask the lawyer for one contract for each state. Don't copy one from the internet.",
+    "Massachusetts: include dates, a full description, the price, the payment schedule, the registration number, the warranty, the notice of the 3-day right to cancel, and that you will get the permits.",
+    "Massachusetts deposit: no more than one-third of the price, or the actual cost of special-order materials if that's higher.",
+    "Rhode Island: include the registration number, the lien notice, any notice of the right to cancel, and whether insurance is in effect. Ask the board about deposits, because we didn't find a limit.",
+    "Get the permit in the company's name before work starts. Never ask the homeowner to get it."
+   ],
+   "copy": "A deposit when you sign, a payment when the materials arrive, and the last payment only when the job is finished and we've both walked round it.",
+   "measure": "A signed-off contract for each state, with the payment plan on one page.",
+   "caution": "This is a summary of long rules, not the full list. Use the payment wording only once the lawyer has approved it.",
+   "findings": [
+    "F37",
+    "F31",
+    "F32"
+   ],
+   "e": []
+  },
+  {
+   "id": "A7",
+   "phase": "30",
+   "title": "Decide who does the work, and how many jobs you can take",
+   "why": "One late or badly run first job would cost more than a month without marketing. It also tells us how hard to push.",
+   "owner": "You",
+   "effort": "Medium, about 2 hours of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "For Massachusetts, find out who holds the construction supervisor license for roofing, and for windows and siding. If nobody does, ask the state who may supervise and pull the permit.",
+    "For Rhode Island, use only registered subcontractors, and keep a list with their numbers and insurance.",
+    "Work out one normal month: crew days, estimate visits, bad-weather days. Write down the most jobs you can finish well.",
+    "Set a stop rule. When the next free start date is more than six weeks away, pause ads and outreach.",
+    "Choose which service you want most of, by profit for each day of work."
+   ],
+   "copy": "",
+   "measure": "You can say, for each service and state, who does it, under which license, and when you could start.",
+   "caution": "Don't sell a Massachusetts job until you know who can get its permit.",
+   "findings": [
+    "F36",
+    "F37"
+   ],
+   "e": []
+  },
+  {
+   "id": "A8",
+   "phase": "30",
+   "title": "Repair the form and the phone view while the site is quiet",
+   "why": "These are small jobs, and a quiet month is the best time to do them.",
+   "owner": "You for the form test, then whoever runs the website",
+   "effort": "Low, about half an hour of yours",
+   "cost": "Low",
+   "impact": "High",
+   "steps": [
+    "First, test the form yourself: send one with the text-message box ticked and one without, then compare what arrives.",
+    "Form: keep the box and its wording. If the test shows the tick isn't arriving, add it to the message you receive, with the date and the wording shown. Move the box above the button and leave it optional.",
+    "Form: ask for a name and either a phone number or an email before it can be sent.",
+    "Phone: add a 'Call' button to the top bar, and keep the 'Start Today' box inside the photo so that the page stops sliding sideways.",
+    "Correct the two spelling slips, and use still pictures instead of the two videos on phones.",
+    "Repeat the two-form test after the changes, and check that you can tell the messages apart."
+   ],
+   "copy": "",
+   "measure": "Two test messages arrive, and one of them clearly says yes to texts.",
+   "caution": "If the site is offline, make the changes in the draft. Ask the lawyer or the texting provider to approve the consent wording.",
+   "findings": [
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "e": []
+  },
+  {
+   "id": "A9",
+   "phase": "30",
+   "title": "Set up how you answer, and count every inquiry",
+   "why": "The site promises a reply within one business day. A new company gets few inquiries, so each one counts.",
+   "owner": "You",
+   "effort": "Low, about an hour and a half of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "From another phone, call the number and leave a voicemail. Note where it lands and how long it takes.",
+    "Record a greeting with your name and a promise you can keep.",
+    "Call or email people back. Don't text them until you can see in the request that they agreed.",
+    "Make a sheet with six columns: date, name, town, service, how they heard about you, and what happened.",
+    "Ask the website person to connect Google Search Console now, and visitor counting when the site goes back up. Then update the privacy page."
+   ],
+   "copy": "You've reached Sam Porter at Example Exteriors. Please leave your name, number and town, and I'll call you back within one business day.",
+   "measure": "A test call and voicemail reach you the same day, and the sheet has its first row.",
+   "caution": "The greeting uses the trade name, so record it once that name is settled. Until then, use only your own name.",
+   "findings": [
+    "F8",
+    "F33"
+   ],
+   "e": []
+  },
+  {
+   "id": "A10",
+   "phase": "30",
+   "title": "Agree the wording and one fact sheet, but don't publish yet",
+   "why": "With the words agreed now, everything can go live the day the registrations allow it.",
+   "owner": "Example Consulting, with you",
+   "effort": "Low, about an hour of yours",
+   "cost": "Low",
+   "impact": "High",
+   "steps": [
+    "Agree the first-screen wording below. It uses only what the website already says: that the owner runs the company.",
+    "Choose one experience claim you can back up, such as 'In the building trades since 2002', and use it everywhere.",
+    "Put the exact name, phone, website, services, towns and hours on one fact sheet. Leave a space for each registration number.",
+    "Plan the footer link to Instagram next to Facebook, and correct the business name in the site's hidden details.",
+    "Write down the date and the registration that must be in place before each item goes live."
+   ],
+   "copy": "Headline: Roofing, siding, windows and doors from an owner-run company.\nText: I'm Sam Porter, the owner. You get your choices explained and a written price, with no pressure.\n\nPage title: Roofing, Siding, Windows & Doors in Eastmere, RI | Example Exteriors",
+   "measure": "One approved page of wording, marked 'not yet published'.",
+   "caution": "Not for use until a registration covers the trade name. 'Owner-run' is all we can say today. If you'll visit every home yourself, or be on site each day, tell us and we'll add it. Leave out windows and siding until the lead license is settled.",
+   "findings": [
+    "F4",
+    "F5",
+    "F10",
+    "F18"
+   ],
+   "e": []
+  },
+  {
+   "id": "A11",
+   "phase": "60",
+   "title": "Get the firm's lead license before offering work on older homes",
+   "why": "Much of the local housing is old enough for the rules to apply, and a rival already prints its lead license number.",
+   "owner": "You",
+   "effort": "High, about 11 hours of yours",
+   "cost": "Medium: class and license",
+   "impact": "High",
+   "steps": [
+    "Check first whether you or the company already holds a lead license or class certificate.",
+    "Take the Lead Renovator class. Rhode Island's page describes it as 8 hours.",
+    "Apply for the company's own Lead Renovation Firm license in Rhode Island. The certificate is for a person, the license is for the firm, and you need both. One state page says the contractor registration comes first.",
+    "Ask Massachusetts what its own program needs from a firm.",
+    "Until the license arrives, don't offer window, siding or paint-disturbing roof work on homes built before 1978. If you planned to pass that work to a licensed firm, ask the state whether that's allowed.",
+    "Then put the license number in every advertisement for that work."
+   ],
+   "copy": "Was your home built before 1978? Older paint may contain lead. Before any work starts, we'll explain how we check for it and how we keep the dust contained. Lead Renovation Firm license (number).",
+   "measure": "The firm's license is on file for each state where you offer this work, and its number is in your wording.",
+   "caution": "Use these words only once the firm's license is active.",
+   "findings": [
+    "F3"
+   ],
+   "e": []
+  },
+  {
+   "id": "A12",
+   "phase": "60",
+   "title": "Create the Google Business Profile",
+   "why": "It's free, it puts you on the map, and it's where your first reviews can live.",
+   "owner": "You, with Example Consulting",
+   "effort": "Low, about 2 hours of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Wait until a registration covers the trade name. List only towns in a state where that's true.",
+    "Go to google.com/business and sign in with an account you own, not one the website person owns.",
+    "Use exactly 'Example Exteriors'. Adding towns or services to the name breaks Google's rules.",
+    "Choose roofing contractor as the main category, then add siding, windows and doors as you're cleared to offer them.",
+    "Say that you visit customers and leave the home address off. Start with Eastmere, Westbrook, Harborton and Port Ellis, and add Millbrook, Oakridge and Fairmont once Massachusetts is settled.",
+    "Finish the verification Google asks for. It may be a video of your truck, tools and paperwork."
+   ],
+   "copy": "Example Exteriors is an owner-run exterior company in Eastmere, Rhode Island. We replace roofs, siding, windows and doors. Owner Sam Porter started the company so that people get their choices explained and a written price, with no pressure.",
+   "measure": "Searching the business name and Eastmere on a phone shows your box, with the right number.",
+   "caution": "Only for the states where a registration covers the trade name. Add that registration number. Leave out windows and siding until the lead license is settled.",
+   "findings": [
+    "F5",
+    "F16",
+    "F17"
+   ],
+   "e": []
+  },
+  {
+   "id": "A13",
+   "phase": "60",
+   "title": "Have 30 first conversations",
+   "why": "With no reviews and no finished jobs yet, the first work is likely to come from people who already trust you or know someone who does.",
+   "owner": "You",
+   "effort": "Medium, about 4 hours of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Check your lawyer's answers first, then write a list of 30 people: family, friends, neighbors, church, school and the youth sports club.",
+    "Send each one a personal message. Don't send a group message.",
+    "Ask for introductions, not for work.",
+    "Ask the first five customers whether you may photograph the job from start to finish.",
+    "Write down who introduced whom, and thank them the same day."
+   ],
+   "copy": "Hi (name), I've started my own exterior company, Example Exteriors: roofs, siding, windows and doors. Do you know anyone whose house needs a look this year? I'd be grateful for an introduction. Sam, (401) 555-0100. Registration (number).",
+   "measure": "Thirty messages sent, and a note of every reply and introduction.",
+   "caution": "Only for the states where a registration covers the trade name. Add that registration number. Leave out windows and siding until the lead license is settled.",
+   "findings": [
+    "F28"
+   ],
+   "e": []
+  },
+  {
+   "id": "A14",
+   "phase": "60",
+   "title": "Build a page for each service, starting with roofing",
+   "why": "Four services share one page today. Buyers, search engines and AI assistants all look for a page about the exact thing they need.",
+   "owner": "Example Consulting writes, the website person builds",
+   "effort": "Medium, about 2 hours of yours",
+   "cost": "Low",
+   "impact": "High",
+   "steps": [
+    "Write roofing first, then doors, siding and windows. Doors come early because no local installer's page came up for them in our search.",
+    "Use the same order on each: who it's for, signs you need it, choices with pros and cons, what happens each day, what affects the price, warranty.",
+    "End each page with five short questions and answers: cost, time, permits, warranty, lead paint. They're easy for people and AI assistants to quote.",
+    "For siding, compare vinyl and fiber cement near salt water. No Rhode Island page answered that in our search.",
+    "Answer our questions aloud for each page. We'll use your words and correct nothing but the spelling.",
+    "Point each 'Learn more' link to its page, and add them all to the sitemap."
+   ],
+   "copy": "Page title: Roof Replacement in Eastmere & the Shoreline | Example Exteriors\n\nHeading: A new roof, explained before you sign anything\n\nOpening: Not every old roof needs replacing. We'll show you photos of what we find. If it can wait, we'll say so. If it can't, you'll have a written price and a plan for each day of the job.",
+   "measure": "Four new pages are live, linked from the home page, and listed in Search Console.",
+   "caution": "Only for the states where a registration covers the trade name. Add that registration number. Publish the windows and siding pages once the lead license is settled.",
+   "findings": [
+    "F9",
+    "F13",
+    "F14",
+    "F15"
+   ],
+   "e": []
+  },
+  {
+   "id": "A15",
+   "phase": "60",
+   "title": "Put the proof on one page",
+   "why": "Rival D prints five numbers and Rival C a 10-year labor warranty. A careful buyer will look for the same from a new firm.",
+   "owner": "You and Example Consulting",
+   "effort": "Medium, about an hour and a half of yours",
+   "cost": "Low",
+   "impact": "High",
+   "steps": [
+    "Write the workmanship warranty in plain words first: what's covered, for how long, and who to call. Have the lawyer read it.",
+    "List each registration and license with its exact name, number and a link to the state's lookup.",
+    "Name the insurance company, and offer the certificate on request.",
+    "Show the payment plan from the contract.",
+    "Tell your own story since 2002, with two or three real photos.",
+    "Link to the page from every estimate."
+   ],
+   "copy": "Don't take my word for it. Here are our registrations, our insurance and our written warranty, with the links to check each one.",
+   "measure": "Someone can check your registrations and insurance from one page without calling.",
+   "caution": "List only what's active today, under the name it's registered in.",
+   "findings": [
+    "F20",
+    "F32"
+   ],
+   "e": []
+  },
+  {
+   "id": "A16",
+   "phase": "60",
+   "title": "Follow up every estimate three times",
+   "why": "A new firm gives few estimates, so a polite second call is worth more than a new campaign.",
+   "owner": "You",
+   "effort": "Low, about an hour of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Send the written price within two days of the visit.",
+    "Check in on day three, day ten and day thirty, by phone or email.",
+    "If the answer is no, ask what decided it, and write that in the sheet.",
+    "Call anyone who chose 'Planning for 2027' in early March.",
+    "Twice a year, email the people who agreed to hear from you: a winter checklist in October and a storm checklist in April."
+   ],
+   "copy": "Day 3: Did the estimate make sense? Happy to walk through any line of it.\n\nDay 10: Still thinking it over? If another price looks very different, send it to me and I'll explain the gap.\n\nDay 30: I'll close your file for now. If things change, you have my number. Sam",
+   "measure": "No estimate is older than a month without an answer or a note.",
+   "caution": "",
+   "section": "partners",
+   "findings": [],
+   "e": []
+  },
+  {
+   "id": "A17",
+   "phase": "60",
+   "title": "Photograph the first jobs the same way every time",
+   "why": "Rivals show finished work. Six of your seven home page photos are stock, and real local houses are the one thing a library can't sell to anyone else.",
+   "owner": "You, with your phone",
+   "effort": "Low, about an hour of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Get permission in writing before the first photo, and keep house numbers and people out of the picture.",
+    "Take the same five shots: front before, the problem up close, work under way, front after from the same spot, and clean yard.",
+    "Write three sentences: what was wrong, what the customer chose and why, and how long it took.",
+    "Post it on the matching service page, Google and Facebook, with the registration number.",
+    "Replace the stock photos one at a time as real ones arrive."
+   ],
+   "copy": "(Town), house built in (year). What was wrong: (one sentence). What the owner chose and why: (one sentence). How long it took: (number) days.",
+   "measure": "One finished job appears in three places with before and after photos.",
+   "caution": "",
+   "findings": [
+    "F11",
+    "F32"
+   ],
+   "e": []
+  },
+  {
+   "id": "A18",
+   "phase": "60",
+   "title": "Ask every customer for a review, the same way",
+   "why": "A handful of honest, recent reviews would already put you alongside several firms on the first page.",
+   "owner": "You",
+   "effort": "Low, about half an hour of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Ask on the last day, face to face, when you walk round the job together.",
+    "Send the link that evening by email, or by text if they agreed to texts. Ask everyone, happy or not.",
+    "Reply to each review within two days, and thank them for something specific.",
+    "If someone is unhappy, call first. Then reply calmly in public.",
+    "Keep reviews and Example Gives apart. Never offer a gift or donation for a review."
+   ],
+   "copy": "Thank you for trusting us with your home. If you have a minute, would you leave an honest review? It helps people nearby decide. (link) Sam",
+   "measure": "Every finished job has a request on record, and every review has a reply.",
+   "caution": "Google doesn't allow rewards for reviews, asking only happy customers, or suggesting what to write.",
+   "findings": [
+    "F26"
+   ],
+   "e": []
+  },
+  {
+   "id": "A19",
+   "phase": "90",
+   "title": "Meet the neighbors on every job",
+   "why": "The houses next door are often the same age, with the same roof. It costs almost nothing to say hello.",
+   "owner": "You",
+   "effort": "Low, about an hour and a half of yours",
+   "cost": "Low, signs and cards",
+   "impact": "High",
+   "steps": [
+    "Order ten yard signs and a few hundred door hangers, using the design in the partners section as a start.",
+    "Before the first day, visit the houses either side, in front and behind. Tell them about noise and parking.",
+    "Leave the hanger, and put the sign up with the customer's permission.",
+    "Knock again on the last day to ask if the street is clean.",
+    "Write 'neighbor' in the sheet when one of them calls."
+   ],
+   "copy": "We're working next door this week. I'm Sam Porter, the owner. If our truck or noise is in your way, call me directly: (401) 555-0100. Registration (number).",
+   "measure": "Each job has at least five neighbors contacted, written down.",
+   "caution": "Check the town's rules on signs and door-to-door visits. Don't print until the registration numbers are ready, and name windows and siding only once the lead license is settled.",
+   "findings": [
+    "F17"
+   ],
+   "e": []
+  },
+  {
+   "id": "A20",
+   "phase": "90",
+   "title": "Turn Example Gives into something people can pass on",
+   "why": "It's the most memorable thing about the company, and it can open doors that ads can't.",
+   "owner": "You and Example Consulting",
+   "effort": "Medium, about 3 hours of yours",
+   "cost": "Medium: $250 for each completed referral",
+   "impact": "High",
+   "steps": [
+    "Write half a page of terms: what counts, when the gift is paid, any limits, and how it works with the other rewards program.",
+    "Use the lawyer's answer on donations and rewards, and ask your accountant how to record them.",
+    "Get each organization's written permission to use its name and logo.",
+    "Meet the church and the school in Millbrook first. Give them a one-page flyer and one sentence to repeat.",
+    "Post a photo each time a gift is made, and keep a running total on the page."
+   ],
+   "copy": "Know someone who needs a roof, siding, windows or doors? Introduce them to Sam. When the job is done, Example Exteriors gives $250 to (organization).",
+   "measure": "All six partners have agreed in writing, and at least one has shared it with its members.",
+   "caution": "Settle the terms before promoting it harder. Only for the states where a registration covers the trade name. Add that registration number. Leave out windows and siding until the lead license is settled.",
+   "findings": [
+    "F27",
+    "F28"
+   ],
+   "e": []
+  },
+  {
+   "id": "A21",
+   "phase": "90",
+   "title": "Meet two referral partners a month",
+   "why": "One good home inspector or agent can introduce more people than a month of posting.",
+   "owner": "You",
+   "effort": "Medium, about 4 hours of yours",
+   "cost": "Low, coffee and a membership fee",
+   "impact": "High",
+   "steps": [
+    "List ten nearby home inspectors, agents, painters, gutter firms and solar installers.",
+    "Offer them something first: a look at a roof for a worried client, with photos.",
+    "Send a one-page introduction with your registration numbers and insurance.",
+    "Ask the Shoreline Chamber of Commerce what membership costs. It covers four of your likely towns and has networking groups.",
+    "Report back after each introduction, and send work their way too."
+   ],
+   "copy": "Hi (name), I'm Sam Porter, owner of Example Exteriors, a roofing and siding company in Eastmere. If a client of yours is worried about a roof, I can take a look and tell them what I see, with photos. Could I buy you a coffee?\n\nRegistration (number)",
+   "measure": "Two partner meetings a month, each with a note of what came of it.",
+   "caution": "Ask the lawyer before paying anyone for referrals. A look at a roof isn't a home inspection, so don't call it one. Only for the states where a registration covers the trade name. Add that registration number.",
+   "findings": [
+    "F17",
+    "F28"
+   ],
+   "e": []
+  },
+  {
+   "id": "A22",
+   "phase": "90",
+   "title": "Post one real thing a week",
+   "why": "People who hear your name will look you up. A page with real local work reassures them.",
+   "owner": "You take the photo, Example Consulting posts",
+   "effort": "Low, about 2.5 hours of yours",
+   "cost": "Free",
+   "impact": "Medium",
+   "steps": [
+    "Use the six ideas in the social section for the first six weeks, on Facebook, Instagram and the Google profile.",
+    "Once a month, film one minute outside a real job: repair or replace, vinyl or fiber cement, what happens on day one.",
+    "Put each film on the matching service page and on YouTube, titled with the question it answers.",
+    "Join the Eastmere, Westbrook and Harborton town groups under your own name, and follow each group's rules on promotion.",
+    "Answer questions about houses there without selling."
+   ],
+   "copy": "Three signs your roof is getting old: the edges are curling, there's grit in the gutters, and there are bald patches on the sunny side. Not sure what you're looking at? Send me a photo and I'll tell you what I see. Sam. Registration (number).",
+   "measure": "Six posts in six weeks, each with a real photo, and every comment answered.",
+   "caution": "Only for the states where a registration covers the trade name. Add that registration number.",
+   "findings": [
+    "F24"
+   ],
+   "e": []
+  },
+  {
+   "id": "A23",
+   "phase": "90",
+   "title": "Publish an honest cost guide",
+   "why": "National calculators and one rival's guides answered 'what does a roof cost in Rhode Island' in our search. A local page with real prices can stand out.",
+   "owner": "Example Consulting, with your real prices",
+   "effort": "Medium, about an hour and a half of yours",
+   "cost": "Free",
+   "impact": "Medium",
+   "steps": [
+    "Wait until you have at least five of your own estimates. Don't use figures from the internet.",
+    "Give a range for a small, medium and large roof, and say what moves the price: layers, slope, wood repairs, skylights.",
+    "Do the same for one front door, siding and a set of windows.",
+    "Put the date on it and update it twice a year.",
+    "Link it from the service pages and from the estimate email."
+   ],
+   "copy": "What does a new roof cost in the Shoreline? Here's what we've quoted this year, what pushed the price up, and what brought it down.\n\nRegistration (number).",
+   "measure": "The page is live with a date on it, and callers mention it.",
+   "caution": "Call them typical ranges, never a quote. Publish only where a registration covers the trade name.",
+   "findings": [
+    "F14",
+    "F15"
+   ],
+   "e": []
+  },
+  {
+   "id": "A24",
+   "phase": "90",
+   "title": "Claim the free listings, then see what AI assistants say",
+   "why": "Directories came up for most of the searches we tried. They're also likely places for AI assistants to look.",
+   "owner": "Example Consulting",
+   "effort": "Low, about half an hour of yours",
+   "cost": "Free",
+   "impact": "Medium",
+   "steps": [
+    "Set up Bing Places and Apple Business Connect first, then Yelp, Nextdoor, Houzz, Angi's free profile and the BBB.",
+    "Paste in the fact sheet each time. Say no to every upgrade call.",
+    "Ask ChatGPT, Google's AI and Perplexity: 'Who should I call for a new roof in Eastmere, Rhode Island?' Then ask the same about front doors and siding.",
+    "Ask each question five times in new chats. Write down who's named and which pages are cited.",
+    "Try to get onto the pages they cite, and repeat every three months."
+   ],
+   "copy": "Example Exteriors | Eastmere, Rhode Island\nOwner-run roofing, siding, windows and doors\n(401) 555-0100 | example.com | Registration (number)",
+   "measure": "Each listing shows the same name and phone, and there's a dated note of who the assistants name.",
+   "caution": "Rhode Island's rules count directory listings as advertising, so finish the registration first. Leave out windows and siding until the lead license is settled.",
+   "findings": [
+    "F18",
+    "F20"
+   ],
+   "e": []
+  },
+  {
+   "id": "A25",
+   "phase": "90",
+   "title": "Run one small Google Ads test",
+   "why": "It would show quickly whether strangers call, and which words they use.",
+   "owner": "Example Consulting",
+   "effort": "Medium, about an hour of yours",
+   "cost": "Medium: $600 for the test",
+   "impact": "Medium",
+   "steps": [
+    "Check the conditions first: registration active for that state, roofing page live, call button working, calls counted, room in the calendar, and a few reviews.",
+    "Choose one service and a few towns: roof replacement in Eastmere, Westbrook and Harborton. Add Millbrook only once Massachusetts is settled.",
+    "Bid on exact and phrase searches only: 'roof replacement near me', 'roofer Eastmere RI', 'new roof estimate'. Block 'jobs', 'DIY' and 'commercial'.",
+    "Set $20 a day for 30 days, during the hours you can answer.",
+    "Send every click to the roofing page, not the home page.",
+    "Stop early if $300 brings no calls. Otherwise compare the cost for each estimate with the profit on a roof."
+   ],
+   "copy": "Ad 1\nHeadlines: Roof Replacement, Shoreline | Owner-Run Company | Written Price, No Pressure\nText: See photos of your roof, get your options explained and a written price. Registration (number).\n\nAd 2\nHeadlines: Does Your Roof Need Replacing? | A Straight Answer | Eastmere, Westbrook, Harborton\nText: If your roof can wait, we'll tell you. If not, you'll get a clear plan and price. Registration (number).",
+   "measure": "A one-page note: spend, calls, estimates, jobs, and whether to go on.",
+   "caution": "Don't start until every condition in step one is met.",
+   "findings": [
+    "F21",
+    "F22"
+   ],
+   "e": []
+  },
+  {
+   "id": "A26",
+   "phase": "365",
+   "title": "Join the makers' lists that take new firms",
+   "why": "It gives a new company training, a credential and a place on lists that came up in our searches.",
+   "owner": "You",
+   "effort": "Medium, about 4 hours of yours",
+   "cost": "Low",
+   "impact": "Medium",
+   "steps": [
+    "Choose the one shingle, siding and window brand you'd put on your own house.",
+    "Join James Hardie's Alliance at its free level if you sell fiber cement.",
+    "Ask the CertainTeed and Owens Corning representatives about their entry courses, and Andersen what it needs from a new firm.",
+    "Leave GAF for later. Its guide asks for years in business.",
+    "Meet the representatives at the Rhode Island Home Show, listed for 9 to April 11, 2027, as a visitor. Check the dates with the organizer."
+   ],
+   "copy": "",
+   "measure": "At least one maker lists you, and the badge links to that listing.",
+   "caution": "Use a maker's badge only after you've been accepted, and only in the way it allows.",
+   "findings": [
+    "F29"
+   ],
+   "e": []
+  },
+  {
+   "id": "A27",
+   "phase": "365",
+   "title": "Add a town page only after a job there",
+   "why": "One true page about Harborton beats ten copies with the name changed.",
+   "owner": "Example Consulting",
+   "effort": "Low, about 2 hours of yours",
+   "cost": "Free",
+   "impact": "Medium",
+   "steps": [
+    "Start with the first town where a job is finished.",
+    "Include the job's story, the usual house types, how permits work there, and anything the sea air changes.",
+    "Use the title pattern: Roofing & Siding in Harborton, RI | Example Exteriors.",
+    "Link it from the areas line on the home page.",
+    "Stop at the towns you really want."
+   ],
+   "copy": "",
+   "measure": "Each town page has at least one real job and one photo from that town.",
+   "caution": "",
+   "findings": [
+    "F14",
+    "F17"
+   ],
+   "e": []
+  },
+  {
+   "id": "A28",
+   "phase": "365",
+   "title": "Try Google's Local Services Ads once you qualify",
+   "why": "These ads can appear above other results, and you pay for a lead instead of a click.",
+   "owner": "Example Consulting",
+   "effort": "Medium, about an hour and a half of yours",
+   "cost": "Medium",
+   "impact": "Medium",
+   "steps": [
+    "Start Google's eligibility check for roofing in each state. It shows what's needed, including how many reviews. Google says it may ask for up to five.",
+    "Gather the registrations, the insurance in the matching name and the identity details.",
+    "Start with the lowest weekly budget, and report wrong leads.",
+    "Compare the cost for each estimate with the search ads test, and keep the cheaper one."
+   ],
+   "copy": "",
+   "measure": "The cost of each real estimate, side by side with the other ads.",
+   "caution": "It includes a background check, which only you can agree to.",
+   "findings": [
+    "F21"
+   ],
+   "e": []
+  },
+  {
+   "id": "A29",
+   "phase": "365",
+   "title": "Test a Facebook ad around one finished job",
+   "why": "A finished house on a familiar street says more than a slogan.",
+   "owner": "Example Consulting",
+   "effort": "Low, about half an hour of yours",
+   "cost": "Low, about $150 a job",
+   "impact": "Medium",
+   "steps": [
+    "Look at rivals' current ads in Meta's free Ad Library first.",
+    "Choose a finished job with strong before and after photos, and the owner's written permission.",
+    "Show it to people in that town and the ones beside it, for two weeks.",
+    "Send people to the job's story, not the home page.",
+    "Compare inquiries with the neighbor visits before doing another."
+   ],
+   "copy": "What we found under this roof in (town), what the owner chose, and what it looks like now. Example Exteriors, owner-run, in Eastmere. Registration (number).",
+   "measure": "Inquiries that name the ad or that street, written in the sheet.",
+   "caution": "Use only real jobs and real details.",
+   "findings": [
+    "F22"
+   ],
+   "e": []
+  },
+  {
+   "id": "A30",
+   "phase": "365",
+   "title": "Review the year with real numbers",
+   "why": "It's the moment to double what worked and drop the rest.",
+   "owner": "You and Example Consulting",
+   "effort": "Low, about 2 hours of yours",
+   "cost": "Free",
+   "impact": "High",
+   "steps": [
+    "Add up the sheet: inquiries, estimates, jobs and profit by source.",
+    "Ask the last ten customers why they chose you.",
+    "Repeat the searches and map checks in this report, and compare.",
+    "Check every registration, license and insurance end date.",
+    "Pick the two best sources and give them most of next year's time."
+   ],
+   "copy": "",
+   "measure": "A one-page plan for the second year, with two main sources named.",
+   "caution": "",
+   "findings": [
+    "F33"
+   ],
+   "e": []
+  }
+ ],
+ "discovery": [
+  {
+   "id": "D1",
+   "channel": "Lead license",
+   "question": "Does the company hold a lead renovation firm license in each state, and who has the class certificate?",
+   "who": "You",
+   "how": "Check the papers and their end dates, then ask each state",
+   "changes": "When you can offer windows, siding and some roof work on older homes"
+  },
+  {
+   "id": "D2",
+   "channel": "Massachusetts supervisor license",
+   "question": "Who will hold the construction supervisor license for each service in Massachusetts?",
+   "who": "You",
+   "how": "Check the state's license lookup, or ask the town's building office",
+   "changes": "Whether a Massachusetts job can get its permit"
+  },
+  {
+   "id": "D3",
+   "channel": "Insurance and warranty",
+   "question": "What insurance is in force, in which name, and what do you promise on workmanship?",
+   "who": "You and your insurance agent",
+   "how": "Ask for the certificate, and write the promise in one paragraph",
+   "changes": "What the proof page and estimates can say"
+  },
+  {
+   "id": "D4",
+   "channel": "The map as neighbors see it",
+   "question": "Who are the first three on Google Maps for each service, seen from a phone in Eastmere, Harborton and Millbrook?",
+   "who": "Example Consulting or you",
+   "how": "Search on a phone in each town and take a screenshot",
+   "changes": "Which town and service to put first"
+  },
+  {
+   "id": "D5",
+   "channel": "Bing Places and Apple Maps",
+   "question": "Is the business on Bing and Apple Maps, with the right phone number?",
+   "who": "Example Consulting",
+   "how": "Search the name on an iPhone and on Bing",
+   "changes": "Whether to claim a listing or create one"
+  },
+  {
+   "id": "D6",
+   "channel": "Yelp, Houzz, Angi and Nextdoor",
+   "question": "Is there a page for the business on any of them, and who controls it?",
+   "who": "You or Example Consulting",
+   "how": "Search each site by hand for the name and phone number",
+   "changes": "Whether to claim or create"
+  },
+  {
+   "id": "D7",
+   "channel": "Do assistants mention it?",
+   "question": "When asked for a roofer, siding or window company in Eastmere, who do ChatGPT, Google's AI and Perplexity name, and what do they cite?",
+   "who": "Example Consulting",
+   "how": "Ask each question five times in new chats and write down the names and links",
+   "changes": "Which lists and pages to work on first"
+  },
+  {
+   "id": "D8",
+   "channel": "Facebook and Instagram ads",
+   "question": "Which rivals run Facebook or Instagram ads now, since when, and with what offer?",
+   "who": "Example Consulting",
+   "how": "Search each rival by name in Meta's Ad Library, set to United States",
+   "changes": "What a first Facebook ad should say, and whether to run one"
+  },
+  {
+   "id": "D9",
+   "channel": "Local Services Ads",
+   "question": "Do rivals show with a Google badge at the top for 'roofer near me', and does Google offer it for your services and towns?",
+   "who": "Example Consulting",
+   "how": "Search on a phone in Eastmere, then start Google's eligibility check",
+   "changes": "Whether to plan for it in months 4 to 12"
+  },
+  {
+   "id": "D10",
+   "channel": "YouTube and other video",
+   "question": "Is there a channel, or any video of you at work?",
+   "who": "You",
+   "how": "Look through your phone",
+   "changes": "Whether the one-minute films start from nothing"
+  },
+  {
+   "id": "D11",
+   "channel": "Town groups",
+   "question": "Which Eastmere, Westbrook, Harborton and Millbrook groups are you in, and what do they allow?",
+   "who": "You",
+   "how": "Read each group's rules",
+   "changes": "Where you can answer questions as a neighbor"
+  },
+  {
+   "id": "D12",
+   "channel": "Asking for reviews",
+   "question": "Who will ask, when, and from which phone?",
+   "who": "You",
+   "how": "Agree it before the first job starts",
+   "changes": "Whether the request goes out on the last day of each job"
+  },
+  {
+   "id": "D13",
+   "channel": "Complaints and record",
+   "question": "Is there anything under your name or the company's that a careful customer might find and ask about?",
+   "who": "You",
+   "how": "Think back honestly, and we'll search court and BBB records by hand",
+   "changes": "Whether to prepare a short, honest answer"
+  },
+  {
+   "id": "D14",
+   "channel": "Partner agreements",
+   "question": "Has each organization agreed in writing to be named, and who is the contact?",
+   "who": "You",
+   "how": "Ask each one",
+   "changes": "Which partners to launch with"
+  },
+  {
+   "id": "D15",
+   "channel": "Makers' and suppliers' lists",
+   "question": "Which brands do you install, and have you any training or accounts with them?",
+   "who": "You",
+   "how": "Ask, then call each maker's local representative",
+   "changes": "Which program to join first"
+  },
+  {
+   "id": "D16",
+   "channel": "Email list and follow-up",
+   "question": "What happens after an estimate goes out, and is there a list of people who agreed to hear from you?",
+   "who": "You",
+   "how": "Walk through the last few estimates",
+   "changes": "How much of the follow-up plan is new"
+  },
+  {
+   "id": "D17",
+   "channel": "Signs, truck and print",
+   "question": "What's already printed or lettered, and does it leave room for registration numbers?",
+   "who": "You",
+   "how": "Take photos of the truck, cards and signs",
+   "changes": "What can be printed now, and what has to wait"
+  },
+  {
+   "id": "D18",
+   "channel": "Google Search Console",
+   "question": "Is the site connected to Search Console, and who has the login?",
+   "who": "Whoever runs the website",
+   "how": "Sign in and look",
+   "changes": "Whether we can see which searches show the site"
+  },
+  {
+   "id": "D19",
+   "channel": "Counting calls and forms",
+   "question": "How many calls and forms have come in so far, and from where?",
+   "who": "You",
+   "how": "Look at the phone log and the form inbox",
+   "changes": "Where to spend the first hours"
+  },
+  {
+   "id": "D20",
+   "channel": "",
+   "question": "How many jobs a month can you do well, and with which crew?",
+   "who": "You",
+   "how": "Sketch a normal month together",
+   "changes": "How hard to push, and when to stop ads"
+  },
+  {
+   "id": "D21",
+   "channel": "",
+   "question": "Which of the four services earns the most for each day of work?",
+   "who": "You and your accountant",
+   "how": "Compare three typical jobs",
+   "changes": "Which service leads the website and the first ad test"
+  },
+  {
+   "id": "D22",
+   "channel": "",
+   "question": "Which registration has to show which name in Massachusetts, and does the company need its own?",
+   "who": "The state office, or a lawyer",
+   "how": "Email the office, and take the answer to the lawyer",
+   "changes": "The name on contracts and the start date there"
+  },
+  {
+   "id": "D23",
+   "channel": "",
+   "question": "What should happen to the website and social pages until the registrations are issued?",
+   "who": "Both state offices",
+   "how": "Send the message in the first action",
+   "changes": "Whether they stay, shrink or come down"
+  },
+  {
+   "id": "D24",
+   "channel": "",
+   "question": "Will you visit every home yourself, and be on site each day?",
+   "who": "You",
+   "how": "Tell us what you can promise on every job",
+   "changes": "How far the wording can go beyond 'owner-run'"
+  },
+  {
+   "id": "D25",
+   "channel": "",
+   "question": "Is there a deposit limit in Rhode Island?",
+   "who": "The contractor board, or a lawyer",
+   "how": "Ask on the same call as the registration",
+   "changes": "The payment plan in the Rhode Island contract"
+  }
+ ],
+ "agreed": [
+  {
+   "what": "What the business is",
+   "answer": "A new company, not a renamed one",
+   "confirmed": "Yes"
+  },
+  {
+   "what": "What it sells",
+   "answer": "Everything the site lists: roofing, siding, windows and doors. No favorite",
+   "confirmed": "Yes"
+  },
+  {
+   "what": "Where it works",
+   "answer": "It will sell in Rhode Island and Massachusetts",
+   "confirmed": "Yes. The exact towns weren't confirmed, so the towns in this report are our suggestion"
+  },
+  {
+   "what": "Finished jobs under this name",
+   "answer": "None yet",
+   "confirmed": "Yes"
+  },
+  {
+   "what": "Time and money for marketing",
+   "answer": "Not much of either",
+   "confirmed": "Yes"
+  },
+  {
+   "what": "The photo of the founder",
+   "answer": "It shows you",
+   "confirmed": "Yes"
+  },
+  {
+   "what": "Rivals to compare",
+   "answer": "Rival A, Rival D, Rival C and Rival B, chosen by us from the map results",
+   "confirmed": "Not confirmed. Tell us who you really lose jobs to"
+  }
+ ],
+ "method": {
+  "paragraphs": [
+   "This is an example made from a real report. Names, towns, phone and registration numbers, rivals and pictures are invented or replaced, and links that would identify anyone lead to a general page instead. The findings and advice are the real ones.",
+   "We read all five pages of the website and its code, and measured it at phone size. We looked at map results, ads, official rules, Census figures and rivals' own sites. We used free tools only, without signing in, sending a form or contacting anyone. Everything was looked at on December 29, 2026.",
+   "The state registers, Google, Facebook, Instagram and the BBB were looked up by hand by our team. Those facts, and what we know from talking to you, are marked Told. Facts marked Search come from a search result, not the page itself, so treat them as leads to confirm.",
+   "Map lists were seen signed out and not from Eastmere. Rivals got a lighter look than Example Exteriors did. Rival B's site refused our tools, so only its map listing and ads are included.",
+   "This is the second version. An independent reader checked the first one and found errors. We went back to each source and corrected them: what the Massachusetts registration covers; what the form does with the tick in its text-message box; the lead license a firm needs; anything that would have promoted the business before it's registered; the hours in the plan; and wording that promised you'd be on every job.",
+   "We also corrected smaller facts: the lowest review count, the number of background videos, the James Hardie list and the review rule for Local Services Ads. Insurance, contracts, permits and capacity now have their own steps. The independent reader then checked the changes, and what it found was fixed.",
+   "This isn't legal advice. Where a rule matters, we say what the rule's text says and who to ask."
+  ],
+  "refused": [
+   {
+    "source": "Facebook and Instagram",
+    "what": "Both refuse automated visits",
+    "settle": "Our team looked by hand. Meta's Ad Library still needs a look"
+   },
+   {
+    "source": "Rhode Island contractor board",
+    "what": "The site refused our tools",
+    "settle": "Our team searched by hand. Call the board to confirm"
+   },
+   {
+    "source": "mass.gov",
+    "what": "Refused our tools",
+    "settle": "The registration office can confirm the name rules, and which work needs a supervisor license"
+   },
+   {
+    "source": "Rhode Island Department of Health",
+    "what": "Refused our tools",
+    "settle": "Call and ask about the firm license, the class hours, and whether a licensed subcontractor is enough"
+   },
+   {
+    "source": "Census QuickFacts",
+    "what": "Refuses automated visits",
+    "settle": "Not needed: the detailed Census tables were open"
+   },
+   {
+    "source": "GAF, James Hardie and Andersen program pages",
+    "what": "Refused, or their rules couldn't be read",
+    "settle": "Ask each maker's local representative"
+   },
+   {
+    "source": "HomeAdvisor and Houzz",
+    "what": "Refused our tools",
+    "settle": "Search for the business by hand"
+   },
+   {
+    "source": "Rival B's website",
+    "what": "Refused our tools",
+    "settle": "Read it in a normal browser"
+   }
+  ],
+  "too_new": [
+   "Older versions of the website",
+   "Visitor and search trends",
+   "How fast reviews arrive",
+   "Repeat customers"
+  ]
+ },
+ "sources": [
+  {
+   "id": "E1",
+   "kind": "Seen",
+   "name": "Example Exteriors home page",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "All the text on the home page",
+   "showed": "Lists 4 services: roofing, siding, windows and doors. Says '25+ years of experience' in one place, and 'more than two decades' with carpentry since 2002 in another. Serves Rhode Island and Southeastern Massachusetts, based in Eastmere. All 4 'Learn more' links open the contact form. It has 1 main heading, the slogan. Two spelling slips in the 'How we work' part. No price, insurance, warranty or product brand is named."
+  },
+  {
+   "id": "E2",
+   "kind": "Seen",
+   "name": "Example Exteriors contact page and form",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "Every field, its settings and the order on the page. The form was never sent",
+   "showed": "9 visible fields, 5 marked required: first name, last name, email, service and the text-message box. The phone number is optional. The text-message box sits below the send button, starts unticked, and has clear wording: what the texts are for, that consent isn't a condition of purchase, how to stop, and links to the privacy and SMS policies. Promises a reply within one business day. The first timeline choice is 'Planning for 2027'."
+  },
+  {
+   "id": "E3",
+   "kind": "Seen",
+   "name": "Example Gives page",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "All the text and the 6 organization logos",
+   "showed": "$250 is given for each referral that becomes a completed project. The person referring picks 1 of 6 organizations. It mentions a separate referral rewards program without explaining it."
+  },
+  {
+   "id": "E4",
+   "kind": "Seen",
+   "name": "Privacy and text-message policy pages",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "All the text on both pages",
+   "showed": "The legal name is Example Remodeling LLC, doing business as Example Exteriors. Both were last updated on December 28, 2026."
+  },
+  {
+   "id": "E5",
+   "kind": "Seen",
+   "name": "The site at phone size",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The home page in a 390-pixel-wide phone view, measured in Chrome after declining cookies",
+   "showed": "The page is 421 pixels wide, so it slides 31 pixels sideways. The 'Start Today' box sticks out. The first phone number outside the menu is 12,940 pixels down, about 15 phone screens. The first screen has a button to the form and a menu icon."
+  },
+  {
+   "id": "E6",
+   "kind": "Seen",
+   "name": "Google PageSpeed Insights, phone test",
+   "url": "https://pagespeed.web.dev/",
+   "date": "2026-12-29",
+   "counted": "One lab test of the home page on a simulated phone and slow connection. It isn't real visitors",
+   "showed": "Performance 89, accessibility 96, best practices 96 and SEO 92, each out of 100. Main content appeared after 3.4 seconds. The page weighs about 24 MB. It flagged 4 links that don't describe where they go, and some low contrast."
+  },
+  {
+   "id": "E7",
+   "kind": "Seen",
+   "name": "Example Exteriors robots.txt and sitemap",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The whole of both files, and the code of all 5 pages",
+   "showed": "Every search and AI crawler is allowed. The sitemap lists 4 pages: home, contact, Example Gives and the text-message policy. Services are parts of the home page. None has a page of its own."
+  },
+  {
+   "id": "E8",
+   "kind": "Seen",
+   "name": "Domain registration record",
+   "url": "https://rdap.verisign.com/",
+   "date": "2026-12-29",
+   "counted": "The registration date in the official record",
+   "showed": "example.com was registered in December 2026 and expires in December 2027."
+  },
+  {
+   "id": "E9",
+   "kind": "Seen",
+   "name": "Email settings in public DNS",
+   "url": "https://dns.google/",
+   "date": "2026-12-29",
+   "counted": "The public SPF, DMARC and mail records. DKIM can't be listed from outside",
+   "showed": "Microsoft 365 mail. SPF is strict. DMARC is set to quarantine."
+  },
+  {
+   "id": "E10",
+   "kind": "Seen",
+   "name": "Where the photos come from",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The address each home page photo loads from",
+   "showed": "The home page has 7 photos. 6 of them, and the page's 2 background videos, load from a stock library. 1 photo is the site's own, and the consultant confirms that it shows Sam."
+  },
+  {
+   "id": "E11",
+   "kind": "Seen",
+   "name": "Rhode Island contractor rules, part 1, section 1.6.3",
+   "url": "https://rules.sos.ri.gov/Regulations/part/440-10-00-1",
+   "date": "2026-12-29",
+   "counted": "The section on showing a registration number",
+   "showed": "Numbers must be shown on all advertising. Website ads, social media ads and vehicles are named. They must also be on contracts, proposals and invoices. Advertising by an unregistered person is prohibited."
+  },
+  {
+   "id": "E12",
+   "kind": "Seen",
+   "name": "Massachusetts General Laws, chapter 142A, section 17",
+   "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section17",
+   "date": "2026-12-29",
+   "counted": "The whole section: all 20 prohibited acts",
+   "showed": "Clause 8: no advertisement without the registration number. Clause 12: a change of trade name must be reported. Clause 13: no residential contracting business in any name other than the registered one. Breaking the section can bring administrative sanctions and prosecution."
+  },
+  {
+   "id": "E13",
+   "kind": "Told",
+   "name": "Rhode Island contractor lookup, by Example Consulting",
+   "url": "https://crb.ri.gov/consumer",
+   "date": "2026-12-29",
+   "counted": "Searches for Example Remodeling and for Porter",
+   "showed": "No current registration was found under either name."
+  },
+  {
+   "id": "E14",
+   "kind": "Told",
+   "name": "Massachusetts contractor lookup, by Example Consulting",
+   "url": "https://www.mass.gov/info-details/hic-contractor-resources",
+   "date": "2026-12-29",
+   "counted": "A search for the owner's registration",
+   "showed": "HIC 000000 is active from December 2026 to December 2028. It is in the name Sam Porter, with no company or trade name on it."
+  },
+  {
+   "id": "E15",
+   "kind": "Told",
+   "name": "Google search for his name and town, by Example Consulting",
+   "url": "https://www.google.com/search/",
+   "date": "2026-12-29",
+   "counted": "The first page of results",
+   "showed": "No Google profile was seen for this business. Other businesses with nearly the same name appeared."
+  },
+  {
+   "id": "E16",
+   "kind": "Told",
+   "name": "Facebook and Instagram, by Example Consulting",
+   "url": "https://www.instagram.com/",
+   "date": "2026-12-29",
+   "counted": "Followers and reviews on each of the 2 accounts",
+   "showed": "Facebook has 65 followers and 0 reviews. Instagram has 0 followers. Both are being posted to, with the same logo."
+  },
+  {
+   "id": "E17",
+   "kind": "Told",
+   "name": "Rhode Island business register, by Example Consulting",
+   "url": "https://business.sos.ri.gov/",
+   "date": "2026-12-29",
+   "counted": "The filing for Example Remodeling LLC",
+   "showed": "Filed in December 2026. It takes effect on January 1, 2027."
+  },
+  {
+   "id": "E18",
+   "kind": "Told",
+   "name": "BBB search, by Example Consulting",
+   "url": "https://www.bbb.org/",
+   "date": "2026-12-29",
+   "counted": "A search for the name in Eastmere",
+   "showed": "No listing was seen."
+  },
+  {
+   "id": "E19",
+   "kind": "Seen",
+   "name": "Google Maps: the business name",
+   "url": "https://www.google.com/maps/",
+   "date": "2026-12-29",
+   "counted": "Searches for his 2 names: 8 results for the trade name and 10 for the legal name, each with Eastmere, in a signed-out view",
+   "showed": "None of the 18 results had Sam's phone number. 5 carried the name Example Exteriors, with phone numbers from other states. A Rhode Island firm called Example Home Improvement also appeared."
+  },
+  {
+   "id": "E20",
+   "kind": "Seen",
+   "name": "Google Maps: roofing contractor Eastmere RI",
+   "url": "https://www.google.com/maps/",
+   "date": "2026-12-29",
+   "counted": "8 results in a signed-out view. Google's rating and review count for each. Order changes by person and place",
+   "showed": "Rival D 4.9 from 226 reviews, Rival E 5.0 from 13, Rival H 4.8 from 16, Rival I 4.9 from 83, Rival J 4.9 from 39, Rival C 4.9 from 189, Rival K 5.0 from 34. Rival L had 0 reviews. Example Exteriors had 0 because it had no listing there."
+  },
+  {
+   "id": "E21",
+   "kind": "Seen",
+   "name": "Google Maps: replacement windows siding Eastmere RI",
+   "url": "https://www.google.com/maps/",
+   "date": "2026-12-29",
+   "counted": "8 results in a signed-out view, with Google's rating and review count",
+   "showed": "Rival A 4.9 from 820 reviews, Rival F 5.0 from 3, Rival H 4.8 from 16, Rival O 5.0 from 198, Rival M 5.0 from 69, Rival G 5.0 from 6, Rival AA 4.9 from 28, Rival B 4.7 from 907."
+  },
+  {
+   "id": "E22",
+   "kind": "Seen",
+   "name": "Google Maps: roofing contractor Millbrook MA",
+   "url": "https://www.google.com/maps/",
+   "date": "2026-12-29",
+   "counted": "The first 8 results in a signed-out view. The first 2 were paid",
+   "showed": "Paid: Rival P and Rival Q. Then Rival D's Millbrook office, Rival R 5.0 from 76, Rival S 4.9 from 112, Rival EE 4.9 from 33."
+  },
+  {
+   "id": "E23",
+   "kind": "Seen",
+   "name": "Google Maps: siding contractor Port Ellis RI",
+   "url": "https://www.google.com/maps/",
+   "date": "2026-12-29",
+   "counted": "8 results in a signed-out view",
+   "showed": "Rival A, Rival O, Rival T, Rival M, Rival U 4.9 from 303, Rival N 5.0 from 164, Rival V 4.9 from 494, Rival FF."
+  },
+  {
+   "id": "E24",
+   "kind": "Seen",
+   "name": "Google Maps: window replacement Harborton RI",
+   "url": "https://www.google.com/maps/",
+   "date": "2026-12-29",
+   "counted": "Every result in a signed-out view",
+   "showed": "Only 3 results: Rival G with 6 reviews, and Rival F listed twice with 3 and 10."
+  },
+  {
+   "id": "E25",
+   "kind": "Search",
+   "name": "9 buyer phrases in our search tool",
+   "url": "",
+   "date": "2026-12-29",
+   "counted": "9 phrases, one search each. The tool isn't local and isn't a ranking",
+   "showed": "Example Exteriors appeared for 0 of 9. Directories (Angi, HomeAdvisor, Today's Homeowner, BBB) came up for most. For the question about roof cost, Rival W's Rhode Island guides came up. For front doors in the Shoreline, only directory and lead-selling pages came up."
+  },
+  {
+   "id": "E26",
+   "kind": "Seen",
+   "name": "Rival A website",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "Its home page and services page",
+   "showed": "Roofing, siding and windows. In business since 1983. Now part of a larger group. Offers payment only when the job is complete. Shows named customer reviews. No registration number was seen in the home page text."
+  },
+  {
+   "id": "E27",
+   "kind": "Seen",
+   "name": "Rival D website",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "Its home page",
+   "showed": "Family owned, since 1995. Offers roofing, skylights, gutters, windows and doors. Prints 5 license and registration numbers, including a lead license and a Massachusetts registration. Maps its completed jobs."
+  },
+  {
+   "id": "E28",
+   "kind": "Seen",
+   "name": "Rival C website",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The home page and the service pages it links to",
+   "showed": "Family owned, since 2014. Says it is licensed and insured, with no number in the text we read, and names an Owens Corning certification. 24 linked service pages, plus an answers page, a blog and special offers. A 10-year labor warranty. Estimates within 24 hours. Its page title names Eastmere and Newport."
+  },
+  {
+   "id": "E29",
+   "kind": "Seen",
+   "name": "Google Ads Transparency Center: example.com",
+   "url": "https://adstransparency.google.com/",
+   "date": "2026-12-29",
+   "counted": "Google ads pointing to the site, United States, any date",
+   "showed": "0 ads."
+  },
+  {
+   "id": "E30",
+   "kind": "Seen",
+   "name": "Google Ads Transparency Center: Rival A's parent group",
+   "url": "https://adstransparency.google.com/",
+   "date": "2026-12-29",
+   "counted": "Google ads pointing to the group's site, United States, any date. It covers all the group's brands and places, not just Rival A",
+   "showed": "About 200 ads. One names Rival A and offers Rhode Island roof estimates for worn or storm-damaged roofs. Others sell long experience and window installers."
+  },
+  {
+   "id": "E31",
+   "kind": "Seen",
+   "name": "Google Ads Transparency Center: Rival B",
+   "url": "https://adstransparency.google.com/",
+   "date": "2026-12-29",
+   "counted": "Google ads pointing to Rival B's site, United States, any date",
+   "showed": "53 ads. Those we saw push the review score, more than 76 years in business, free estimates, matching or beating a price, and one-day showers."
+  },
+  {
+   "id": "E32",
+   "kind": "Seen",
+   "name": "Google Ads Transparency Center: Rival C and Rival D",
+   "url": "https://adstransparency.google.com/",
+   "date": "2026-12-29",
+   "counted": "Google ads pointing to each site, United States, any date",
+   "showed": "Rival C: 1 ad, showing its 180 reviews, 12 years in business, and senior and veteran discounts. Rival D: 0 ads."
+  },
+  {
+   "id": "E33",
+   "kind": "Seen",
+   "name": "CertainTeed profile: Rival D",
+   "url": "https://www.certainteed.com/",
+   "date": "2026-12-29",
+   "counted": "The public profile",
+   "showed": "Listed as ShingleMaster Premier since 2009."
+  },
+  {
+   "id": "E34",
+   "kind": "Search",
+   "name": "James Hardie: contractors in Rhode Island",
+   "url": "https://www.jameshardie.com/find-a-contractor/",
+   "date": "2026-12-29",
+   "counted": "A search result's description. When we opened the page itself, it asked for a ZIP code and showed no list",
+   "showed": "The search result described Rival A as an Elite Preferred contractor. The page groups contractors by level. How many it lists near Eastmere can't be seen without entering a ZIP code."
+  },
+  {
+   "id": "E35",
+   "kind": "Search",
+   "name": "GAF residential program guidelines",
+   "url": "https://www.gaf.com/en-us/document-library/documents/other/residential-program-guidelines.pdf",
+   "date": "2026-12-29",
+   "counted": "The search result's description of the document",
+   "showed": "Asks for a state license where one is needed, $1 million of liability insurance, workers' compensation, a B or better at the BBB, and 3 or 7 years in business depending on the level."
+  },
+  {
+   "id": "E36",
+   "kind": "Search",
+   "name": "CertainTeed ShingleMaster requirements",
+   "url": "https://www.certainteed.com/",
+   "date": "2026-12-29",
+   "counted": "The search result's description. Sources disagreed on some details",
+   "showed": "ShingleMaster is earned through a course and tested installers. The next level up asks for about 5 years in business, or 1 year as a ShingleMaster."
+  },
+  {
+   "id": "E37",
+   "kind": "Search",
+   "name": "James Hardie Alliance",
+   "url": "https://www.jameshardie.com/alliance",
+   "date": "2026-12-29",
+   "counted": "The search result's description",
+   "showed": "Entry membership is free, with training and rewards. Being endorsed on the public list depends on customer surveys and yearly volume."
+  },
+  {
+   "id": "E38",
+   "kind": "Search",
+   "name": "Andersen Certified Contractor program",
+   "url": "https://www.andersenwindows.com/for-professionals/certified-contractor",
+   "date": "2026-12-29",
+   "counted": "The search result's description",
+   "showed": "Offers homeowner leads, product and installation training, and a workmanship warranty."
+  },
+  {
+   "id": "E39",
+   "kind": "Seen",
+   "name": "EPA lead renovation program",
+   "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+   "date": "2026-12-29",
+   "counted": "The program's main page",
+   "showed": "Anyone paid to disturb paint in homes built before 1978 must be certified in lead-safe work, including one-person firms. Rhode Island and Massachusetts run their own programs in place of EPA's."
+  },
+  {
+   "id": "E40",
+   "kind": "Seen",
+   "name": "Rhode Island lead rules, part 3",
+   "url": "https://rules.sos.ri.gov/regulations/part/216-50-15-3",
+   "date": "2026-12-29",
+   "counted": "The sections on who must be hired and on advertising",
+   "showed": "In homes built before 1978 that the rule covers, owners must use a licensed Lead Renovation Firm or Lead Contractor for any window removal or replacement, and for work that disturbs 20 square feet or more of lead paint outside. Housing for the elderly or disabled where no child lives is outside the rule. The license number must be in every advertisement for that work."
+  },
+  {
+   "id": "E41",
+   "kind": "Search",
+   "name": "Massachusetts lead-safe renovation license",
+   "url": "https://www.mass.gov/how-to/apply-for-a-lead-safe-renovation-or-deleading-license",
+   "date": "2026-12-29",
+   "counted": "The search result's description",
+   "showed": "Massachusetts licenses firms that disturb paint in homes built before 1978. Window work is covered."
+  },
+  {
+   "id": "E42",
+   "kind": "Seen",
+   "name": "US Census, American Community Survey 2019 to 2023, table DP04, Harbor County RI",
+   "url": "https://data.census.gov/",
+   "date": "2026-12-29",
+   "counted": "All homes by year built, in Harbor County (Eastmere, Westbrook and Harborton). Survey estimates. The oldest group is our subtraction",
+   "showed": "21,557 homes, 14,483 of them detached houses. Built since 2010: 476. 2000 to 2009: 1,108. 1990 to 1999: 1,087. 1980 to 1989: 2,383. Before 1980: 16,503, or about 3 in 4."
+  },
+  {
+   "id": "E43",
+   "kind": "Seen",
+   "name": "Google: service areas for a business profile",
+   "url": "https://support.google.com/business/answer/9157481",
+   "date": "2026-12-29",
+   "counted": "The rules on areas and addresses",
+   "showed": "A business that only visits customers must remove its address. It can list up to 20 areas, within about 2 hours' drive."
+  },
+  {
+   "id": "E44",
+   "kind": "Seen",
+   "name": "Google Maps review policy",
+   "url": "https://support.google.com/contributionpolicy/answer/7400114",
+   "date": "2026-12-29",
+   "counted": "The rules for businesses asking for reviews",
+   "showed": "Businesses may ask for honest reviews. They may not offer anything in return, ask only happy customers, or ask for particular wording."
+  },
+  {
+   "id": "E45",
+   "kind": "Seen",
+   "name": "Google: how to name a business profile",
+   "url": "https://support.google.com/business/answer/3038177",
+   "date": "2026-12-29",
+   "counted": "The rules on names",
+   "showed": "The name must match the one used in the real world. Extra keywords and places aren't allowed. One profile per business."
+  },
+  {
+   "id": "E46",
+   "kind": "Search",
+   "name": "Rhode Island contractor registration steps",
+   "url": "https://crb.ri.gov/general-contractor-registration",
+   "date": "2026-12-29",
+   "counted": "The search result's description of state pages",
+   "showed": "A 5-hour class in person before applying, a certificate for at least $500,000 of liability insurance, a state or town business filing, and a $200 fee for two years. Older state pages show different fees and terms."
+  },
+  {
+   "id": "E47",
+   "kind": "Search",
+   "name": "Google Local Services Ads: screening and reviews, United States",
+   "url": "https://support.google.com/localservices/answer/12174778",
+   "date": "2026-12-29",
+   "counted": "The search result's description of two Google help pages",
+   "showed": "Roofers may need state licenses where the law asks for them, insurance in the advertiser's name, and background checks. Review rules differ by trade and place: a business may need up to 5 reviews to go live."
+  },
+  {
+   "id": "E48",
+   "kind": "Told",
+   "name": "What Example Consulting told us",
+   "url": "",
+   "date": "2026-12-29",
+   "counted": "Answers given before this report was written",
+   "showed": "A new business with no finished jobs under this name yet. All 4 services matter equally. It will sell in 2 states. There isn't a lot of time or money for marketing."
+  },
+  {
+   "id": "E49",
+   "kind": "Search",
+   "name": "Rhode Island Home Show 2027",
+   "url": "https://www.ribahomeshow.com/",
+   "date": "2026-12-29",
+   "counted": "Several event listings. The organizer's own page wasn't opened",
+   "showed": "9 to April 11, 2027 at the Rhode Island Convention Center, run by the Rhode Island Builders Association."
+  },
+  {
+   "id": "E50",
+   "kind": "Seen",
+   "name": "Shoreline Chamber of Commerce",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "Its home page",
+   "showed": "Covers 4 places: Port Ellis, Eastmere, Harborton and Westbrook. Offers a member directory, ribbon cuttings and networking groups."
+  },
+  {
+   "id": "E51",
+   "kind": "Search",
+   "name": "Other firms with the same legal name",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "6 searches for the trade name, legal name, phone number and owner",
+   "showed": "The Example Exteriors site and phone number didn't come up. A firm called Example Remodeling, LLC did. It does the same trades and appears to be in Charlotte, North Carolina."
+  },
+  {
+   "id": "E52",
+   "kind": "Seen",
+   "name": "Hidden business details in the site's code",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The structured data on the home page",
+   "showed": "It names the business type, town, phone and areas. A second block gives the organization's name as example.com instead of the business name. No registration, opening hours, logo or social links."
+  },
+  {
+   "id": "E53",
+   "kind": "Seen",
+   "name": "Tracking code on the site",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The code of all 5 pages, and what loaded on the home page before any cookie choice",
+   "showed": "GoDaddy's own visitor counter loads. No Google Analytics or Meta code was found."
+  },
+  {
+   "id": "E54",
+   "kind": "Seen",
+   "name": "OpenAI: its crawlers",
+   "url": "https://developers.openai.com/api/docs/bots",
+   "date": "2026-12-29",
+   "counted": "The page on search and training crawlers",
+   "showed": "OAI-SearchBot is for ChatGPT search. GPTBot is for training. A site can allow either one."
+  },
+  {
+   "id": "E55",
+   "kind": "Search",
+   "name": "Massachusetts: change a contractor's business name or DBA",
+   "url": "https://www.mass.gov/how-to/update-your-home-improvement-contractor-dba",
+   "date": "2026-12-29",
+   "counted": "The search result's description. The site refused our tools",
+   "showed": "Changes are made in the state's MA Contractor Hub. A DBA needs a digital copy of the DBA certificate from the city or town clerk. A new company name has to be filed with the Secretary of the Commonwealth first."
+  },
+  {
+   "id": "E57",
+   "kind": "Seen",
+   "name": "Partner organizations' own sites",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The home pages of 3 of the 6 organizations",
+   "showed": "2 of the 3, the church and the school, give the same address in Millbrook, Massachusetts. The youth sports club is in Rhode Island."
+  },
+  {
+   "id": "E59",
+   "kind": "Inferred",
+   "name": "How we read the email settings",
+   "url": "",
+   "date": "2026-12-29",
+   "counted": "The three usual protections: SPF, DKIM and DMARC",
+   "showed": "2 of the 3 were seen. The third can't be listed from outside."
+  },
+  {
+   "id": "E60",
+   "kind": "Inferred",
+   "name": "Our subtraction",
+   "url": "",
+   "date": "2026-12-29",
+   "counted": "2026 minus 2002",
+   "showed": "24 years."
+  },
+  {
+   "id": "E61",
+   "kind": "Seen",
+   "name": "The form's own code",
+   "url": "https://example.com/",
+   "date": "2026-12-29",
+   "counted": "The part of the site's script that runs when the form is sent. We read it and sent nothing",
+   "showed": "The form is set to skip the browser's checks (noValidate). The script sends the name, email, phone, address, service, timeline and message without checking that any is filled in. The text-message tick isn't checked and isn't among the details the page sends. What the server does afterwards can't be seen."
+  },
+  {
+   "id": "E62",
+   "kind": "Seen",
+   "name": "Rhode Island General Laws, section 5-65-3",
+   "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-65/5-65-3.htm",
+   "date": "2026-12-29",
+   "counted": "The whole section",
+   "showed": "A company may not do contracting work, offer to do it or submit a bid unless that company is registered. Advertising in any form by an unregistered contractor is prohibited. Using the word 'license' when only registered can bring a $100 fine. Subcontractors must be registered too. The contractor must see that permits are secured. Work over $1,000 needs a written contract with a lien notice and any notice of the right to cancel."
+  },
+  {
+   "id": "E63",
+   "kind": "Seen",
+   "name": "Rhode Island General Laws, section 5-65-1",
+   "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-65/5-65-1.htm",
+   "date": "2026-12-29",
+   "counted": "The definition of a contractor",
+   "showed": "Each business entity needs its own certificate of registration, even when the same person owns them all."
+  },
+  {
+   "id": "E64",
+   "kind": "Seen",
+   "name": "Rhode Island General Laws, section 5-65-7",
+   "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-65/5-65-7.htm",
+   "date": "2026-12-29",
+   "counted": "The whole section",
+   "showed": "Liability and property damage insurance of at least $500,000 throughout the registration, and workers' compensation where the law requires it. Letting insurance lapse invalidates the registration."
+  },
+  {
+   "id": "E65",
+   "kind": "Seen",
+   "name": "Massachusetts General Laws, chapter 142A, section 2",
+   "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section2",
+   "date": "2026-12-29",
+   "counted": "The whole section on contracts",
+   "showed": "Home contracts over $1,000 must be in writing, with dates, a detailed description, the price, a payment schedule, the registration number, the warranties and the owner's 3-day right to cancel. A deposit may not exceed one-third of the price or the actual cost of special-order materials, whichever is greater. The contract must say the contractor will get the permits. No final payment may be demanded until the job is complete to both sides' satisfaction."
+  },
+  {
+   "id": "E66",
+   "kind": "Seen",
+   "name": "Massachusetts regulations, 201 CMR 18.02",
+   "url": "https://www.law.cornell.edu/regulations/massachusetts/201-CMR-18-02",
+   "date": "2026-12-29",
+   "counted": "The section on applying, names and certificates, in Cornell's copy",
+   "showed": "A certificate for an individual is issued in that person's name. For a company, or an owner using a trade name, it carries the entity's name and the responsible person. A certificate can't be transferred to another person or entity. Applicants show a DBA certificate where they use one, and evidence of insurance. New business names must be reported in writing within 30 days."
+  },
+  {
+   "id": "E67",
+   "kind": "Search",
+   "name": "Massachusetts: work that needs a construction supervisor license",
+   "url": "https://www.mass.gov/info-details/hic-contractor-resources",
+   "date": "2026-12-29",
+   "counted": "The search result's description of the state's table. The site refused our tools",
+   "showed": "New or replacement roofing needs a supervisor license (roofing at least), a home improvement registration and a permit. Siding and window replacement need a supervisor license (windows and siding at least), the registration and a permit. The license and the registration are separate, and different people may hold them."
+  },
+  {
+   "id": "E68",
+   "kind": "Seen",
+   "name": "EPA: questions about firm certification",
+   "url": "https://www.epa.gov/lead/frequent-questions-about-firm-certification-under-rrp-rule",
+   "date": "2026-12-29",
+   "counted": "The answer for a contractor that hands the whole job to others",
+   "showed": "Yes, that contractor must itself be a certified firm, because it offers the work. Firms may not perform, offer or claim to perform covered work without certification. This is the federal rule. Rhode Island and Massachusetts run their own versions."
+  },
+  {
+   "id": "E69",
+   "kind": "Seen",
+   "name": "Rhode Island lead licensing rules, part 11",
+   "url": "https://rules.sos.ri.gov/regulations/part/216-50-15-11",
+   "date": "2026-12-29",
+   "counted": "Sections 11.4 and 11.5",
+   "showed": "Firms, including sole owners and subcontractors, must be licensed as a Lead Renovation Firm to offer or perform this work. A trained Lead Renovator can only work under a licensed firm, and one must supervise each project. The license number goes in all offers and advertisements for it."
+  },
+  {
+   "id": "E70",
+   "kind": "Search",
+   "name": "Rhode Island Department of Health: lead renovation",
+   "url": "https://health.ri.gov/lead-poisoning/lead-safe-renovation-repair-and-painting",
+   "date": "2026-12-29",
+   "counted": "The search result's description. The department's pages disagreed on the hours",
+   "showed": "An 8-hour Lead Renovator class, then a firm license: $100, lasting 5 years. One page says the firm also needs its contractor registration first."
+  },
+  {
+   "id": "E56",
+   "kind": "Inferred",
+   "name": "Our planning table",
+   "url": "",
+   "date": "2026-12-29",
+   "counted": "Our own judgment, not measurements. The owner's hours for each action, added up",
+   "showed": "First 30 days: about 27 hours, or 6 a week. The biggest item is the Rhode Island registration, about 9 hours with its class. Days 31 to 60: about 23 hours, or 5 a week, with the 8-hour lead class. Days 61 to 90: about 14 hours, or 3 a week. Months 4 to 12: about 10 hours for new steps, plus 1 or 2 most weeks. At 3 hours a week the first stage takes about 9 weeks. Suggested ad test: $20 a day for 30 days, so $600."
+  }
+ ]
+}

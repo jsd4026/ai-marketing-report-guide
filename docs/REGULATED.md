@@ -1,0 +1,14 @@
+# Fields where the rules limit marketing itself
+
+**Read this only if the business works in one of these fields.** US rules, checked December 29, 2026. They change, and this isn't legal advice: open the link, read the whole section, and name who should answer. Never say something is legal or illegal.
+
+| Field (US) | Look up first |
+|---|---|
+| **Tax preparers** | A client list built from tax returns may only be used for tax news, general business information and more tax return work, not to sell other services. It may hold only names, contact details, type of taxpayer and form number. So "email the farm clients about bookkeeping" can break it. Accountants may use a client's details to do other accounting work for that client, but that isn't clearly a license to advertise, and written consent is a separate route: ask a lawyer. A public post uses no client details ([26 CFR 301.7216-2, (h) and (n)](https://www.law.cornell.edu/cfr/text/26/301.7216-2)). Also check the state board's rules on advertising and referral fees |
+| **Test makers (IVD) and drug developers** | What may be said depends on each product's status, so list the products and the status of each first. Research-only and investigational tests must carry set wording on the label ([21 CFR 809.10(c)](https://www.law.cornell.edu/cfr/text/21/809.10)). An investigational device or drug can't be promoted, or called safe or effective for the use being studied; for drugs, sharing scientific information is still allowed ([devices](https://www.law.cornell.edu/cfr/text/21/812.7), [drugs](https://www.law.cornell.edu/cfr/text/21/312.7)). Buyers are usually scientists, labs and partner companies: look at publications, conferences, LinkedIn, technical pages and how a partner gets in touch |
+| **Clinical laboratories** (they test patients' samples) | Paying for referrals is a federal crime, and it covers labs by name. The exception for staff and contractors fails if the pay changes with the number of people referred, tests done or amount billed ([18 U.S.C. 220](https://www.law.cornell.edu/uscode/text/18/220)). So never suggest commission, per-lead pay or referral rewards. Two audiences are common: clinicians who order, and patients |
+| **Any health provider or product** | Health claims need proper scientific proof ([FTC](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance)). HIPAA has its own rules on using patient details for marketing and on website tracking tools: a person has to open the current guidance at hhs.gov, because it refused our tools. Don't suggest ad or analytics tracking on patient pages until their compliance adviser has answered |
+
+**Not on this list?** That doesn't mean there are no rules. Go back to question 5 in [BUSINESS_TYPES.md](BUSINESS_TYPES.md).
+
+<!-- END OF FILE: docs/REGULATED.md -->

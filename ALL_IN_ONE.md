@@ -39,11 +39,15 @@ Many chat apps get only the text of a page, or a summary of it. That text can in
 
 ## Step 0. Get the exact text
 
-You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
+You need these files word for word: this one, `docs/FIRST_REPLY.md`, `docs/CHANNELS.md`, `docs/CHECKS.md`, `docs/BUSINESS_TYPES.md`, `docs/REGULATED.md` (only if question 5 there sends you to it), `docs/REPORT.md`, `docs/QUALITY.md`, `templates/report.json` (or `templates/page_shell.html` if you can't run code), and the three programs in `tools/` if you can run code.
 
 - **Can run commands:** clone the tag into a temporary folder outside the project.
-- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.0/<path>`.
+- **Can open links:** fetch `https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/v0.10.1/<path>`.
 - **Can do neither, or only get summaries:** ask the person to attach `ALL_IN_ONE.md`. It holds everything.
+
+**Is this the newest version?** Look at the top of [CHANGELOG.md on the main page](https://raw.githubusercontent.com/jsd4026/ai-marketing-report-guide/main/CHANGELOG.md). If it names a newer one, tell the person once and ask which to use. If you can't open it, carry on.
+
+**Three things here go out of date:** which sites refuse tools (CHANNELS), what each AI app can do (TOOLS), and the AI search research (SOURCES). Each has a date. If it's more than three months old, check it yourself before you rely on it.
 
 Each `.md` file ends with `<!-- END OF FILE: path -->`. If that line is missing, your copy is incomplete.
 
@@ -93,6 +97,7 @@ Save the corrected list first (in a file, or as a block the person can copy), so
 Work through **every row** of [docs/CHANNELS.md](docs/CHANNELS.md) that fits. Use the add-ons in [docs/BUSINESS_TYPES.md](docs/BUSINESS_TYPES.md) to decide what matters most, and [docs/CHECKS.md](docs/CHECKS.md) for how each check goes wrong. Do the same checks on three to six confirmed competitors.
 
 - **Save each fact as a source row as you go:** what, where, when, what was counted, what it showed.
+- **Keep what you captured.** Save the text or picture of each page you rely on in a folder beside the report, with the date in the name. Pages change, and this is how the owner can still prove a number months later. Leave out private details.
 - **Take pictures of the home page,** on a phone and a computer, and of anything the report describes. Save them beside the report. Don't use a picture that shows a private person's details.
 - **Keep two lists:** sources that refused, and things you doubt.
 - If the person gave you their own data, use it. It beats any outside estimate.
@@ -216,7 +221,7 @@ This is the only time you ask, so make it count, and make it easy. **Ten at most
 | Online shop: does it show up when a buyer searches for its main product? Who are the first three? | A search link for the product |
 | Links to every social account it has | Just ask |
 | Ads by the business and one or two competitors on Facebook and Instagram | `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=NAME` |
-| **What AI assistants say:** paste one buyer question into ChatGPT, Google's AI and Perplexity, each in a new chat, and copy the names back | The exact question, ready to paste |
+| **What AI assistants say:** paste one buyer question into ChatGPT, Google's AI and Perplexity, each in a new chat, and copy the names back. One question is enough for a snapshot, marked Low. Ask for more only if they offer | The exact question, ready to paste |
 | Yelp, BBB, Nextdoor and trade sites | A search link for each |
 | A public register that refused | The lookup page, and the exact words to enter |
 
@@ -252,7 +257,7 @@ Every way a customer could find, judge or hear from a business. **Cover every ro
 
 ## Before you open anything: the robots gate
 
-Run `python3 tools/robots_check.py <address>` on every address before you open it, **in a browser too**. If you can't run it, read the site's `/robots.txt` yourself.
+Run `python3 tools/robots_check.py <address>` on every address before you open it, **in a browser too**. It checks the rules for everyone and for Claude-User, the name Claude uses when it opens a page for a person. **Not Claude?** Add your own tool's name: `--agent ChatGPT-User`. If you can't run it, read the site's `/robots.txt` yourself and check both.
 
 - **ALLOWED:** open it, slowly: a page every few seconds.
 - **Sent on to another site?** Check that address too before you read it.
@@ -262,7 +267,7 @@ Run `python3 tools/robots_check.py <address>` on every address before you open i
 - **Your own search tool** is fine to use. Opening a search engine's results page yourself usually isn't.
 - Write each refusal down: it goes in "Method and limits".
 
-On December 29, 2026 these refused automated visits: Google and Bing results pages, Google Trends, Facebook (the Ad Library too), Instagram, Yelp, BBB, Etsy, Nextdoor, YouTube search and LinkedIn's ad library. Google Maps, Google's Ads Transparency Center, PageSpeed Insights, the Schema.org validator, data.census.gov and Houzz allowed the pages we tried. Census QuickFacts refused. PageSpeed has a daily limit, so it may fail: mark speed Unknown and add it to the hand checks. It changes, so check. In a shell, put quotes round an address that has `?`, `*` or `&` in it.
+On December 29, 2026 these refused automated visits: Google and Bing results pages, Google Trends, Facebook (the Ad Library too), Instagram, TikTok, Yelp, BBB, Etsy, Nextdoor, YouTube search and LinkedIn's ad library. Google Maps, Google's Ads Transparency Center, PageSpeed Insights, the Schema.org validator, data.census.gov and Houzz allowed the pages we tried. Census QuickFacts refused. PageSpeed has a daily limit, so it may fail: mark speed Unknown and add it to the hand checks. It changes, so check. In a shell, put quotes round an address that has `?`, `*` or `&` in it.
 
 **Looking someone up in a public register** is a search, not a contact form, so it's fine where robots rules allow it. Anything that sends the business, a rival or an office a message is never fine.
 
@@ -293,6 +298,7 @@ On December 29, 2026 these refused automated visits: Google and Bing results pag
 | Calls, forms, booking, checkout | Where the phone button is on a phone, how many fields, what happens after. Read the form's code for consent boxes that aren't checked. **Never submit** | A browser, the page source |
 | Photos and video | The business's own work, or stock? | Page source, picture addresses |
 | Speed and accessibility | Lab results for phone. Say "lab test", not "visitors wait" | [PageSpeed Insights](https://pagespeed.web.dev) |
+| Price and offer | Is there a price, a range or a "from" figure? A guarantee, financing, a free first step, a reason to act now? How does it compare with rivals on at least three like-for-like items? A missing price is a question for the owner, not always a fault | The site, rivals' sites |
 | Trust pages | Insurance, warranty, returns, privacy, terms, who's behind it | The site |
 
 ### 3. Search engines (SEO)
@@ -338,7 +344,8 @@ Never guess what anyone spends. Do say what the ads say: it shows which messages
 | Channel | Look at | With |
 |---|---|---|
 | Facebook, Instagram | Followers, last post, how often, what gets a reply. **Ask the owner for the links before saying there's no account** | Hand |
-| YouTube, TikTok, LinkedIn, Pinterest | Where buyers of this thing really look | Hand |
+| YouTube | People search it like Google for how-tos, comparisons and reviews. Is there a channel? What comes up for the main buyer questions, and who made it? | Your search tool, then Hand |
+| TikTok, LinkedIn, Pinterest | Where buyers of this thing really look | Hand |
 | Local and interest groups | Town groups, trade groups, forums | Hand |
 
 ### 8. Reviews and reputation
@@ -357,7 +364,8 @@ Never guess what anyone spends. Do say what the ads say: it shows which messages
 | Makers' and suppliers' lists | "Find a contractor" or "where to buy" lists. **A credential check and a free source of leads.** Who's on it nearby, and what does it take to join? For roofing and exteriors: GAF, Owens Corning, CertainTeed, James Hardie, Andersen | The maker's own site |
 | Email and text list | A way to join, a welcome, follow-up on quotes, news to past customers | The site, ask |
 | Email that arrives | SPF, DKIM and DMARC records. DKIM can't be listed from outside. Try the usual names (`google._domainkey`, `selector1._domainkey`); finding none is a question for whoever runs the email, not proof | DNS lookup |
-| Community, events, press, print | Sponsoring, talks, signs, vans, mail | Ask, your search tool |
+| Press | Local news, trade magazines and podcasts that cover this field. Have they covered this business or a rival, and why? Which awards or "best of" lists are open to enter? | Your search tool |
+| Community, events, print | Sponsoring, talks, signs, vans, mail | Ask, your search tool |
 
 ### 10. Competitors and market
 | Channel | Look at | With |
@@ -436,7 +444,7 @@ The count in a public ad library covers ads it has ever shown, or shows now, dep
 | Check | What's true | Don't say |
 |---|---|---|
 | Does robots.txt block AI search? | OpenAI uses separate names for search (OAI-SearchBot) and training (GPTBot). Blocking the first keeps a site out of ChatGPT's search answers, though it can still appear as a plain link. Read which pages are blocked too: many sites only block the cart or account pages | "They block AI" without saying which, and from what |
-| Is the important text in the page itself? | In a 2024 study, most AI crawlers didn't run JavaScript, so text loaded by scripts can be missed. Google's can run it | "AI can't read this site" |
+| Is the important text in the page itself? | In a study from late 2024, now old, most AI crawlers didn't run JavaScript, so text loaded by scripts can be missed. Google's can run it | "AI can't read this site" |
 | Do assistants mention the business? | Answers change nearly every time. A 2026 study found under a 1 in 100 chance of getting the same list twice from ChatGPT or Google's AI | Any "AI ranking" or position |
 | Is the site switched off for Google's AI features? | It's a setting in Google Search Console, on by default. Only the owner can see it | That it's off, unless the owner checked |
 | Is it easy to quote? | Assistants draw on clear statements and on pages other sites trust. Plain facts, prices, credentials, questions with short answers, and a mention on the lists they cite | That any markup or file gets you into an answer |
@@ -460,7 +468,7 @@ Never multiply two estimates together.
 
 ## Traps we've fallen into
 
-- **Counting the whole page.** Remove the menu, header, footer, pop-ups and repeated blocks before counting words or topics.
+- **Counting the whole page.** Before counting words or topics, drop every line that repeats on more than about half the pages you read. That takes out the menu, header, footer and pop-ups. Do the same to rivals' pages before you compare.
 - **A name in the code isn't an installed tool.** Look for it working on the page, or say "mentioned in the code".
 - **Not finding something isn't proof that it's missing.** Say "I didn't find it on these pages". If your tool can't see scripts or images, say that too.
 - **Same name, different business or town.** Check the address or phone number.
@@ -527,21 +535,18 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 - **How to say it:** "This claim may need proof or a notice. Ask your lawyer, or your licensing body." Never say something is legal or illegal.
 - **Some fields limit marketing itself,** and the rule is easy to miss. Look for it before you write the plan:
 
-| Field (US) | Look up first |
+| Who (US) | Look up first |
 |---|---|
 | **Anyone who ships orders** | A late order needs a delay notice with set contents. What silence means depends on the length of the delay: sometimes the order has to be cancelled ([16 CFR 435.2](https://www.law.cornell.edu/cfr/text/16/435.2)). A shop that is behind should look at this first |
 | **Anyone who sends marketing email** | Each one needs a clear way to stop them and the sender's postal address ([15 U.S.C. 7704](https://www.law.cornell.edu/uscode/text/15/7704)) |
-| **Tax preparers** | A client list built from tax returns may only be used for tax news, general business information and more tax return work, not to sell other services. It may hold only names, contact details, type of taxpayer and form number. So "email the farm clients about bookkeeping" can break it. Accountants may use a client's details to do other accounting work for that client, but that isn't clearly a license to advertise, and written consent is a separate route: ask a lawyer. A public post uses no client details ([26 CFR 301.7216-2, (h) and (n)](https://www.law.cornell.edu/cfr/text/26/301.7216-2)). Also check the state board's rules on advertising and referral fees |
-| **Test makers (IVD) and drug developers** | What may be said depends on each product's status, so list the products and the status of each first. Research-only and investigational tests must carry set wording on the label ([21 CFR 809.10(c)](https://www.law.cornell.edu/cfr/text/21/809.10)). An investigational device or drug can't be promoted, or called safe or effective for the use being studied; for drugs, sharing scientific information is still allowed ([devices](https://www.law.cornell.edu/cfr/text/21/812.7), [drugs](https://www.law.cornell.edu/cfr/text/21/312.7)). Buyers are usually scientists, labs and partner companies: look at publications, conferences, LinkedIn, technical pages and how a partner gets in touch |
-| **Clinical laboratories** (they test patients' samples) | Paying for referrals is a federal crime, and it covers labs by name. The exception for staff and contractors fails if the pay changes with the number of people referred, tests done or amount billed ([18 U.S.C. 220](https://www.law.cornell.edu/uscode/text/18/220)). So never suggest commission, per-lead pay or referral rewards. Two audiences are common: clinicians who order, and patients |
-| **Any health provider or product** | Health claims need proper scientific proof ([FTC](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance)). HIPAA has its own rules on using patient details for marketing and on website tracking tools: a person has to open the current guidance at hhs.gov, because it refused our tools. Don't suggest ad or analytics tracking on patient pages until their compliance adviser has answered |
 
+- **Tax, health, lab tests, drugs or medical devices? Read [REGULATED.md](REGULATED.md) now,** before you write the plan.
 - **Look up today's rule at the official source** for that place and field. Don't rely on memory: rules differ by state and country, and they change.
 - **Replies to reviews** can reveal that someone is a patient or client. Flag it, and don't quote names.
 - **An action must not suggest** testimonials, guarantees, comparisons or incentives for reviews without the same warning.
 - **Never upload** patient, client or account records to an AI.
 
-**Asking for reviews:** unless the field limits it (see above: a client list may not be free to use), ask every customer, not only happy ones. Offer nothing, and don't tell them what to write. In the US a federal rule bans fake reviews and paying for positive ones, and Google's own policy goes further. See [SOURCES.md](SOURCES.md).
+**Asking for reviews:** unless the field limits it (a tax preparer's client list may not be free to use, for one), ask every customer, not only happy ones. Offer nothing, and don't tell them what to write. In the US a federal rule bans fake reviews and paying for positive ones, and Google's own policy goes further. See [SOURCES.md](SOURCES.md).
 
 ## 6. How many locations?
 
@@ -558,23 +563,46 @@ Look at health, law, finance, insurance, property, building trades, food and sup
 
 ## Common mixes
 
-| Business | Answers | The checks that matter most |
-|---|---|---|
-| Plumber, electrician, roofer | Local, urgent or careful, licensed | Maps listing, phone, towns, license, recent reviews |
-| Restaurant, café | Local, quick | Hours, menu as text, photos, booking, reviews |
-| Dentist, clinic | Local, careful, regulated | New-patient path, insurance, privacy in replies, claims |
-| Online shop | Online, quick, maybe repeat | Product pages, delivery and returns, reviews, marketplaces |
-| Test maker, drug developer | National or worldwide, slow and careful, regulated, business buyers | What each product may claim, proof and publications, partner inquiries, conferences, LinkedIn |
-| Clinical laboratory | National or local, careful, regulated, business buyers | Who orders and who pays, proof behind claims, certifications on the official register, referral-payment rules, privacy |
-| Lawyer, accountant, adviser | Local or national, careful, regulated | Registration, who you'll deal with, proof within the rules |
-| Software | National, careful, repeat | What it does in one line, price, trial, comparisons |
-| Consultant, agency | National, careful, business buyers | A clear niche, proof, a small first step |
-| Maker or wholesaler | Business buyers | What they make, minimum order, how to get a quote |
-| Charity | Any, donors and users | Two audiences, where the money goes, registration |
+| Business | Answers | The checks that matter most | Platforms to check |
+|---|---|---|---|
+| Plumber, electrician, roofer | Local, urgent or careful, licensed | Maps listing, phone, towns, license, recent reviews | Google Local Services, Angi, Thumbtack, Houzz, makers' lists |
+| Restaurant, café | Local, quick | Hours, menu as text, photos, booking, reviews | DoorDash, Uber Eats, OpenTable, Resy, Tripadvisor |
+| Dentist, clinic | Local, careful, regulated | New-patient path, insurance, privacy in replies, claims | Zocdoc, Healthgrades, insurers' “find a doctor” pages |
+| Online shop | Online, quick, maybe repeat | Product pages, delivery and returns, reviews, marketplaces | Etsy, Amazon, Google Shopping |
+| Test maker, drug developer | National or worldwide, slow and careful, regulated, business buyers | What each product may claim, proof and publications, partner inquiries, conferences, LinkedIn | LinkedIn, trade directories, conference exhibitor lists |
+| Clinical laboratory | National or local, careful, regulated, business buyers | Who orders and who pays, proof behind claims, certifications on the official register, referral-payment rules, privacy | The official lab register, insurers' network lists |
+| Lawyer, accountant, adviser | Local or national, careful, regulated | Registration, who you'll deal with, proof within the rules | The licensing body's register, trade directories |
+| Software | National, careful, repeat | What it does in one line, price, trial, comparisons | G2, Capterra, the app stores of tools it connects to |
+| Consultant, agency | National, careful, business buyers | A clear niche, proof, a small first step | LinkedIn, partner directories |
+| Maker or wholesaler | Business buyers | What they make, minimum order, how to get a quote | Thomasnet, GlobalSpec, distributor locators |
+| Charity | Any, donors and users | Two audiences, where the money goes, registration | Charity Navigator, Candid, volunteer sites |
+
+Use the platforms as a reminder, not a limit, and check the ones used in that country. The robots check applies to each. Many will be hand checks.
+
+**Charities:** ask whether they use [Google Ad Grants](https://www.google.com/grants/faq/): up to $10,000 a month of free search ads for groups that qualify. Hospitals, schools and government bodies usually don't.
 
 If the business fits none of these, answer the seven questions and say in the report that you did.
 
 <!-- END OF FILE: docs/BUSINESS_TYPES.md -->
+
+---
+
+<!-- FILE: docs/REGULATED.md -->
+
+# Fields where the rules limit marketing itself
+
+**Read this only if the business works in one of these fields.** US rules, checked December 29, 2026. They change, and this isn't legal advice: open the link, read the whole section, and name who should answer. Never say something is legal or illegal.
+
+| Field (US) | Look up first |
+|---|---|
+| **Tax preparers** | A client list built from tax returns may only be used for tax news, general business information and more tax return work, not to sell other services. It may hold only names, contact details, type of taxpayer and form number. So "email the farm clients about bookkeeping" can break it. Accountants may use a client's details to do other accounting work for that client, but that isn't clearly a license to advertise, and written consent is a separate route: ask a lawyer. A public post uses no client details ([26 CFR 301.7216-2, (h) and (n)](https://www.law.cornell.edu/cfr/text/26/301.7216-2)). Also check the state board's rules on advertising and referral fees |
+| **Test makers (IVD) and drug developers** | What may be said depends on each product's status, so list the products and the status of each first. Research-only and investigational tests must carry set wording on the label ([21 CFR 809.10(c)](https://www.law.cornell.edu/cfr/text/21/809.10)). An investigational device or drug can't be promoted, or called safe or effective for the use being studied; for drugs, sharing scientific information is still allowed ([devices](https://www.law.cornell.edu/cfr/text/21/812.7), [drugs](https://www.law.cornell.edu/cfr/text/21/312.7)). Buyers are usually scientists, labs and partner companies: look at publications, conferences, LinkedIn, technical pages and how a partner gets in touch |
+| **Clinical laboratories** (they test patients' samples) | Paying for referrals is a federal crime, and it covers labs by name. The exception for staff and contractors fails if the pay changes with the number of people referred, tests done or amount billed ([18 U.S.C. 220](https://www.law.cornell.edu/uscode/text/18/220)). So never suggest commission, per-lead pay or referral rewards. Two audiences are common: clinicians who order, and patients |
+| **Any health provider or product** | Health claims need proper scientific proof ([FTC](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance)). HIPAA has its own rules on using patient details for marketing and on website tracking tools: a person has to open the current guidance at hhs.gov, because it refused our tools. Don't suggest ad or analytics tracking on patient pages until their compliance adviser has answered |
+
+**Not on this list?** That doesn't mean there are no rules. Go back to question 5 in [BUSINESS_TYPES.md](BUSINESS_TYPES.md).
+
+<!-- END OF FILE: docs/REGULATED.md -->
 
 ---
 
@@ -615,6 +643,8 @@ python3 tools/build_report.py report.json report.html
 
 **Defaults nobody confirmed** go under `agreed` with "No, we used our own guess".
 
+**If only the owner told you something important,** say so in the same sentence every time it appears, the summary included: "you told us".
+
 **General claims need a source too**, not only numbers. "Most buyers check three quotes" is a claim. Find a source, say it's your judgment, or cut it.
 
 There's no length limit. There is a rule: **every paragraph earns its place.** Say a thing once, in the part where it belongs, and link to it. Detail goes behind the evidence click.
@@ -626,9 +656,16 @@ There's no length limit. There is a rule: **every paragraph earns its place.** S
    - `seo`: each phrase, and who shows up
    - `ai`: each question asked and who was named. If nobody could ask, show the readiness checks instead
    - `ads`: each business, what it runs, and what the ads say
-   - `competitors`: the same checks for everyone, this business included
+   - `competitors`: the same checks for everyone, this business included. Where it helps, add a second table: rivals down the side, services or customer groups across, and mark the groups nobody serves well
    Pictures: two or three to a row, all the same shape. Phone pictures work best in pairs, such as "today" beside "a suggestion". Label anything you made up as a suggestion. Don't put a stock photo of a person beside the owner's name.
 3. **Findings:** what you saw, why it matters to this business, and a link to the action.
+
+**When a finding says something isn't there,** fill in its `absence`. The checker refuses the report without it, and if you can't run the checker, write the same things in the evidence:
+   - `searched`: the exact words, place and tool, in a sentence
+   - `confidence`: High, Medium or Low
+   - `normal`, only if the business is under a year old: start it with "Normal at this age" or "Not explained by age"
+
+**Pictures:** about 800 pixels wide for a phone and 1,400 for a computer is plenty. The page has to be easy to email.
 
 A chart needs a note saying what the bars show and what they don't. Don't chart fewer than three things.
 
@@ -831,7 +868,7 @@ section{padding:16px 0 4px!important}.f,.bar,tr,figure,.a>summary{break-inside:a
 <section id="summary"><div class="w"><h2>Summary</h2><p class="lead">[The situation in one sentence]</p><p>[Two or three short paragraphs]</p>
 <div class="facts"><!-- REPEAT 3 or 4 --><div><b>[Number]</b><span>[What it counts]</span></div></div>
 <h3>Do these first</h3><ol class="prio"><!-- REPEAT 3 to 5 --><li><div><a href="#A1">[Action]</a><small>[Why]</small></div></li></ol>
-<h3>In this report</h3><ul class="toc"><!-- REPEAT for all eleven sections --><li><a href="#brand">Brand and trust</a></li></ul></div></section>
+<h3>In this report</h3><ul class="toc"><li><a href="#brand">Brand and trust</a></li><li><a href="#website">Website and inquiries</a></li><li><a href="#seo">Search engines (SEO)</a></li><li><a href="#local">Local search</a></li><li><a href="#ai">AI search</a></li><li><a href="#ads">Ads</a></li><li><a href="#social">Social and video</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#partners">Referrals, partners and email</a></li><li><a href="#competitors">Competitors and market</a></li><li><a href="#tracking">Tracking</a></li></ul></div></section>
 <section id="agreed"><div class="w"><h2>What this report assumes</h2><div class="scroll"><table><thead><tr><th>What</th><th>Agreed</th><th>Confirmed?</th></tr></thead><tbody><!-- REPEAT --><tr><td data-l="What">[What]</td><td data-l="Agreed">[Answer]</td><td data-l="Confirmed?">[Yes, or No, we used our own guess]</td></tr></tbody></table></div></div></section>
 <section id="working"><div class="w"><h2>What's already working</h2><div class="cred"><!-- REPEAT --><div><h4>[Title]</h4><p>[Detail]</p></div></div></div></section>
 <section id="scorecard"><div class="w"><h2>Scorecard</h2><div class="scroll"><table><thead><tr><th>Theme</th><th>Verdict</th><th>Why</th></tr></thead><tbody>
@@ -840,11 +877,21 @@ section{padding:16px 0 4px!important}.f,.bar,tr,figure,.a>summary{break-inside:a
 <section id="channels"><div class="w"><h2>Channels</h2><div class="scroll"><table><thead><tr><th>Channel</th><th>Status</th><th>What we saw</th></tr></thead><tbody>
 <!-- REPEAT --><tr class="grp"><td colspan="3">Brand and trust</td></tr><tr><td data-l="Channel">[Channel]</td><td data-l="Status"><span class="st none"><i>?</i>Unknown</span></td><td data-l="What we saw">[Detail] <a href="#D1">What would answer it</a></td></tr></tbody></table></div></div></section>
 <div id="detail"></div>
-<!-- REPEAT for each section: brand website seo local ai ads social reviews partners competitors tracking -->
+<!-- All eleven sections are here. Keep every one. Copy the chart, finding and table blocks from the first into the others -->
 <section class="ch" id="brand"><div class="w"><div class="sec"><h2>Brand and trust</h2><span class="st gap"><i>!</i>Gap</span></div><p class="lead">[Your judgment in one or two sentences]</p>
 <div class="chart"><div class="t">[A real comparison of three or more]</div><!-- REPEAT. The width is the share of the largest --><div class="bar"><span class="k">[Name]</span><span class="tr"><span class="b" style="width:70%"></span>[Number]</span></div><div class="n">[What the bars show, and what they don't]</div></div>
 <!-- REPEAT for each finding --><div class="f"><div><h3>[What you saw]</h3><p>[Detail]</p><details><summary>Evidence</summary><p>[Seen, Search or Told: source link, date, what was counted. How sure]</p></details></div><div class="side"><b>Why it matters</b><p>[Why]</p><b>What to do</b><p><a href="#A1">[Action]</a></p></div></div>
 </div></section>
+<section class="ch" id="website"><div class="w"><div class="sec"><h2>Website and inquiries</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
+<section class="ch" id="seo"><div class="w"><div class="sec"><h2>Search engines (SEO)</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- This section needs a table: each phrase, and who shows up --><!-- FINDINGS --></div></section>
+<section class="ch" id="local"><div class="w"><div class="sec"><h2>Local search</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
+<section class="ch" id="ai"><div class="w"><div class="sec"><h2>AI search</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- This section needs a table: each question, and who was named --><!-- FINDINGS --></div></section>
+<section class="ch" id="ads"><div class="w"><div class="sec"><h2>Ads</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- This section needs a table: each business, and what its ads say --><!-- FINDINGS --></div></section>
+<section class="ch" id="social"><div class="w"><div class="sec"><h2>Social and video</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
+<section class="ch" id="reviews"><div class="w"><div class="sec"><h2>Reviews</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
+<section class="ch" id="partners"><div class="w"><div class="sec"><h2>Referrals, partners and email</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
+<section class="ch" id="competitors"><div class="w"><div class="sec"><h2>Competitors and market</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- This section needs a table: the same checks for everyone --><!-- FINDINGS --></div></section>
+<section class="ch" id="tracking"><div class="w"><div class="sec"><h2>Tracking</h2><span class="st none"><i>?</i>[Verdict]</span></div><p class="lead">[Your judgment, or why this section is left out]</p><!-- FINDINGS --></div></section>
 <section class="plan" id="plan"><div class="w"><h2>Growth plan</h2><p>[How the plan is ordered]</p>
 <!-- REPEAT for each stage --><div class="phase"><h3>First 30 days</h3>
 <!-- REPEAT for each action --><details class="a" id="A1"><summary><span class="num">1</span><span><span class="ti">[Action]</span><span class="wy">[Why]</span></span></summary><div class="body"><div class="meta"><span><b>Who</b> [Owner]</span><span><b>Effort</b> [Low]</span><span><b>Cost</b> [Free]</span></div><ol><li>[Step]</li></ol><div class="copy"><small>Words you can use</small>[Text]</div><p><b>How you'll know:</b> [Measure]</p><div class="care"><b>Before you start</b>[Condition, if any]</div></div></details></div></div></section>
@@ -923,6 +970,9 @@ Checked December 29, 2026. These things change, so look again before relying on 
 | A US rule bans fake reviews, and paying for reviews that must be positive or negative. In force since October 21, 2024 | [FTC: questions and answers](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) |
 | Google doesn't allow asking only for positive reviews, or asking for particular content | [Google Maps review policy](https://support.google.com/contributionpolicy/answer/7400114) |
 | US investment advisers may use testimonials only if they meet set conditions, such as clear notices | [SEC: marketing rule guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/investment-adviser-marketing) |
+| Google Ad Grants gives groups that qualify $10,000 a month of search ads | [Google Ad Grants questions](https://www.google.com/grants/faq/) |
+| Claude opens pages for a person as Claude-User. ClaudeBot collects training data, and Claude-SearchBot improves search results | [Claude Help Center: crawlers](https://support.claude.com/en/articles/8896518) |
+| Claude chat and Cowork are now one Claude, rolled out in stages | [Claude Help Center](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude) |
 | How a business should show its name, address and service area on Google | [Google Business Profile guidelines](https://support.google.com/business/answer/3038177) |
 
 ## Our own practice, not research

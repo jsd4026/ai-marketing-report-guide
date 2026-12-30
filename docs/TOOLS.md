@@ -6,9 +6,9 @@
 
 | Where | What you get | Before you start |
 |---|---|---|
-| **Claude Code**, in the Claude desktop app's Code tab or a terminal | **The full result.** It runs the robots check, takes the pictures, builds the page, runs the checker and can start a separate helper to check the report | Open a new, empty folder for the report |
-| **Claude Cowork**, in the Claude desktop app | Should be close to the full result: it can use a folder, a browser and code. Not tested yet | Give it a new, empty folder. If a step fails because a website is blocked, let it carry on: it adds that page to your hand checks |
-| **Claude chat**, in a browser or on a phone | **A starting point, not the full report.** It reads the words on a site but may not see the page, so it can get the website part wrong. Send it the home page screenshots it asks for. In our test without them, its first recommendation was wrong. With them, the report was far better, though the check still found mistakes to fix | Turn on web search, and file creation in Settings, under Capabilities. Attach [ALL_IN_ONE.md](../ALL_IN_ONE.md) if it can't open the link |
+| **Claude desktop app, Code tab** | **The full result, and the one we've tested.** It runs the robots check, takes the pictures, builds the page, runs the checker and can start a separate helper to check the report. You don't write any code | Open a new, empty folder for the report |
+| **Claude desktop app, ordinary conversation** | Should be close to the full result: it can use a folder, run code and open websites in a browser. **Not tested yet.** Claude Cowork is now part of this. If you still see separate "Chat" and "Cowork" choices, pick Cowork | Give it a new, empty folder. If a website is blocked, let it carry on: it adds that page to your hand checks |
+| **Claude in a web browser or on a phone** | It can research and write, but it may not see your website the way a visitor does, or run our tools. **Send it the home page screenshots it asks for.** In our test of a Claude with no browser or code, its first recommendation was wrong without them. With them the report was far better, though the check still found mistakes to fix | Turn on web search. Attach [ALL_IN_ONE.md](../ALL_IN_ONE.md) if it can't open the link |
 
 **Which model:** use the strongest one your plan offers for the report. A faster one is fine for collecting pages.
 

@@ -12,6 +12,9 @@ Checked December 29, 2026. These things change, so look again before relying on 
 | A US rule bans fake reviews, and paying for reviews that must be positive or negative. In force since October 21, 2024 | [FTC: questions and answers](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) |
 | Google doesn't allow asking only for positive reviews, or asking for particular content | [Google Maps review policy](https://support.google.com/contributionpolicy/answer/7400114) |
 | US investment advisers may use testimonials only if they meet set conditions, such as clear notices | [SEC: marketing rule guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/investment-adviser-marketing) |
+| Google Ad Grants gives groups that qualify $10,000 a month of search ads | [Google Ad Grants questions](https://www.google.com/grants/faq/) |
+| Claude opens pages for a person as Claude-User. ClaudeBot collects training data, and Claude-SearchBot improves search results | [Claude Help Center: crawlers](https://support.claude.com/en/articles/8896518) |
+| Claude chat and Cowork are now one Claude, rolled out in stages | [Claude Help Center](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude) |
 | How a business should show its name, address and service area on Google | [Google Business Profile guidelines](https://support.google.com/business/answer/3038177) |
 
 ## Our own practice, not research

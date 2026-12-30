@@ -2,11 +2,15 @@
 """Ask a site's robots.txt whether a page may be opened by an automated tool.
 
     python3 robots_check.py https://example.com/page [more addresses]
-    python3 robots_check.py --agent ClaudeBot https://example.com/page
+    python3 robots_check.py --agent ChatGPT-User https://example.com/page
 
 Prints one line for each address: ALLOWED, REFUSED or UNKNOWN. Run it before you
 open any address yourself, a browser included. REFUSED and UNKNOWN both mean: don't
 open it. Put it on the hand-check list for the person instead.
+
+It checks the rules for everyone (*) and for Claude-User, the name Claude uses when it opens
+a page for a person. If either is refused, the page is refused. In another AI, give its own
+name with --agent.
 
 Python 3.8 or later, no other packages. It fetches robots.txt files and nothing else.
 """
@@ -71,7 +75,7 @@ def fetch(origin):
 
 
 def main(argv):
-    agent, urls = "*", argv[1:]
+    agent, urls = "Claude-User", argv[1:]
     if urls[:1] == ["--agent"] and len(urls) > 1:
         agent, urls = urls[1], urls[2:]
     if not urls:
@@ -92,11 +96,10 @@ def main(argv):
         if text is None:
             print(f"UNKNOWN  {url}  ({trouble})")
             worst = 1
-        elif allowed(text, path, agent):
-            print(f"ALLOWED  {url}")
         else:
-            print(f"REFUSED  {url}")
-            worst = 1
+            refused = [name for name in dict.fromkeys(("*", agent)) if not allowed(text, path, name)]
+            print(f"REFUSED  {url}  (for {' and '.join(refused)})" if refused else f"ALLOWED  {url}")
+            worst = 1 if refused else worst
     return worst
 
 

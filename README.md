@@ -2,7 +2,7 @@
 
 **Give your AI a website address. Check what it learned. Get a professional marketing report and a 12-month growth plan, with facts you can trust.**
 
-**Built and tested with Claude.** Best in Claude Code. It should also work in ChatGPT, Grok and other AIs that can read web pages, but we haven't tested those. [What to expect from each](docs/TOOLS.md). Version **0.10.0**: a draft.
+**Built and tested with Claude.** Best in Claude Code. It should also work in ChatGPT, Grok and other AIs that can read web pages, but we haven't tested those. [What to expect from each](docs/TOOLS.md). Version **0.10.1**: a draft.
 
 ---
 
@@ -24,13 +24,13 @@ You know your business. You'd catch mistakes like these quickly, **if the AI had
 
 ## How to use it (3 steps)
 
-**1. Open Claude.** For the full result, use the Code tab in the Claude desktop app with a new, empty folder. Using something else? See [Setup for your AI](docs/TOOLS.md).
+**1. Open the Claude desktop app, choose the Code tab, and pick a new, empty folder.** You won't write any code: you type to Claude there as you would anywhere else. It's where we tested the full result. Claude in a web browser or on a phone works too, but it may not see your website as a visitor does, so send it the screenshots it asks for. [Which one to use](docs/TOOLS.md).
 
 **2. Paste this, with your website on the last line:**
 
 ```text
 Create a marketing report for my business using the AI Marketing Report Guide:
-https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.10.0
+https://github.com/jsd4026/ai-marketing-report-guide/tree/v0.10.1
 Use only that official address, or the ALL_IN_ONE.md file if I've attached it. Start with
 AGENTS.md and follow it. Get the exact text, not a web summary. If you can't, tell me.
 First research my business. Then show me what you believe and what you couldn't find out,
@@ -77,6 +77,7 @@ It uses free tools only. It won't promise results, invent your traffic or guess 
 | [docs/CHANNELS.md](docs/CHANNELS.md) | Every channel to look at, and the free tool for each |
 | [docs/CHECKS.md](docs/CHECKS.md) | How the main checks go wrong |
 | [docs/BUSINESS_TYPES.md](docs/BUSINESS_TYPES.md) | What changes for a local trade, an online shop, a regulated firm and others |
+| [docs/REGULATED.md](docs/REGULATED.md) | Fields where the law limits marketing itself, such as tax and health |
 | [docs/REPORT.md](docs/REPORT.md) | What the report contains, and what a good action looks like |
 | [docs/QUALITY.md](docs/QUALITY.md) | How the AI checks its own work, and what only a person can judge |
 | [docs/TOOLS.md](docs/TOOLS.md) | Setup for Claude, and what differs in other AIs |

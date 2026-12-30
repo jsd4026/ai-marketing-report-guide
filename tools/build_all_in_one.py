@@ -8,7 +8,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FILES = ["AGENTS.md", "docs/FIRST_REPLY.md", "docs/CHANNELS.md", "docs/CHECKS.md",
-         "docs/BUSINESS_TYPES.md", "docs/REPORT.md", "docs/QUALITY.md", "templates/page_shell.html",
+         "docs/BUSINESS_TYPES.md", "docs/REGULATED.md", "docs/REPORT.md", "docs/QUALITY.md", "templates/page_shell.html",
          "examples/local-plumber.md", "docs/SOURCES.md"]
 HEAD = """# AI Marketing Report Guide: all in one file
 
@@ -28,7 +28,7 @@ SHELL = """<!doctype html>
 <section id="summary"><div class="w"><h2>Summary</h2><p class="lead">[The situation in one sentence]</p><p>[Two or three short paragraphs]</p>
 <div class="facts"><!-- REPEAT 3 or 4 --><div><b>[Number]</b><span>[What it counts]</span></div></div>
 <h3>Do these first</h3><ol class="prio"><!-- REPEAT 3 to 5 --><li><div><a href="#A1">[Action]</a><small>[Why]</small></div></li></ol>
-<h3>In this report</h3><ul class="toc"><!-- REPEAT for all eleven sections --><li><a href="#brand">Brand and trust</a></li></ul></div></section>
+<h3>In this report</h3><ul class="toc"><li><a href="#brand">Brand and trust</a></li>[[TOC]]</ul></div></section>
 <section id="agreed"><div class="w"><h2>What this report assumes</h2><div class="scroll"><table><thead><tr><th>What</th><th>Agreed</th><th>Confirmed?</th></tr></thead><tbody><!-- REPEAT --><tr><td data-l="What">[What]</td><td data-l="Agreed">[Answer]</td><td data-l="Confirmed?">[Yes, or No, we used our own guess]</td></tr></tbody></table></div></div></section>
 <section id="working"><div class="w"><h2>What's already working</h2><div class="cred"><!-- REPEAT --><div><h4>[Title]</h4><p>[Detail]</p></div></div></div></section>
 <section id="scorecard"><div class="w"><h2>Scorecard</h2><div class="scroll"><table><thead><tr><th>Theme</th><th>Verdict</th><th>Why</th></tr></thead><tbody>
@@ -37,11 +37,12 @@ SHELL = """<!doctype html>
 <section id="channels"><div class="w"><h2>Channels</h2><div class="scroll"><table><thead><tr><th>Channel</th><th>Status</th><th>What we saw</th></tr></thead><tbody>
 <!-- REPEAT --><tr class="grp"><td colspan="3">Brand and trust</td></tr><tr><td data-l="Channel">[Channel]</td><td data-l="Status"><span class="st none"><i>?</i>Unknown</span></td><td data-l="What we saw">[Detail] <a href="#D1">What would answer it</a></td></tr></tbody></table></div></div></section>
 <div id="detail"></div>
-<!-- REPEAT for each section: brand website seo local ai ads social reviews partners competitors tracking -->
+<!-- All eleven sections are here. Keep every one. Copy the chart, finding and table blocks from the first into the others -->
 <section class="ch" id="brand"><div class="w"><div class="sec"><h2>Brand and trust</h2><span class="st gap"><i>!</i>Gap</span></div><p class="lead">[Your judgment in one or two sentences]</p>
 <div class="chart"><div class="t">[A real comparison of three or more]</div><!-- REPEAT. The width is the share of the largest --><div class="bar"><span class="k">[Name]</span><span class="tr"><span class="b" style="width:70%%"></span>[Number]</span></div><div class="n">[What the bars show, and what they don't]</div></div>
 <!-- REPEAT for each finding --><div class="f"><div><h3>[What you saw]</h3><p>[Detail]</p><details><summary>Evidence</summary><p>[Seen, Search or Told: source link, date, what was counted. How sure]</p></details></div><div class="side"><b>Why it matters</b><p>[Why]</p><b>What to do</b><p><a href="#A1">[Action]</a></p></div></div>
 </div></section>
+[[OTHERS]]
 <section class="plan" id="plan"><div class="w"><h2>Growth plan</h2><p>[How the plan is ordered]</p>
 <!-- REPEAT for each stage --><div class="phase"><h3>First 30 days</h3>
 <!-- REPEAT for each action --><details class="a" id="A1"><summary><span class="num">1</span><span><span class="ti">[Action]</span><span class="wy">[Why]</span></span></summary><div class="body"><div class="meta"><span><b>Who</b> [Owner]</span><span><b>Effort</b> [Low]</span><span><b>Cost</b> [Free]</span></div><ol><li>[Step]</li></ol><div class="copy"><small>Words you can use</small>[Text]</div><p><b>How you'll know:</b> [Measure]</p><div class="care"><b>Before you start</b>[Condition, if any]</div></div></details></div></div></section>
@@ -53,11 +54,28 @@ SHELL = """<!doctype html>
 """
 
 
+OTHERS = {"website": "Website and inquiries", "seo": "Search engines (SEO)", "local": "Local search", "ai": "AI search",
+          "ads": "Ads", "social": "Social and video", "reviews": "Reviews", "partners": "Referrals, partners and email",
+          "competitors": "Competitors and market", "tracking": "Tracking"}
+TABLES = {"seo": "each phrase, and who shows up", "ai": "each question, and who was named", "ads": "each business, and what its ads say",
+          "competitors": "the same checks for everyone"}
+
+
+def others():
+    out = []
+    for key, title in OTHERS.items():
+        table = f"<!-- This section needs a table: {TABLES[key]} -->" if key in TABLES else ""
+        out.append(f'<section class="ch" id="{key}"><div class="w"><div class="sec"><h2>{title}</h2><span class="st none"><i>?</i>[Verdict]</span></div>'
+                   f'<p class="lead">[Your judgment, or why this section is left out]</p>{table}<!-- FINDINGS --></div></section>')
+    return "\n".join(out)
+
+
 def shell():
     """The hand-fill page, made from the builder's own styles so the two can't drift."""
     sys.path.insert(0, str(ROOT / "tools"))
     import build_report
-    return SHELL % build_report.CSS
+    toc = "".join(f'<li><a href="#{key}">{title}</a></li>' for key, title in OTHERS.items())
+    return (SHELL % build_report.CSS).replace("[[OTHERS]]", others()).replace("[[TOC]]", toc)
 
 
 def build():

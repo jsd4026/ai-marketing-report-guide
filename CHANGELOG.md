@@ -1,5 +1,17 @@
 # Changes
 
+## 0.10.1 (draft)
+
+Fixes from an outside review of 0.10.0.
+
+- The robots check now looks at the rules for Claude as well as the rules for everyone. Before, a site that refused only Claude was passed as allowed. In our own tests that was one site out of 66.
+- Setup page corrected: Claude chat and Cowork are now one.
+- New checks: price and offer, YouTube, press, and the platforms each kind of business lives on. Google Ad Grants for charities.
+- Rules for tax, health, lab tests and medical products moved to their own page, read only when needed.
+- The fill-in page now has all eleven sections ready.
+- The example report's data file is included, so anyone can rebuild and check it. Its pictures are smaller.
+- The AI keeps a dated copy of what it relied on, and checks for a newer version of this guide.
+
 ## 0.10.0 (draft)
 
 The first full test on a real client showed that 0.9.0 made reports that were correct but thin: a plain text page, few actions, one light check of search, and nothing on ads or AI search. Its own limits caused that.

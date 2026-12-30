@@ -188,6 +188,32 @@ class Robots(unittest.TestCase):
 
 
 class Guide(unittest.TestCase):
+    def test_a_refusal_for_claude_alone_counts(self):
+        text = "User-agent: *\nAllow: /\nUser-agent: Claude-User\nDisallow: /\n"
+        old = robots_check.fetch
+        robots_check.fetch = lambda origin: (text, None)
+        try:
+            self.assertEqual(robots_check.main(["x", "https://example.com/a"]), 1)
+            self.assertEqual(robots_check.main(["x", "--agent", "Other", "https://example.com/a"]), 0)
+        finally:
+            robots_check.fetch = old
+
+    def test_example_passes_and_rebuilds_the_same(self):
+        folder = ROOT / "examples"
+        data = json.loads((folder / "contractor-report.json").read_text(encoding="utf-8"))
+        self.assertEqual(check_report.check(data, TODAY), [])
+        with tempfile.TemporaryDirectory() as tmp:
+            out = pathlib.Path(tmp) / "copy.html"
+            self.assertEqual(build_report.main(["x", str(folder / "contractor-report.json"), str(out)]), 0)
+            self.assertEqual(out.read_text(encoding="utf-8"), (folder / "contractor-report.html").read_text(encoding="utf-8"))
+
+    def test_fill_in_page_has_every_section(self):
+        page = build_all_in_one.shell()
+        for key in ("brand", *build_all_in_one.OTHERS):
+            self.assertEqual(page.count(f'<section class="ch" id="{key}">'), 1, key)
+            self.assertIn(f'href="#{key}"', page)
+        self.assertNotIn("[[", page)
+
     def test_all_in_one_is_current(self):
         self.assertEqual((ROOT / "ALL_IN_ONE.md").read_text(encoding="utf-8"), build_all_in_one.build())
 
